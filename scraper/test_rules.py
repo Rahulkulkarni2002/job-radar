@@ -147,6 +147,8 @@ assert ns["perm_posting"]("Must have a Bachelor's Degree or foreign equivalent d
 assert not ns["perm_posting"]("Bachelor's degree or equivalent experience. 2+ years of experience with SQL. Remote work is permitted. We sponsor visas.")
 for _t, _w in [("Prompt Engineer", True), ("Associate Product Manager, AI", True), ("Conversation Designer", True), ("Automation Specialist", True), ("Senior Prompt Engineer", False), ("QA Automation Specialist", False), ("Product Manager", False)]:
     assert bool(ns["relevant"](_t)) == _w, f"nocode-ai title FAIL {_t}"
+assert ns["no_sponsorship"]("Right to Work Requirements: This role is limited to persons with indefinite right to work in the United States.")
+assert not ns["no_sponsorship"]("You must have the right to work in the United States. We sponsor visas.")
 fails = 0
 for kind, text, want in CASES:
     got = {"years": lambda t: Y(t), "perm": lambda t: ns["perm_posting"](t), "yany": lambda t: Y(t, True), "degree": lambda t: bool(D(t)), "sponsor": lambda t: bool(NS(t)), "timing": lambda t: bool(TP(t)), "domain": lambda t: bool(DOM(t)), "eng": lambda t: bool(ENG(t)), "title_ok": lambda t: bool(REL(t)), "roleexp": lambda t: bool(ns["role_experience_problem"](t)), "reqgap": lambda t: RG(t[0], t[1]), "senior": lambda t: bool(ns["senior_in_jd"]("Financial Analyst", t))}[kind](text)
