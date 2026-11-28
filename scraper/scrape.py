@@ -30,7 +30,7 @@ TITLE_EXCLUDE = r"senior|\bsr\b|staff|principal|director|\bvp\b|head of|\blead\b
 CLEARANCE_COS = r"booz allen|northrop|lockheed|raytheon|\brtx\b|saic|leidos|general dynamics|bae systems|amentum|vantor|l3harris|mitre|caci|peraton|parsons|anduril|aerospace corp|guidehouse"
 US = r"\b(usa|united states|u\.s\.|remote|[A-Z][a-z]+,\s?(A[LKZR]|C[AOT]|D[EC]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\b|NYC|SF|new york|san francisco|seattle|boston|austin|chicago|los angeles|san diego|atlanta|denver|dallas)"
 NON_US = r"\b(uk|united kingdom|canada|india|germany|ireland|singapore|london|toronto|vancouver|bangalore|bengaluru|hyderabad|pune|mumbai|chennai|mexico|poland|australia|brazil|japan|france|netherlands|spain|philippines|malaysia|kuala lumpur|mys|czech|prague|romania|israel|tel aviv|china|shanghai|hong kong|taiwan|korea|seoul|vietnam|argentina|colombia|costa rica|portugal|italy|sweden|switzerland|dubai|uae|egypt|south africa|nigeria|kenya|new zealand|ind|can|gbr|deu|irl|sgp|aus|bra|pol|mex|phl|jpn|fra|nld|esp|isr|chn|cze|rou|cri|col|arg)\b"
-NO_SPONSOR = r"((not|unable to|cannot|can't|won't|will not|does not|do not|are not able to)\s+(currently\s+)?(provide|offer|support|sponsor)\w*\s+(\w+\s+){0,4}(visa|sponsorship|h-?1b)|without (the need for )?(current or future )?(employer |visa )?sponsorship|must be a u\.?s\.? citizen|u\.?s\.? citizenship (is )?required|active (security )?clearance|green card holders? only|not eligible for (visa|h-?1b|opt)|no (visa )?sponsorship)"
+NO_SPONSOR = r"((not|unable to|cannot|can't|won't|will not|does not|do not|are not able to)\s+(currently\s+)?(provide|offer|support|sponsor)\w*\s+(\w+\s+){0,4}(visa|sponsorship|h-?1b)|without (the need for )?(current or future )?(employer |visa )?sponsorship|must be a u\.?s\.? citizen|u\.?s\.? citizenship (is )?required|active (security )?clearance|green card holders? only|not eligible for (visa|h-?1b|opt)|no (visa )?sponsorship|indefinite right to work|unrestricted (right|authori[sz]ation) to work|permanent(ly)? (right|authori[sz](ed|ation)) to work)"
 SPONSOR_OK = r"((will|can|able to|we)\s+(consider\s+)?(provide|offer|support)\w*\s+(\w+\s+){0,3}(visa|h-?1b|immigration) sponsorship|sponsorship (is )?available|open to sponsor|visa sponsorship (is )?(available|provided|offered)|h-?1b sponsorship available)"
 SAL = re.compile(r"\$\s?(\d{2,3}(?:,\d{3})+|\d{2,3}(?:\.\d)?\s?[kK])\s*(?:-|–|to)\s*\$?\s?(\d{2,3}(?:,\d{3})+|\d{2,3}(?:\.\d)?\s?[kK])")
 
@@ -226,6 +226,8 @@ def no_sponsorship(t):
         visa = re.search(VISA, l) or re.search(r"\b(OPT|CPT)\b", s)   # OPT/CPT only in capitals (not "opt out")
         if visa and re.search(NEG, l): return s.strip()[:160]
         if re.search(r"security clearance|active clearance|ts/sci|secret clearance|u\.?s\.? citizenship", l): return s.strip()[:160]
+    m = re.search(r"[^.]{0,80}(indefinite right to work|unrestricted (right|authori[sz]ation) to work|permanent (right|authori[sz]ation) to work)[^.]{0,60}", (t or "").lower())
+    if m: return m.group(0).strip()[:160]                    # "limited to persons with indefinite right to work" (S&P Global) = no visa holders
     tl = (t or "").lower()                                   # ITAR / export control: must be a "U.S. person" (citizen, green card, refugee, asylee) -> F-1/H-1B can't
     m = re.search(r"refugee under 8 u\.?s\.?c|(itar|export control\w*|ear\b).{0,300}u\.?s\.? persons?\b|u\.?s\.? persons?\b.{0,300}(itar|export control)", tl)
     if m: return "export-control (ITAR) role: must be a U.S. person"
