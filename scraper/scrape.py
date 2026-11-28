@@ -72,8 +72,11 @@ BIZ_TITLE = (r"\b(business|biz|strategy|strategic|revenue|sales|marketing|produc
              r"|\b(strategy|operations|finance|business|planning|procurement|supply chain|pricing|merchandising|category|investment|treasury|product|program|project|marketing|growth|partnerships) associate\b"
              r"|\bassociate,? (strategy|operations|finance|business|planning|product|program|marketing|growth)\b|chief of staff associate|business development (analyst|associate)")
 BIZ_NOT = r"warehouse|\bstore\b|retail|cashier|teller|call center|contact center|customer service|front desk|reception|janitor|\bcook\b|server\b|legal|paralegal|dental|medical|pharmac|veterinar|real estate agent|insurance agent|loan officer|driver|technician|mechanic|field service|production associate|manufacturing associate|assembly"
+# Roles built around USING LLMs to create things, with little or no coding (the candidate's stated target, Nov 2026)
+NOCODE_AI = r"prompt (engineer|designer|specialist|strategist)|conversation(al)?( ai)? designer|associate product manager|\bapm\b|(automation|workflow|ai) (specialist|analyst|designer|strategist|operator)\b"
 def relevant(t):
     t = t.lower()
+    if re.search(NOCODE_AI, t) and not re.search(r"senior|\bsr\b|staff|principal|director|\blead\b|head of|intern\b|internship|\bii\b|\biii\b|summer|2028|phd|test automation|qa automation|marketing automation|industrial|controls|plc|rpa developer", t): return True
     if re.search(AGENT_TITLE, t) and re.search(AGENT_ENTRY, t) and not re.search(r"senior|\bsr\b|staff|principal|lead|manager|intern|\bii\b|\biii\b|summer|2028|phd", t): return True
     if re.search(TITLE_INFLATED, t.strip()) and not re.search(r"\b(ii|iii|lead|manager|principal|staff)\b", t): return True
     if re.search(TITLE_EXCLUDE, t): return False

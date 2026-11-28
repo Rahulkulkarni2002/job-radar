@@ -145,6 +145,8 @@ assert _re.search(ns["UAE_NATIONALS_TITLE"], "Sales Operations Analyst - UAE Nat
 assert not _re.search(ns["UAE_NATIONALS_TITLE"], "Data Analyst, UAE", 2)
 assert ns["perm_posting"]("Must have a Bachelor's Degree or foreign equivalent degree in Data Science and two (2) years of related work experience. Salary: $124,000. 40 hrs/week 100% Telecommuting permitted. Multiple Positions Available. #LI-DNI")
 assert not ns["perm_posting"]("Bachelor's degree or equivalent experience. 2+ years of experience with SQL. Remote work is permitted. We sponsor visas.")
+for _t, _w in [("Prompt Engineer", True), ("Associate Product Manager, AI", True), ("Conversation Designer", True), ("Automation Specialist", True), ("Senior Prompt Engineer", False), ("QA Automation Specialist", False), ("Product Manager", False)]:
+    assert bool(ns["relevant"](_t)) == _w, f"nocode-ai title FAIL {_t}"
 fails = 0
 for kind, text, want in CASES:
     got = {"years": lambda t: Y(t), "perm": lambda t: ns["perm_posting"](t), "yany": lambda t: Y(t, True), "degree": lambda t: bool(D(t)), "sponsor": lambda t: bool(NS(t)), "timing": lambda t: bool(TP(t)), "domain": lambda t: bool(DOM(t)), "eng": lambda t: bool(ENG(t)), "title_ok": lambda t: bool(REL(t)), "roleexp": lambda t: bool(ns["role_experience_problem"](t)), "reqgap": lambda t: RG(t[0], t[1]), "senior": lambda t: bool(ns["senior_in_jd"]("Financial Analyst", t))}[kind](text)
