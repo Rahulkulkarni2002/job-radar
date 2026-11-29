@@ -2,23 +2,6 @@
  "found": "2026-11-29",
  "jobs": [
   {
-   "company": "Machinify",
-   "what_they_do": "Healthcare payment intelligence software for health plans",
-   "title": "Analyst, AI Enablement & Value Creation",
-   "location": "Dallas, TX (on-site)",
-   "url": "https://www.linkedin.com/jobs/view/4485854409",
-   "posted": "2026-11-27",
-   "years": "Two to four years of professional experience in analytics, consulting, operations, product, or an engineering-adjacent role",
-   "pay": "$80,000 - $85,000",
-   "sponsorship": "has filed H-1Bs",
-   "coding": "\"Working knowledge of at least one scripting language, Python or JavaScript preferred\"",
-   "what_you_build": "Skills, MCP integrations, agents and automated workflows in Claude Code, Claude Cowork, ChatGPT and Codex, plus the adoption dashboard for the program.",
-   "why_fit": "Operations/analytics background accepted; hands-on Claude Code building is one of three stated demands.",
-   "caution": "Only about a third building; the rest is project leadership and value measurement. E-Verify is mentioned, sponsorship is not.",
-   "verified": true,
-   "h1b_n": 2
-  },
-  {
    "company": "Raymond James",
    "what_they_do": "Financial services and investment bank",
    "title": "AI Business Enablement Analyst",
@@ -68,23 +51,6 @@
    "caution": "Low starting pay. Part of the role is market and tool research rather than building.",
    "verified": true,
    "h1b_n": 7
-  },
-  {
-   "company": "United Community Bank",
-   "what_they_do": "Regional bank headquartered in Greenville, SC",
-   "title": "AI Development and Enablement Analyst",
-   "location": "Greenville, SC",
-   "url": "https://www.linkedin.com/jobs/view/4477708422",
-   "posted": "2026-11-10",
-   "years": "2+ years of experience in technology, business analysis, data analysis, automation, software support, digital transformation, enterprise applications, or a related technology role preferred",
-   "pay": "$60,466 - $93,119",
-   "sponsorship": "has filed H-1Bs",
-   "coding": "None required; Microsoft Copilot Studio, Microsoft 365 Copilot and workflow automation tools",
-   "what_you_build": "AI agents in Microsoft Copilot Studio: instructions, prompts, knowledge sources, connectors and structured testing before release.",
-   "why_fit": "Business Analytics degree is named; the work is agent building and prompt design, not software engineering.",
-   "caution": "Bank environment with heavy governance and testing. Regional banks often do not sponsor; posting is silent.",
-   "verified": true,
-   "h1b_n": 1
   },
   {
    "company": "Widener University",
@@ -219,23 +185,6 @@
    "what_you_build": "After learning one business process by hand (for example unpaid insurance claims), the tools and automations that do that work, built with AI coding agents.",
    "why_fit": "Finance/billing background maps directly to the claims work, and the job is building with AI coding agents without being an engineer.",
    "caution": "Five days in office and a stated intense pace. He would start by doing manual operations work before building. Startup, sponsorship unknown.",
-   "verified": true,
-   "h1b_n": 0
-  },
-  {
-   "company": "First United Bank",
-   "what_they_do": "Community bank in Texas and Oklahoma with a mortgage division",
-   "title": "Mortgage AI Solutions Specialist",
-   "location": "Plano, TX",
-   "url": "https://www.linkedin.com/jobs/view/4483749839",
-   "posted": "2026-11-17",
-   "years": "2-3 years of professional experience in an operational, analytical, or process-focused role",
-   "pay": "Not stated",
-   "sponsorship": "unknown",
-   "coding": "None stated; low-code tools and approved AI platforms",
-   "what_you_build": "Prompts, agents, workflows and integrations for mortgage processes on approved low-code and AI platforms, from evaluation through go-live.",
-   "why_fit": "Asks for operational/analytical experience, which matches his finance operations background.",
-   "caution": "Sits inside a mortgage business; includes research, governance and documentation work. Pay not stated.",
    "verified": true,
    "h1b_n": 0
   },
