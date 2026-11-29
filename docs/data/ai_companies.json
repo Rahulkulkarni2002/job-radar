@@ -22,27 +22,6 @@
    "scanned": false
   },
   {
-   "company": "Ramp",
-   "what_they_do": "Corporate cards and finance automation software",
-   "role_titles": [
-    "AI Operations Specialist | Enablement",
-    "AI Operations Specialist | Agentic Workflows",
-    "AI Solutions Strategist"
-   ],
-   "example_url": "https://careers.redpoint.com/companies/ramp-2/jobs/57190561-ai-operations-specialist-enablement",
-   "careers_url": "https://jobs.ashbyhq.com/ramp",
-   "ats": "ashby",
-   "ats_slug": "ramp",
-   "entry_level_evidence": "Enablement role asks 2-5 years in product ops/BizOps/strategy; ran a Summer 2026 AI Operations Internship",
-   "sponsorship": "known sponsor",
-   "sponsorship_note": "general knowledge of H-1B filings, not checked this session",
-   "pay": "$114,200-$184,100 + equity (NYC)",
-   "verified": false,
-   "note": "Strong fit but asks 2+ years.",
-   "group": "later",
-   "scanned": true
-  },
-  {
    "company": "Silna Health",
    "what_they_do": "Automates insurance prior authorizations for healthcare providers",
    "role_titles": [
@@ -161,27 +140,6 @@
    "scanned": false
   },
   {
-   "company": "Rogo",
-   "what_they_do": "AI research assistant for investment banks and investors",
-   "role_titles": [
-    "Forward Deployed Investor",
-    "Forward Deployed, Equity Research",
-    "Forward Deployed, Asset Management"
-   ],
-   "example_url": "https://jobs.thrivecap.com/companies/rogo-2-5b85e7f6-0093-4699-81a6-bb8642faf5b2/jobs/85544748-forward-deployed-investor",
-   "careers_url": "https://jobs.thrivecap.com/companies/rogo-2-5b85e7f6-0093-4699-81a6-bb8642faf5b2",
-   "ats": "unknown",
-   "ats_slug": "",
-   "entry_level_evidence": "Years not stated; team described as former bankers and investors; listings tagged mid-level",
-   "sponsorship": "unknown",
-   "sponsorship_note": "No statement seen",
-   "pay": "$90K-$225K / $150K-$200K (aggregator figures)",
-   "verified": false,
-   "note": "Needs finance domain experience; apply only if you can show banking or investing knowledge.",
-   "group": "later",
-   "scanned": false
-  },
-  {
    "company": "Palantir",
    "what_they_do": "Data and AI platforms for governments and enterprises",
    "role_titles": [
@@ -266,25 +224,6 @@
    "scanned": false
   },
   {
-   "company": "OpenAI",
-   "what_they_do": "Maker of ChatGPT and GPT models",
-   "role_titles": [
-    "AI Deployment Manager"
-   ],
-   "example_url": "https://openai.com/careers/ai-deployment-manager-san-francisco/",
-   "careers_url": "https://openai.com/careers",
-   "ats": "other",
-   "ats_slug": "",
-   "entry_level_evidence": "Not entry level; post-sales enablement and training role for experienced hires",
-   "sponsorship": "known sponsor",
-   "sponsorship_note": "general knowledge of H-1B filings, not checked this session",
-   "pay": "$162K-$230K + equity",
-   "verified": false,
-   "note": "Stretch target; keep for 1-2 years out unless a new grad cohort appears.",
-   "group": "later",
-   "scanned": false
-  },
-  {
    "company": "Anthropic",
    "what_they_do": "Maker of the Claude AI models",
    "role_titles": [
@@ -325,25 +264,6 @@
    "scanned": false
   },
   {
-   "company": "Cresta",
-   "what_they_do": "AI coaching and agents for contact centers",
-   "role_titles": [
-    "AI Deployment Manager"
-   ],
-   "example_url": "https://job-boards.greenhouse.io/cresta/jobs/5078921008",
-   "careers_url": "https://job-boards.greenhouse.io/cresta",
-   "ats": "greenhouse",
-   "ats_slug": "cresta",
-   "entry_level_evidence": "Tagged mid level; wants experience leading AI/SaaS implementations",
-   "sponsorship": "unknown",
-   "sponsorship_note": "No statement seen",
-   "pay": "$120K-$175K + bonus + equity (US remote)",
-   "verified": false,
-   "note": "Not entry level; check the board for associate or analyst versions.",
-   "group": "later",
-   "scanned": true
-  },
-  {
    "company": "Tennr",
    "what_they_do": "AI that processes patient referrals for healthcare providers",
    "role_titles": [
@@ -360,120 +280,6 @@
    "verified": false,
    "note": "Level is unclear between listings; read the live posting carefully.",
    "group": "entry",
-   "scanned": false
-  },
-  {
-   "company": "EvenUp",
-   "what_they_do": "AI drafting tools for personal injury law firms",
-   "role_titles": [
-    "Forward Deployed AI Strategist"
-   ],
-   "example_url": "https://startup.jobs/forward-deployed-ai-strategist-evenup-7741733",
-   "careers_url": "https://www.evenuplaw.com/careers",
-   "ats": "unknown",
-   "ats_slug": "",
-   "entry_level_evidence": "Years not shown; hands-on prototyping and retrieval tuning",
-   "sponsorship": "unknown",
-   "sponsorship_note": "No statement seen",
-   "pay": "$140,000-$160,000",
-   "verified": false,
-   "note": "Leans technical, your RAG project is directly relevant; careers URL not confirmed.",
-   "group": "later",
-   "scanned": false
-  },
-  {
-   "company": "Cursor (Anysphere)",
-   "what_they_do": "AI code editor for software teams",
-   "role_titles": [
-    "Forward Deployed Strategist"
-   ],
-   "example_url": "https://jobs.thrivecap.com/companies/anysphere-2/jobs/87458891-forward-deployed-strategist",
-   "careers_url": "https://cursor.com/careers",
-   "ats": "other",
-   "ats_slug": "",
-   "entry_level_evidence": "No years stated; expects executive presence plus some Python/JS",
-   "sponsorship": "unknown",
-   "sponsorship_note": "No statement seen",
-   "pay": "Not posted for this role",
-   "verified": false,
-   "note": "Executive-facing, likely wants consulting experience; a stretch for a new grad.",
-   "group": "later",
-   "scanned": false
-  },
-  {
-   "company": "Varick Agents",
-   "what_they_do": "Builds custom AI agents for enterprises",
-   "role_titles": [
-    "Forward Deployed Strategist"
-   ],
-   "example_url": "https://www.career.com/job/varick-agents/forward-deployed-strategist/j202604050412218311586",
-   "careers_url": "",
-   "ats": "unknown",
-   "ats_slug": "",
-   "entry_level_evidence": "Unknown; posted April 2026",
-   "sponsorship": "unknown",
-   "sponsorship_note": "No statement seen",
-   "pay": "$140,000-$180,000 (San Francisco)",
-   "verified": false,
-   "note": "Tiny startup; careers page not found, apply via the listing.",
-   "group": "later",
-   "scanned": false
-  },
-  {
-   "company": "Workhelix",
-   "what_they_do": "Helps enterprises measure and plan AI adoption",
-   "role_titles": [
-    "Forward Deployed Strategist"
-   ],
-   "example_url": "https://www.tealhq.com/job/forward-deployed-strategist_7ea1ad3bf185e47f1654900a68418e3874b28",
-   "careers_url": "",
-   "ats": "unknown",
-   "ats_slug": "",
-   "entry_level_evidence": "Unknown; posted August 2026",
-   "sponsorship": "unknown",
-   "sponsorship_note": "No statement seen",
-   "pay": "$145K-$225K",
-   "verified": false,
-   "note": "Example URL may point to a different company's listing with the same title; verify.",
-   "group": "later",
-   "scanned": false
-  },
-  {
-   "company": "Zip",
-   "what_they_do": "Procurement intake and approval workflow software",
-   "role_titles": [
-    "AI Solutions Consultant"
-   ],
-   "example_url": "https://builtin.com/job/ai-solutions-consultant/8591163",
-   "careers_url": "https://ziphq.com/careers",
-   "ats": "unknown",
-   "ats_slug": "",
-   "entry_level_evidence": "Tagged mid level; wants experience with agent builders like n8n or Glean",
-   "sponsorship": "unknown",
-   "sponsorship_note": "No statement seen",
-   "pay": "$130,000-$150,000 (remote US/Canada), posted Feb 2026",
-   "verified": false,
-   "note": "No-code agent building role; years required not confirmed.",
-   "group": "later",
-   "scanned": false
-  },
-  {
-   "company": "Zapier",
-   "what_they_do": "No-code app automation platform",
-   "role_titles": [
-    "Automation Strategist"
-   ],
-   "example_url": "https://www.builtinnyc.com/job/automation-strategist/8706700",
-   "careers_url": "https://zapier.com/jobs",
-   "ats": "unknown",
-   "ats_slug": "",
-   "entry_level_evidence": "IC4-IC5, senior",
-   "sponsorship": "unknown",
-   "sponsorship_note": "Remote-first company; no statement seen",
-   "pay": "$119K-$238K",
-   "verified": false,
-   "note": "Not entry level; useful mainly as a skills target (build Zaps and agents for a portfolio).",
-   "group": "later",
    "scanned": false
   },
   {
@@ -532,27 +338,6 @@
    "note": "Class of 2026 posting may be closed; look for a Class of 2027 one.",
    "group": "entry",
    "scanned": false
-  },
-  {
-   "company": "Harvey",
-   "what_they_do": "AI assistant for law firms and legal teams",
-   "role_titles": [
-    "Technology Enablement Analyst",
-    "Customer Trust Analyst",
-    "Business Operations Associate"
-   ],
-   "example_url": "https://app.welcometothejungle.com/jobs/DUyWUdtJ/company",
-   "careers_url": "https://jobs.ashbyhq.com/harvey",
-   "ats": "ashby",
-   "ats_slug": "harvey",
-   "entry_level_evidence": "Analyst levels not shown; Business Operations Associate asks 4-6+ years",
-   "sponsorship": "unknown",
-   "sponsorship_note": "No statement seen",
-   "pay": "Business Operations Associate $132.2K-$198.4K",
-   "verified": false,
-   "note": "No clear entry-level AI deployment role found.",
-   "group": "later",
-   "scanned": true
   },
   {
    "company": "Distyl AI",
@@ -615,46 +400,6 @@
    "scanned": false
   },
   {
-   "company": "Accenture",
-   "what_they_do": "Global IT and consulting services firm",
-   "role_titles": [
-    "Technology Development Program (TDP) - Artificial Intelligence Analyst - NAELFY26",
-    "Data and AI Analyst"
-   ],
-   "example_url": "https://www.dice.com/job-detail/61ca800e-bd83-42c1-9c99-135ae07e8329",
-   "careers_url": "https://www.accenture.com/us-en/careers",
-   "ats": "workday",
-   "ats_slug": "",
-   "entry_level_evidence": "Entry level program; AI track trains you to certify in Claude as a 'Claude Analyst'",
-   "sponsorship": "says no sponsorship",
-   "sponsorship_note": "US job pages require work authorization that does not now or in the future need visa sponsorship",
-   "pay": "Aggregator shows $47K-$64K (Chicago); federal Data and AI Analyst $61,700-$109,400",
-   "verified": false,
-   "note": "Great title match but the no-sponsorship rule likely rules it out for F-1/H-1B.",
-   "group": "no",
-   "scanned": false
-  },
-  {
-   "company": "S&P Global",
-   "what_they_do": "Financial data, ratings and index provider",
-   "role_titles": [
-    "Associate, AI Solutions and Enablement",
-    "Associate, Applied AI Solutions"
-   ],
-   "example_url": "https://4dayweek.io/job/associate-ai-solutions-and-enablement-at-sandp-global-dd474d51",
-   "careers_url": "https://careers.spglobal.com/jobs",
-   "ats": "workday",
-   "ats_slug": "",
-   "entry_level_evidence": "Associate level; maps workflows, prototypes AI tools, runs training for business teams",
-   "sponsorship": "says no sponsorship",
-   "sponsorship_note": "Listing says limited to persons with indefinite right to work in the United States",
-   "pay": "Not shown",
-   "verified": false,
-   "note": "Good task match but the right-to-work line likely blocks F-1; check each posting separately.",
-   "group": "no",
-   "scanned": false
-  },
-  {
    "company": "JPMorgan Chase",
    "what_they_do": "Largest US bank",
    "role_titles": [
@@ -672,44 +417,6 @@
    "verified": false,
    "note": "Search their site for 'AI Enablement' in US locations; the one found was London.",
    "group": "entry",
-   "scanned": false
-  },
-  {
-   "company": "Wells Fargo",
-   "what_they_do": "Large US retail and commercial bank",
-   "role_titles": [
-    "Risk Analytics Associate (Agentic AI)"
-   ],
-   "example_url": "https://www.wellsfargojobs.com/en/jobs/r-568929/risk-analytics-associate-agentic-ai/",
-   "careers_url": "https://www.wellsfargojobs.com/",
-   "ats": "other",
-   "ats_slug": "",
-   "entry_level_evidence": "Associate title; years and location not shown",
-   "sponsorship": "known sponsor",
-   "sponsorship_note": "general knowledge of H-1B filings, not checked this session; many Wells Fargo postings say sponsorship not available for the role",
-   "pay": "Not shown",
-   "verified": false,
-   "note": "Check the sponsorship line on the posting; it varies by role.",
-   "group": "later",
-   "scanned": false
-  },
-  {
-   "company": "Metropolitan Commercial Bank",
-   "what_they_do": "New York commercial bank",
-   "role_titles": [
-    "Applied AI Analyst"
-   ],
-   "example_url": "https://www.tealhq.com/job/applied-ai-analyst_7ea1aa4049d9abba9fd7c05b08ad422f186b3",
-   "careers_url": "",
-   "ats": "unknown",
-   "ats_slug": "",
-   "entry_level_evidence": "Not stated; supports design, configuration, testing and monitoring of applied AI",
-   "sponsorship": "unknown",
-   "sponsorship_note": "Small bank, no statement seen",
-   "pay": "$120,000-$150,000 (NYC hybrid)",
-   "verified": false,
-   "note": "Configuration-heavy analyst role that fits well; sponsorship is the open question.",
-   "group": "later",
    "scanned": false
   },
   {
