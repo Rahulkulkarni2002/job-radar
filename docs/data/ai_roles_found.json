@@ -32,21 +32,6 @@
    "verified": true
   },
   {
-   "company": "LlamaIndex",
-   "what_they_do": "Framework and platform for AI agents over documents",
-   "title": "GTM Engineer",
-   "location": "San Francisco (remote option listed)",
-   "url": "https://jobs.ashbyhq.com/llamaindex/3e7dfcda-dd8d-47d2-ba6b-7ab5479bfddd",
-   "posted": "2026-11-26",
-   "years": "1+ years in GTM engineering, RevOps engineering or technical sales/marketing operations at a B2B SaaS company",
-   "pay": "$120K - $180K + equity",
-   "sponsorship": "unknown",
-   "coding": "Python and REST APIs plus working SQL",
-   "why_fit": "Builds Claude-based agents, MCP skills and automations for the GTM team.",
-   "caution": "Requires deep HubSpot administration and Clay/Apollo experience; range tops at $180K.",
-   "verified": true
-  },
-  {
    "company": "Raymond James",
    "what_they_do": "Financial services and investment bank",
    "title": "AI Business Enablement Analyst",
@@ -137,51 +122,6 @@
    "verified": true
   },
   {
-   "company": "Justworks",
-   "what_they_do": "Payroll, benefits and HR platform for SMBs",
-   "title": "Associate GTM Engineer",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8383270?gh_jid=8383270",
-   "posted": "2026-11-12",
-   "years": "2-3 years in Salesforce administration, marketing operations, business systems or a related technical GTM role",
-   "pay": "$98,000 - $122,000",
-   "sponsorship": "has filed H-1Bs",
-   "coding": "working Python or JavaScript/TypeScript, Git basics, SQL",
-   "why_fit": "Associate-level GTM engineer that asks for evidence of an agent or script you built.",
-   "caution": "Asks 2-3 years and hands-on Salesforce and marketing-ops fluency. Company has filed H-1Bs before, but check this posting for \"sponsor\" before applying.",
-   "verified": true
-  },
-  {
-   "company": "Hello Patient",
-   "what_they_do": "Voice AI agents for healthcare practices",
-   "title": "AI Agent Product Manager, Agent Deployment",
-   "location": "Austin, TX (also listed for New York)",
-   "url": "https://jobs.ashbyhq.com/hellopatient/01134b55-bbf6-47e7-8402-0a702aeb9128",
-   "posted": "2026-11-11",
-   "years": "1+ years in conversational design, voice user experience or a closely related field",
-   "pay": "$110K - $145K + equity",
-   "sponsorship": "unknown",
-   "coding": "prompt engineering and agent configuration; no language named",
-   "why_fit": "Builds and tunes customer voice agents: prompts, flows, RAG knowledge bases, evals.",
-   "caution": "Wants prior conversation-design or agent-building work experience.",
-   "verified": true
-  },
-  {
-   "company": "EliseAI",
-   "what_they_do": "AI agents for housing and healthcare operations",
-   "title": "Product Operations Associate, Finance Transformation - Future Platforms | Housing",
-   "location": "New York City; Toronto",
-   "url": "https://jobs.ashbyhq.com/EliseAI/ace2ba35-b2fa-41a2-a3da-e9279241d3da",
-   "posted": "2026-11-10",
-   "years": "1-2 years of experience in audit or assurance at a Big Four or other accounting firm",
-   "pay": "$100,000 - $160,000",
-   "sponsorship": "has filed H-1Bs",
-   "coding": "none seen",
-   "why_fit": "Launches AI finance-operations products for customers; finance background is relevant.",
-   "caution": "Asks audit/assurance experience specifically; implementation more than agent building. Company has filed H-1Bs before, but check this posting for \"sponsor\" before applying.",
-   "verified": true
-  },
-  {
    "company": "Sim",
    "what_they_do": "Platform for building AI agent workflows",
    "title": "Founding GTM",
@@ -254,21 +194,6 @@
    "coding": "low-code/no-code tools, workflows, scripts or APIs; 'without being a full-time engineer'",
    "why_fit": "Designs and deploys agent workflows for customers; explicitly not a full-time engineering role.",
    "caution": "Pay not listed; wants client-facing consulting or implementation experience; posted 25 days ago.",
-   "verified": true
-  },
-  {
-   "company": "Outset",
-   "what_they_do": "AI-moderated customer research interviews",
-   "title": "Revenue Operations Associate",
-   "location": "San Francisco (remote option listed)",
-   "url": "https://jobs.ashbyhq.com/outset/2b8653a3-f61c-4b25-9b0a-65cf022722db",
-   "posted": "2026-11-02",
-   "years": "1-3 years in Revenue Operations, Sales Operations or an adjacent seat at a B2B SaaS company",
-   "pay": "$125K - $150K + equity",
-   "sponsorship": "unknown",
-   "coding": "none required; builds n8n workflows, uses Claude/ChatGPT",
-   "why_fit": "RevOps seat that builds n8n and AI automations for the sales team.",
-   "caution": "Hands-on Salesforce administration is required; posted 26 days ago.",
    "verified": true
   }
  ]
