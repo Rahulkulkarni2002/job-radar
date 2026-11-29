@@ -41,26 +41,6 @@
    "scanned": false
   },
   {
-   "company": "Rokt",
-   "what_they_do": "Ecommerce ads and checkout offers platform",
-   "role_titles": [
-    "AI Operations Accelerator (New Grad)",
-    "AI Operations - Rokt Residency"
-   ],
-   "example_url": "https://apply.workable.com/rokt/jobs/view/6D9BD8CE22",
-   "careers_url": "https://apply.workable.com/rokt/",
-   "ats": "other",
-   "ats_slug": "",
-   "entry_level_evidence": "New grad program; May 2026 posting closed 6/1/2026; residency posted 2026-11-06 starts Jan 12 2027 (18 weeks)",
-   "sponsorship": "known sponsor",
-   "sponsorship_note": "Jobright says Rokt has a track record of H-1B sponsorship; not role specific",
-   "pay": "$85K-$110K base ($90K-$121K total); residency $85K-$125K annualised",
-   "verified": false,
-   "note": "Residency is a short contract, check if OPT works and whether it converts to full time.",
-   "group": "entry",
-   "scanned": false
-  },
-  {
    "company": "Greenlite AI",
    "what_they_do": "AI agents for bank compliance and AML reviews",
    "role_titles": [
@@ -76,25 +56,6 @@
    "pay": "$90K-$105K (San Francisco)",
    "verified": false,
    "note": "Confirm visa stance with the founders first.",
-   "group": "entry",
-   "scanned": false
-  },
-  {
-   "company": "Valerie Health",
-   "what_they_do": "AI front office for independent medical practices",
-   "role_titles": [
-    "AI Operations Specialist"
-   ],
-   "example_url": "https://jobs.generalcatalyst.com/companies/valerie-health-2/jobs/75481246-operations-specialist",
-   "careers_url": "https://jobs.generalcatalyst.com/companies/valerie-health-2",
-   "ats": "unknown",
-   "ats_slug": "",
-   "entry_level_evidence": "Posting encourages early-career candidates",
-   "sponsorship": "unknown",
-   "sponsorship_note": "No statement seen",
-   "pay": "",
-   "verified": false,
-   "note": "Small startup in San Francisco; pay not shown in search results.",
    "group": "entry",
    "scanned": false
   },
@@ -242,26 +203,6 @@
    "note": "Watch the board for the associate cohort posting; the titles listed are senior, not the entry role.",
    "group": "entry",
    "scanned": true
-  },
-  {
-   "company": "Mercor",
-   "what_they_do": "Hires human experts to train and evaluate AI models",
-   "role_titles": [
-    "Enterprise AI Associate",
-    "Strategy & Operations Associate"
-   ],
-   "example_url": "https://jobs.generalcatalyst.com/companies/mercor/jobs/77523305-enterprise-ai-associate",
-   "careers_url": "https://jobs.generalcatalyst.com/companies/mercor",
-   "ats": "unknown",
-   "ats_slug": "",
-   "entry_level_evidence": "Both ask 1-3 years in consulting, operations or strategy",
-   "sponsorship": "unknown",
-   "sponsorship_note": "No statement seen",
-   "pay": "$110K-$150K + equity (Enterprise AI Associate)",
-   "verified": false,
-   "note": "Fast-paced, long hours reported; internships can count toward the 1-3 years.",
-   "group": "entry",
-   "scanned": false
   },
   {
    "company": "Tennr",
