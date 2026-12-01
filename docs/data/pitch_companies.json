@@ -1,0 +1,257 @@
+{
+ "found": "2026-12-01",
+ "companies": [
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Kapa.ai",
+   "what_they_do": "AI assistant that answers developer questions from a company's technical docs",
+   "why_similar": "Almost the same product as OMNI: search the docs, answer only from them",
+   "who": "Founder or Head of Solutions",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Inkeep",
+   "what_they_do": "AI support agent that answers from developer docs and help content",
+   "why_similar": "Same idea as OMNI, sold to software companies",
+   "who": "Founder or Head of Customer Engineering",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "RunLLM",
+   "what_they_do": "AI support engineer that answers technical questions from docs and tickets",
+   "why_similar": "Docs question-answering with accuracy checks, like your 15-question test",
+   "who": "Founder or Head of Deployment",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Mendable",
+   "what_they_do": "Chat and search over a company's documentation",
+   "why_similar": "Docs search plus answers",
+   "who": "Founder",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Glean",
+   "what_they_do": "Company-wide AI search and assistants over internal documents",
+   "why_similar": "Search first, then answer, at enterprise scale",
+   "who": "Manager in Solutions or AI Outcomes; large company, pick a team lead",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Decagon",
+   "what_they_do": "AI customer support agents for enterprises",
+   "why_similar": "Agents that answer from a company's knowledge base",
+   "who": "Head of Solutions or Agent Product Manager lead",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Sierra",
+   "what_they_do": "AI customer service agents for large consumer brands",
+   "why_similar": "Agents grounded in company policies and docs",
+   "who": "Head of Agent Development",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Hebbia",
+   "what_they_do": "AI document research tool for finance and law",
+   "why_similar": "Answers questions from large sets of documents",
+   "who": "Head of AI Strategy or Solutions lead",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Silna Health",
+   "what_they_do": "AI agents that read healthcare and insurance documents",
+   "why_similar": "Pulls answers out of documents and checks accuracy",
+   "who": "Jeffrey Morelli, CEO and co-founder",
+   "who_source": "Company profiles"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Greenlite AI (now Bretton AI)",
+   "what_they_do": "AI agents for bank compliance reviews",
+   "why_similar": "Agents that read documents and write findings",
+   "who": "Will Lawrence, CEO and co-founder",
+   "who_source": "Company profiles"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "AUI (Augmented Intelligence)",
+   "what_they_do": "Platform for enterprise AI agents that follow company rules",
+   "why_similar": "Agents that must stick to the source material",
+   "who": "Ori Cohen, co-founder and Chief Product Officer",
+   "who_source": "Company site"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "EliseAI",
+   "what_they_do": "AI agents for housing and healthcare operations",
+   "why_similar": "Agents answering from property and practice information",
+   "who": "Head of AI Operations",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Cresta",
+   "what_they_do": "AI coaching and agents for contact centers",
+   "why_similar": "Knowledge-grounded answers for support teams",
+   "who": "Deployment or Solutions manager",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Engtal",
+   "what_they_do": "Recruiting firm hiring its first AI person",
+   "why_similar": "They want someone to build Claude tools for staff",
+   "who": "Christopher Atiyah, CEO and co-founder",
+   "who_source": "Company profiles"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "TrendSpider",
+   "what_they_do": "Charting and automated technical analysis for traders",
+   "why_similar": "Scans markets and gives traders signals, like TradyMe",
+   "who": "Dan Ushman, founder and CEO; Ruslan Lagutin, CTO",
+   "who_source": "Company About page"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Tickeron",
+   "what_they_do": "AI trading robots and machine learning forecasts",
+   "why_similar": "Closest match: ML predictions sold to traders",
+   "who": "Sergey Savastiouk, founder and CEO",
+   "who_source": "Company profiles"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Trade Ideas",
+   "what_they_do": "AI stock scanner that suggests trades",
+   "why_similar": "AI picks trade ideas from market data",
+   "who": "Dan Mirkin, CEO and co-founder",
+   "who_source": "Company About page"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Alpaca",
+   "what_they_do": "Trading API used by people who build trading bots",
+   "why_similar": "Their customers build what you built",
+   "who": "Hitoshi Harada, co-founder and Chief Product Officer",
+   "who_source": "Company docs"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Composer",
+   "what_they_do": "App for building automated trading strategies, with an AI tool",
+   "why_similar": "Automated strategies for retail traders. Based in Toronto, so not an OPT job",
+   "who": "Ben Rollert, co-founder and CEO",
+   "who_source": "News profile"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Kavout",
+   "what_they_do": "AI stock and crypto ranking signals for investors",
+   "why_similar": "ML scores that predict short-term moves",
+   "who": "Founder or Head of Research",
+   "who_source": ""
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "data",
+   "company": "Amberdata",
+   "what_they_do": "Crypto market data and research for institutions",
+   "why_similar": "Same raw material: crypto market data",
+   "who": "Michael Marshall, Head of Research (verify); Shawn Douglass, CEO",
+   "who_source": "Company posts"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "data",
+   "company": "Kaiko",
+   "what_they_do": "Crypto market data provider",
+   "why_similar": "Supplies the kind of candle data TradyMe learns from",
+   "who": "Head of Research or Data Product lead",
+   "who_source": ""
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "data",
+   "company": "Glassnode",
+   "what_they_do": "Crypto on-chain and market analytics",
+   "why_similar": "Analytics and indicators for crypto traders",
+   "who": "Head of Research or Product",
+   "who_source": ""
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "data",
+   "company": "Messari",
+   "what_they_do": "Crypto research and data platform, with AI tools",
+   "why_similar": "Research and signals on crypto markets",
+   "who": "Head of Research or Product",
+   "who_source": ""
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "data",
+   "company": "Nansen",
+   "what_they_do": "Crypto analytics with AI signals",
+   "why_similar": "AI-driven signals for crypto traders",
+   "who": "Head of Research or Product",
+   "who_source": ""
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "apps",
+   "company": "Robinhood",
+   "what_they_do": "Retail trading app; has filed H-1Bs",
+   "why_similar": "Large retail trading product with data and ML teams",
+   "who": "Analytics or data science manager, not executives",
+   "who_source": ""
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "apps",
+   "company": "Coinbase",
+   "what_they_do": "Crypto exchange; has filed H-1Bs",
+   "why_similar": "Crypto trading at scale, with ML and analytics teams",
+   "who": "Analytics or data science manager, not executives",
+   "who_source": ""
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "apps",
+   "company": "Kraken",
+   "what_they_do": "Crypto exchange",
+   "why_similar": "Crypto trading products and market data",
+   "who": "Analytics or product manager",
+   "who_source": ""
+  }
+ ]
+}
