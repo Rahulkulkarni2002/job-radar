@@ -1,5 +1,5 @@
 {
- "found": "2026-12-01",
+ "found": "2026-12-02",
  "companies": [
   {
    "similar_to": "OMNI",
@@ -180,6 +180,294 @@
    "why_similar": "ML scores that predict short-term moves",
    "who": "Alex Lu, founder",
    "who_source": "https://www.kavout.com/about-us"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "VantagePoint AI",
+   "what_they_do": "AI software forecasting short-term price trends for stocks, forex, commodities and crypto",
+   "why_similar": "Predicts short-term price direction across forex, gold and crypto, with charts",
+   "who": "Lane Mendelsohn, president",
+   "who_source": "https://contentenginellc.com/?p=497321"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "NexusTrade",
+   "what_they_do": "AI platform that turns plain-English ideas into backtested trading strategies",
+   "why_similar": "A one-person AI trading assistant with backtests, paper trading and live trading",
+   "who": "Austin Starks, founder and CEO",
+   "who_source": "https://eodhd.com/financial-academy/our-clients/how-a-fintech-startup-built-an-ai-driven-trading-platform-with-eodhd-data"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Token Metrics",
+   "what_they_do": "AI ratings and trading signals for crypto tokens, with trading built in",
+   "why_similar": "Machine learning crypto signals paired with trade execution",
+   "who": "Ian Balina, founder and CEO",
+   "who_source": "https://ffnews.com/newsarticle/cryptocurrency/token-metrics-launches-ai-powered-crypto-trading-for-smarter-faster-transactions/"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Danelfin",
+   "what_they_do": "AI scores from 1 to 10 for a stock's odds of beating the market",
+   "why_similar": "A machine learning model that predicts short-term outperformance",
+   "who": "Tomás Diago, founder and CEO (from company databases, check on LinkedIn)",
+   "who_source": "https://www.cbinsights.com/company/danelfin/people"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Intellectia AI",
+   "what_they_do": "AI stock picker and swing trading signals for retail investors",
+   "why_similar": "Generates AI trade signals and connects to brokers to place trades",
+   "who": "Fei Chen, founder and CEO",
+   "who_source": "https://www.webull.com/news/15542828510654464"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Lumiwealth (Lumibot)",
+   "what_they_do": "Open-source Python library for backtesting and live trading bots",
+   "why_similar": "Python backtests and live trading bots through broker APIs",
+   "who": "Robert Grzesik, CEO",
+   "who_source": "https://baldambition.buzzsprout.com/2455310/episodes/17901351-vibe-trading-botspot-hits-the-spot"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "QuantConnect",
+   "what_they_do": "Open-source cloud platform for backtesting and live algorithmic trading",
+   "why_similar": "Backtests with realistic fees and live trading, including crypto and forex",
+   "who": "Jared Broad, founder and CEO",
+   "who_source": "https://www.interactivebrokers.com/campus/ibkr-quant-news/interview-with-jared-broad-ceo-quantconnect-part-i/"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Numerai",
+   "what_they_do": "Hedge fund that trades on machine learning models built by data scientists",
+   "why_similar": "Built on machine learning models that predict prices",
+   "who": "Richard Craib, founder and CEO",
+   "who_source": "https://decrypt.co/349433"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Surmount",
+   "what_they_do": "Platform where users build, backtest and run automated investing strategies",
+   "why_similar": "Strategy building, backtesting and automated broker execution in one product",
+   "who": "Logan Weaver, founder and CEO",
+   "who_source": "https://www.prnewswire.com/news-releases/surmount-launches-powerful-new-features-to-serve-growing-ai-investor-base-302526544.html"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Option Alpha",
+   "what_they_do": "No-code platform to backtest and automate options and stock trading bots",
+   "why_similar": "Backtesting, paper trading and automated orders through connected brokers",
+   "who": "Jack Slocum, CEO and founder",
+   "who_source": "https://optionalpha.com/team"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Coinrule",
+   "what_they_do": "No-code rule builder that automates crypto and stock trading (London)",
+   "why_similar": "Automated crypto trading through exchange APIs, with an Alpaca connection",
+   "who": "Gabriele Musella, co-founder and CEO",
+   "who_source": "https://tools.prnewswire.com/en-us/live/20813/release/20260225EN95730"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Streetbeat",
+   "what_they_do": "AI investing tools for wealth managers, plus a retail AI investing app",
+   "why_similar": "AI-driven trade decisions executed through broker APIs",
+   "who": "Damián Scavo, founder and CEO",
+   "who_source": "https://theaiinsider.tech/2025/11/10/streetbeat-raises-15m-to-scale-ai-powered-trading-for-wealth-managers-increasing-client-capacity-and-aum-potential/"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "LevelFields",
+   "what_they_do": "AI that scans news and filings for events that move stock prices",
+   "why_similar": "Turns AI-detected patterns into short-term trade alerts",
+   "who": "Andrew Einhorn, co-founder and CEO",
+   "who_source": "https://coruzant.com/?p=25827"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Reflexivity (formerly Toggle AI)",
+   "what_they_do": "AI market intelligence that surfaces trade insights for investors",
+   "why_similar": "Uses machine learning on market data to flag likely price moves",
+   "who": "Jan Szilagyi, co-founder and CEO",
+   "who_source": "https://reflexivity.com/press"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Quiver Quantitative",
+   "what_they_do": "Alternative data and strategy tracking for retail investors",
+   "why_similar": "Data-driven signals and backtested strategies for retail traders",
+   "who": "James Kardatzke, co-founder and CEO",
+   "who_source": "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/quiver-quantitative-partners-with-new-constructs-to-bring-proven-sup-1196671"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "tools",
+   "company": "Prospero.ai",
+   "what_they_do": "AI signals app for stocks and options aimed at retail investors",
+   "why_similar": "Predictive AI signals for short-term stock moves, built by a tiny team",
+   "who": "Adam Plante, CEO (recent change, check on LinkedIn)",
+   "who_source": "https://cfotech.news/story/george-kailas-launches-aethon-fund-with-usd-50-million"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Mintlify",
+   "what_they_do": "Developer documentation platform with a built-in AI assistant",
+   "why_similar": "Its docs assistant answers technical questions from documentation and cites sources",
+   "who": "Han Wang, co-founder and CEO",
+   "who_source": "https://builtin.com/company/mintlify/faq/leadership-management"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Dosu",
+   "what_they_do": "AI that maintains engineering docs and answers questions in GitHub and Slack",
+   "why_similar": "Answers technical questions from a project's docs and code",
+   "who": "Devin Stein, founder and CEO",
+   "who_source": "https://www.everydev.ai/developers/dosu-ai"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "DocsBot AI",
+   "what_they_do": "Turns manuals and help articles into AI support agents",
+   "why_similar": "A chatbot trained on product documentation that answers with sources",
+   "who": "Aaron Edwards, founder and CEO",
+   "who_source": "https://docsbot.ai/about"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "ReadMe",
+   "what_they_do": "API documentation platform with an Ask AI assistant",
+   "why_similar": "Ask AI answers developer questions from a product's technical docs",
+   "who": "Gregory Koberger, founder and CEO",
+   "who_source": "https://readme.com/about"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "GitBook",
+   "what_they_do": "Documentation platform with an AI assistant",
+   "why_similar": "The assistant answers reader questions from published product docs",
+   "who": "Sara Tandowsky, CEO",
+   "who_source": "https://www.gitbook.com/about"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Unblocked",
+   "what_they_do": "AI assistant that answers engineers' questions from code and docs (Vancouver)",
+   "why_similar": "Retrieval-based answers to technical questions across docs and code",
+   "who": "Dennis Pilarinos, founder and CEO",
+   "who_source": "https://betakit.com/unblocked-raises-27-5-million-series-a-to-make-sure-developers-actually-understand-their-code/"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Onyx (formerly Danswer)",
+   "what_they_do": "Open-source AI search and chat over a company's internal knowledge",
+   "why_similar": "Open-source agents that answer questions from company documents",
+   "who": "Chris Weaver, co-founder and co-CEO",
+   "who_source": "https://www.techcrunch.com/2025/03/12/why-onyx-thinks-its-open-source-solution-will-win-enterprise-search/"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Biel.ai",
+   "what_they_do": "AI chat and search widget for technical documentation sites",
+   "why_similar": "Answers questions from technical docs and links to the source pages",
+   "who": "Founder (name not confirmed)",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Vectara",
+   "what_they_do": "Platform for building document-grounded assistants, with hallucination detection",
+   "why_similar": "Scores whether answers are faithful to the documents, like OMNI's evaluation",
+   "who": "Tallat Shafaat, co-founder and CEO (recent change, check on LinkedIn)",
+   "who_source": "https://semiwiki.com/ceo-interviews/375544-ceo-interview-with-tallat-m-shafaat-of-vectara/"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "Ragie",
+   "what_they_do": "Managed retrieval service for building document-grounded AI apps",
+   "why_similar": "Agentic retrieval that returns cited, grounded answers",
+   "who": "Bob Remeika, co-founder and CEO",
+   "who_source": "https://venturebeat.com/ai/ragie-debuts-enterprise-rag-as-a-service-raises-5-5m-seed"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "closest",
+   "company": "CustomGPT.ai",
+   "what_they_do": "No-code platform for building AI agents from business content",
+   "why_similar": "Focuses on answers that stay faithful to the source documents",
+   "who": "Alden Do Rosario, founder and CEO",
+   "who_source": "https://customgpt.ai/anti-hallucination-ai/"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Chatbase",
+   "what_they_do": "Platform for building AI support agents trained on company content",
+   "why_similar": "Agents answer customer questions from a company's knowledge base",
+   "who": "Yasser Elsaid, founder and CEO",
+   "who_source": "https://www.wboc.com/online_features/press_releases/chatbase-reaches-10m-arr-as-a-profitable-challenger-to-sierra-decagon-and-fin/article_ea903107-b04c-55a9-a12d-810797b1f35b.html"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Parahelp",
+   "what_they_do": "AI support agent that resolves tickets for software companies",
+   "why_similar": "An agent with tools that answers technical support questions",
+   "who": "Anker Ryhl, co-founder and CEO",
+   "who_source": "https://sacra.com/c/parahelp"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Duckie",
+   "what_they_do": "AI support agents for technical support teams",
+   "why_similar": "Answers technical product questions from docs and internal knowledge",
+   "who": "Joel Ritossa, co-founder and CTO",
+   "who_source": "https://ycombinator.com/companies/duckie"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Fini",
+   "what_they_do": "AI support agent focused on accurate answers for regulated industries",
+   "why_similar": "Built around answers grounded in the knowledge base",
+   "who": "Deepak Singla, co-founder and CEO",
+   "who_source": "https://pulse2.com/fini-profile-deepak-singla-interview/"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "agents",
+   "company": "Brainfish",
+   "what_they_do": "AI agents that give cited answers from help centers",
+   "why_similar": "Gives cited answers from a company's help content",
+   "who": "Daniel Kimber, co-founder and CEO",
+   "who_source": "https://www.businesswire.com/news/home/20250708586428/en"
   }
  ]
 }
