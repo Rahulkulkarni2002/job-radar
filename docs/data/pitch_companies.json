@@ -7,8 +7,8 @@
    "company": "Kapa.ai",
    "what_they_do": "AI assistant that answers developer questions from a company's technical docs",
    "why_similar": "Almost the same product as OMNI: search the docs, answer only from them",
-   "who": "Founder or Head of Solutions",
-   "who_source": ""
+   "who": "Finn Bauer, co-founder",
+   "who_source": "His LinkedIn profile"
   },
   {
    "similar_to": "OMNI",
@@ -16,8 +16,8 @@
    "company": "Inkeep",
    "what_they_do": "AI support agent that answers from developer docs and help content",
    "why_similar": "Same idea as OMNI, sold to software companies",
-   "who": "Founder or Head of Customer Engineering",
-   "who_source": ""
+   "who": "Nick Gomez, co-founder and CEO; Robert Tran, co-founder and CTO",
+   "who_source": "Y Combinator company page"
   },
   {
    "similar_to": "OMNI",
@@ -25,8 +25,8 @@
    "company": "RunLLM",
    "what_they_do": "AI support engineer that answers technical questions from docs and tickets",
    "why_similar": "Docs question-answering with accuracy checks, like your 15-question test",
-   "who": "Founder or Head of Deployment",
-   "who_source": ""
+   "who": "Vikram Sreekanti, co-founder and CEO",
+   "who_source": "Company About page"
   },
   {
    "similar_to": "OMNI",
