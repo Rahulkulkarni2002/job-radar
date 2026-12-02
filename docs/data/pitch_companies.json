@@ -160,7 +160,7 @@
    "company": "Alpaca",
    "what_they_do": "Trading API used by people who build trading bots",
    "why_similar": "Their customers build what you built",
-   "who": "Hitoshi Harada, co-founder and Chief Product Officer",
+   "who": "Yoshi Yokokawa, co-founder and CEO; Hitoshi Harada, co-founder and Chief Product Officer",
    "who_source": "Company docs"
   },
   {
@@ -178,8 +178,8 @@
    "company": "Kavout",
    "what_they_do": "AI stock and crypto ranking signals for investors",
    "why_similar": "ML scores that predict short-term moves",
-   "who": "Founder or Head of Research",
-   "who_source": ""
+   "who": "Alex Lu, founder",
+   "who_source": "https://www.kavout.com/about-us"
   },
   {
    "similar_to": "TradyMe",
