@@ -1,5 +1,5 @@
 {
- "note": "Job IDs the owner has applied to (IDs only - no personal info). The site marks these as Applied on every device.",
+ "note": "Job IDs and hashed keys only. No names and no personal info.",
  "applied": {
   "03814d740b81": "2026-11-02",
   "d545d9e7abee": "2026-11-02",
@@ -22,19 +22,19 @@
   "74608c950fff": "rejected"
  },
  "keys": {
-  "expedia group|data scientist ii": "rejected",
-  "farther|business intelligence associate": "rejected",
-  "transunion|data scientist": "rejected",
-  "morningstar|structured finance analytics analyst methodology ai solutions": "applied",
-  "micron technology|new college grad data scientist ai for business functions": "applied",
-  "micron technology|data scientist ai for business functions": "applied",
-  "the home depot|associate data scientist generative bi": "applied",
-  "apple|program management analyst platform optimization apple music": "applied",
-  "altera|data product analyst": "applied",
-  "the new york times|analyst data and insights": "applied",
-  "centerfield|data scientist": "applied",
-  "capital one|sr business analyst us card": "applied",
-  "pinterest|master s university grad data scientist usa": "applied",
-  "premier|data scientist": "applied"
+  "28a4f76020515": "rejected",
+  "18e578b645084e": "rejected",
+  "4b74ee5ef3c6f": "rejected",
+  "19ed296188c9c8": "applied",
+  "1d2a5bfd4cf69f": "applied",
+  "1b1049a27bc6bc": "applied",
+  "a4d5ff9ecb970": "applied",
+  "1b2147f54e3154": "applied",
+  "b4a65d4b03033": "applied",
+  "a63e1326d4768": "applied",
+  "189852fece643d": "applied",
+  "760001cd1f806": "applied",
+  "b43627bcc30a6": "applied",
+  "525388171d19f": "applied"
  }
 }
