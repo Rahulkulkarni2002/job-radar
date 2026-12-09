@@ -1,6 +1,38 @@
 {
- "found": "2026-12-08",
+ "found": "2026-12-09",
  "jobs": [
+  {
+   "company": "Kaltura",
+   "what_they_do": "Public software company (NYSE: KLTR) selling video, conversational AI and AI agent products to businesses and universities",
+   "title": "AI GTM Specialist",
+   "location": "New York, NY (hybrid)",
+   "url": "https://www.linkedin.com/jobs/view/4500041307",
+   "posted": "2026-12-08",
+   "years": 1,
+   "pay": "$75,000 - $100,000 USD",
+   "sponsorship": "unknown",
+   "coding": "none",
+   "why_fit": "It is described as an early-career role that asks for 1-3 years in any business or technology job, which his two years of invoicing work covers, and the building part is AI demos, prototypes and agentic workflows made with tools like Claude Code and ChatGPT, with coding only a nice-to-have.",
+   "caution": "A large share of the job is business development and marketing support (presentations, go-to-market materials, events) and it wants a strong marketing mindset he has not shown, and the posting does not mention sponsorship and Kaltura has no H-1B record in the lookup.",
+   "verified": true,
+   "what_you_build": "Build and maintain AI-powered demos, prototypes and proof-of-concept environments for customers and partners, and try AI tools and agentic workflows to speed up the team's own work."
+  },
+  {
+   "company": "NextAmp",
+   "what_they_do": "Small firm that helps insurance carriers modernize mainframe systems and use AI in underwriting and claims, using its own AI accelerators",
+   "title": "AI Solutions Consultant",
+   "location": "Boston, MA",
+   "url": "https://www.linkedin.com/jobs/view/4499441643",
+   "posted": "2026-12-07",
+   "years": null,
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "light",
+   "why_fit": "No years of experience are stated and it asks for a fast learner who builds with AI daily and cares how to evaluate model output, and the work is configuring, testing and tuning AI on client data, which matches the evals he built for his RAG agent.",
+   "caution": "LinkedIn tags it Mid-Senior and it means owning client implementations at insurance carriers alongside a co-founder, including reading code on legacy mainframe systems, with no pay or sponsorship information and no H-1B record for the company.",
+   "verified": true,
+   "what_you_build": "Implement the firm's AI underwriting, claims and mainframe-modernization accelerators at insurance clients: configure, test and tune the AI on real client data, decide where a human stays in the loop, and train client IT teams."
+  },
   {
    "company": "onsemi",
    "what_they_do": "Public semiconductor company making power and sensing chips for cars, industry and data centers",
