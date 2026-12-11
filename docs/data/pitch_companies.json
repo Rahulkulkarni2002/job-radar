@@ -1,5 +1,5 @@
 {
- "found": "2026-12-02",
+ "found": "2026-12-11",
  "companies": [
   {
    "similar_to": "OMNI",
@@ -468,6 +468,231 @@
    "why_similar": "Gives cited answers from a company's help content",
    "who": "Daniel Kimber, co-founder and CEO",
    "who_source": "https://www.businesswire.com/news/home/20250708586428/en"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Decimal AI",
+   "what_they_do": "Builds an AI support engineer that answers technical customer questions and investigates issues by reading code, logs, documentation and customer history. unknown. Seed, $4M, September 2026. Team: unknown. Hiring unknown.",
+   "why_similar": "OMNI is the same shape of product in miniature: an agent that answers technical questions from official docs, with tools and measured answer quality.",
+   "who": "Sanjeet Hajarnis, co-founder and CEO",
+   "who_source": "https://pulse2.com/decimal-ai-raises-4-million-seed-round/"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Captain",
+   "what_they_do": "Managed retrieval API that indexes files from S3, SharePoint and Google Drive so AI agents can search company knowledge with citations. YC W26. YC-backed, no priced round found. Team: 2. Hiring unknown.",
+   "why_similar": "OMNI's hybrid search plus retrieval eval is exactly the problem Captain sells a solution to, so he can talk about retrieval accuracy in their terms.",
+   "who": "Lewis Polansky, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/captain"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Confident AI",
+   "what_they_do": "Maintains DeepEval, an open-source LLM evaluation framework, and sells a hosted platform for running and tracking evals. YC W25. Seed, $2.2M, March 2025. Team: 7. Has open roles.",
+   "why_similar": "OMNI has three evals (retrieval, faithfulness, correctness), which are the same metric families DeepEval implements.",
+   "who": "Jeffrey Ip, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/confident-ai"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Lemma",
+   "what_they_do": "Monitors AI agents in production to catch silent failures that normal error alerts miss and feeds them back into improvement loops. YC F25. Pre-seed, $2.3M, August 2026. Team: 2. Has open roles.",
+   "why_similar": "OMNI's faithfulness and correctness evals are the offline version of what Lemma detects in production.",
+   "who": "Jerry Zhang, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/uselemma/jobs"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Laminar",
+   "what_they_do": "Open-source observability platform that traces every LLM call, tool use and browser action so developers can debug long-running AI agents. YC S24. Seed, $3M, March 2026. Team: 6. No open roles seen.",
+   "why_similar": "OMNI is a tool-using agent with evals, so he can instrument it with Laminar and show the traces in his email.",
+   "who": "Robert Kim, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/laminar"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Respan (formerly Keywords AI)",
+   "what_they_do": "Observability, evals and an LLM gateway for teams running AI agents in production. YC W24. Seed, $5M, March 2026. Team: unknown. Hiring unknown.",
+   "why_similar": "OMNI's eval suite and agent traces are the kind of workload Respan's platform is built to monitor.",
+   "who": "Andy Li, co-founder and CEO",
+   "who_source": "https://pulse2.com/respan-profile-andy-li-interview/"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Judgment Labs",
+   "what_they_do": "Open-source tracing and evaluation toolkit (Judgeval) that turns production agent data into evals and improvement loops. 2025. Seed + Series A, $32M combined, announced May 2026. Team: about 20-25. Has open roles.",
+   "why_similar": "OMNI's three-part eval design is a small version of what Judgment Labs productizes for agent teams.",
+   "who": "Alex Shan, co-founder and CEO",
+   "who_source": "https://www.judgmentlabs.ai/blogs/announcing-32m-led-by-lightspeed"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "ZeroEntropy",
+   "what_they_do": "Developer API for search and retrieval that handles ingestion, indexing, re-ranking and evaluation for RAG and agent apps. YC W25. Seed, $4.2M, July 2025. Team: 2-6. Has open roles.",
+   "why_similar": "OMNI's hybrid search and retrieval eval map directly onto ZeroEntropy's retrieval and reranking product.",
+   "who": "Ghita Houir Alami, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/zeroentropy"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "ZeroEval",
+   "what_they_do": "Calibrated LLM judges and automatic evaluations that help companies find and fix what their AI agents get wrong. YC S25. YC-backed, no priced round found. Team: 2. Hiring unknown.",
+   "why_similar": "OMNI already uses LLM-judged faithfulness and correctness evals, which is ZeroEval's core idea.",
+   "who": "Jonathan Chávez, co-founder",
+   "who_source": "https://www.ycombinator.com/companies/zeroeval"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Ashr",
+   "what_they_do": "SDK-based testing platform that simulates user journeys through an AI agent's tool calls to catch failures before production. YC W26. YC-backed, no priced round found. Team: 2. Hiring unknown.",
+   "why_similar": "OMNI is a tool-calling agent with an eval harness, so he has hands-on experience with the exact pain Ashr addresses.",
+   "who": "Shreyas Kaps, co-founder",
+   "who_source": "https://www.ycombinator.com/companies/ashr"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Coval",
+   "what_they_do": "Simulation and evaluation platform for voice and chat AI agents, modeled on self-driving car testing. YC S24. Series A, $28M, 2026; $3.3M seed January 2025. Team: unknown. Has open roles.",
+   "why_similar": "OMNI's eval work shows he understands systematic agent testing, which is Coval's whole product.",
+   "who": "Brooke Hopkins, founder and CEO",
+   "who_source": "https://techcrunch.com/2025/01/23/coval-evaluates-ai-voice-and-chat-agents-like-self-driving-cars"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Hyperspell",
+   "what_they_do": "Memory and context layer that connects Slack, Gmail, Notion and Drive so AI agents can recall and reason over company knowledge. YC F25. YC-backed plus Afore, Scribble, Pioneer Fund; about $2M per one aggregator. Team: 6. Has open roles.",
+   "why_similar": "OMNI is a retrieval agent over a knowledge source, and Hyperspell sells the retrieval and memory layer for such agents.",
+   "who": "Conor Brennan-Burke, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/hyperspell"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Promptless",
+   "what_they_do": "AI agents that watch software changes and Slack conversations and automatically draft updates to customer-facing documentation. YC W25. YC-backed; a $4.2M seed led by Engineering Capital is reported by one aggregator only. Team: 5. Hiring unknown.",
+   "why_similar": "OMNI depends on accurate official docs, and Promptless works on the other side of that problem: keeping the docs right.",
+   "who": "Prithvi Ramakrishnan, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/promptless"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Gumloop",
+   "what_they_do": "No-code platform that lets non-engineer employees build AI agents and workflow automations. YC W24. Series B, $50M, March 2026. Team: 24 at Series B. Has open roles.",
+   "why_similar": "His target job is 'AI builder' with light code, which is exactly Gumloop's user and the kind of person they hire for solutions and GTM roles.",
+   "who": "Max Brodeur-Urbas, co-founder and CEO",
+   "who_source": "https://techcrunch.com/2026/03/12/gumloop-lands-50m-from-benchmark-to-turn-every-employee-into-an-ai-agent-builder/"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Ravenna",
+   "what_they_do": "AI-native internal help desk inside Slack that answers and routes IT, HR and operations requests for employees. 2024 or 2025. Seed, $15M, April 2025. Team: about 25-50. Has open roles.",
+   "why_similar": "OMNI is a knowledge-grounded answer agent, and Ravenna applies the same pattern to internal company support.",
+   "who": "",
+   "who_source": ""
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Augmeta",
+   "what_they_do": "Assigns an AI agent to each key business metric to monitor it, investigate changes and take action. unknown. Seed, $3M, September/October 2026. Team: unknown. Hiring unknown.",
+   "why_similar": "It combines his Business Analytics degree with OMNI's agent-plus-SQL-tool design: agents that query data to explain metrics.",
+   "who": "Salman Jamali, co-founder and CEO",
+   "who_source": "https://www.geekwire.com/2026/former-amazon-and-opendoor-leaders-raise-3m-to-give-every-key-business-metric-its-own-ai-agent/"
+  },
+  {
+   "similar_to": "OMNI",
+   "group": "new",
+   "company": "Sazabi",
+   "what_they_do": "AI-native observability platform that lets engineering teams investigate logs and production issues with an AI agent. YC Spring 2026. Seed, $8M, June 2026. Team: about 11. Has open roles.",
+   "why_similar": "Looser match: OMNI shows he can build an agent that answers questions over technical sources with a query tool, which is how Sazabi's agent works over telemetry.",
+   "who": "Sherwood Callaway, founder and CEO",
+   "who_source": "https://www.sazabi.com/blog/seed-round"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "new",
+   "company": "Scalar Field",
+   "what_they_do": "Agentic trading desk where users build, backtest and deploy trading agents across equities, options, prediction markets and on-chain assets. YC X25. YC-backed, raise undisclosed. Team: 3. Hiring unknown.",
+   "why_similar": "TradyMe is the same idea at student scale: ML signals, backtests and paper trading across crypto, gold and forex.",
+   "who": "Amandeep Singh, co-founder",
+   "who_source": "https://www.ycombinator.com/companies/scalar-field"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "new",
+   "company": "KelAI",
+   "what_they_do": "Autonomous research engine for hedge funds covering idea generation, backtesting, signal validation and live monitoring. YC Spring 2026. Seed, $5M, July 2026. Team: unknown. Has open roles.",
+   "why_similar": "TradyMe runs the same loop of signal, backtest and live paper monitoring that KelAI automates for institutions.",
+   "who": "Jeremie Cohen, founder and CEO",
+   "who_source": "https://www.alleywatch.com/2026/07/kelai-ai-hedge-fund-research-autonomous-investment-intelligence-quant-platform-jeremie-cohen/"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "new",
+   "company": "Trata",
+   "what_they_do": "AI agents interview buy-side analysts at large funds and turn their views into anonymized investment research sold to hedge funds. YC W25. Seed/pre-seed 2025, amount not confirmed. Team: 6. Has open roles.",
+   "why_similar": "TradyMe shows markets interest and OMNI shows the agent and eval skills Trata needs; they also published an LLM benchmark (Hedge-Bench).",
+   "who": "Eric Cho, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/trata"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "new",
+   "company": "Cohesion",
+   "what_they_do": "AI agents that continuously monitor the public companies an analyst covers, reading earnings, news, podcasts and X, and surface what changed. YC P26. YC-backed, no priced round found. Team: 3. Hiring unknown.",
+   "why_similar": "Combines both projects: an OMNI-style research agent applied to TradyMe's domain of markets.",
+   "who": "Devon Krapcho, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/cohesion"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "new",
+   "company": "Kimpton AI",
+   "what_they_do": "AI-native investment research platform for buy-side teams, pitched as 'Cursor for portfolio managers'. YC P26. YC-backed, no priced round found. Team: about 3. Hiring unknown.",
+   "why_similar": "TradyMe's research-to-backtest workflow is a retail version of what Kimpton builds for portfolio managers.",
+   "who": "Jack Zumwalt, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/kimpton-ai"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "new",
+   "company": "Soria",
+   "what_they_do": "AI-native financial terminal for sector-specialist investors, starting with healthcare, built on agent-maintained financial models. YC Spring 2026. YC-backed, no priced round found. Team: about 3. Hiring unknown.",
+   "why_similar": "Uses both of his skills: OMNI-style agents over source documents, applied to TradyMe's investing domain.",
+   "who": "Adam Ron, co-founder",
+   "who_source": "https://www.ycombinator.com/companies/soria"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "new",
+   "company": "Volaren",
+   "what_they_do": "Personal investing agent that watches a user's portfolio, explains moves and proposes trades the user approves or pre-authorizes. YC Fall 2026. Pre-seed, about $1M, 2026. Team: 2. Hiring unknown.",
+   "why_similar": "TradyMe is a trading assistant with paper trading, which is the same assistant-proposes, user-decides design.",
+   "who": "Martin Pestana, co-founder and CEO",
+   "who_source": "https://fondo.com/blog/volaren-personal-investing-agent"
+  },
+  {
+   "similar_to": "TradyMe",
+   "group": "new",
+   "company": "Astor",
+   "what_they_do": "SEC-registered AI investment adviser that connects to a retail investor's brokerage accounts and sends personalized analysis and advice. YC S25. Seed, $5M, April 2026. Team: 5-6. Hiring unknown.",
+   "why_similar": "TradyMe is also a consumer-facing ML assistant for market decisions, so he understands the product and its risks.",
+   "who": "Bruno Koba, co-founder and CEO",
+   "who_source": "https://www.ycombinator.com/companies/astor"
   }
  ]
 }
