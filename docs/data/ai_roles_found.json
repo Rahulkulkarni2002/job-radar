@@ -765,6 +765,40 @@
    "verified": true,
    "what_you_build": "Configure, test and maintain AI agents, copilots and automated workflows in Copilot Studio and Power Automate for field operations.",
    "h1b_n": 0
+  },
+  {
+   "company": "NVIDIA",
+   "what_they_do": "Makes GPUs and AI computing platforms",
+   "title": "Applied Systems Engineering Rotation Engineer - New College Graduate 2026",
+   "location": "Santa Clara, CA",
+   "url": "https://www.linkedin.com/jobs/view/4461364249",
+   "posted": "2026-11-28",
+   "years": "0 (new college graduate program)",
+   "pay": "$108,750 - $247,000",
+   "sponsorship": "unknown",
+   "coding": "Medium: some scripting, Python counts. Above your light-code rule; listed because you have a referral",
+   "why_fit": "Explicit new-grad program that accepts a Master's in Data Science or a related technical field.",
+   "caution": "NVIDIA referral stretch. The work is GPU cluster and datacenter infrastructure, which you have no background in. Posting says applications accepted at least until Nov 29, still open Dec 11.",
+   "verified": true,
+   "what_you_build": "Rotate through teams that set up and run GPU clusters and datacenter systems for customers.",
+   "h1b_n": 394
+  },
+  {
+   "company": "NVIDIA",
+   "what_they_do": "Makes GPUs and AI computing platforms",
+   "title": "Product Manager - Open Models",
+   "location": "Santa Clara, CA",
+   "url": "https://www.linkedin.com/jobs/view/4468765977",
+   "posted": "2026-11-25",
+   "years": "2+ relevant, but written for someone early in their product-management career",
+   "pay": "$120,000 - $279,500",
+   "sponsorship": "unknown",
+   "coding": "Light: read and lightly edit Python",
+   "why_fit": "OMNI's evals and documentation work on NVIDIA NIM is directly relevant to open models.",
+   "caution": "NVIDIA referral long shot. Asks for 2+ years in a technical or product role and working knowledge of Hugging Face, PyTorch or vLLM, which you do not have.",
+   "verified": true,
+   "what_you_build": "Help decide how NVIDIA's open models are packaged, documented and evaluated for developers.",
+   "h1b_n": 394
   }
  ]
 }
