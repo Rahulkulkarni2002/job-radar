@@ -2,6 +2,22 @@
  "found": "2026-12-11",
  "jobs": [
   {
+   "company": "Mix Tape Ventures",
+   "what_they_do": "Atlanta private investment and operating company that buys and runs businesses in eCommerce, manufacturing, consumer products and industrial services",
+   "title": "AI Automation Specialist",
+   "location": "Atlanta, GA (in office)",
+   "url": "https://www.linkedin.com/jobs/view/4501085846",
+   "posted": "2026-12-11",
+   "years": null,
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "light",
+   "why_fit": "No years of experience or specific degree are required, they say they care more about what he has built with AI tools than where he has worked and welcome school and side projects, and coding (Python, JavaScript) is listed as a plus but not required.",
+   "caution": "The posting gives no pay and says nothing about sponsorship, the company has no H-1B record in the lookup, and he would be the main AI person expected to build automations and scripts across several portfolio companies and connect systems like Shopify and Amazon that he has not used.",
+   "verified": true,
+   "what_you_build": "Shadow teams across the firm and its portfolio companies, then build AI agents, automations, scripts and tools that remove manual work, connect systems such as Shopify, Google Workspace and CRMs, and train teammates to use them."
+  },
+  {
    "company": "Fidelity National Financial",
    "what_they_do": "Fortune 500 title insurance and real estate settlement services company (FNF)",
    "title": "AI Solutions Specialist – National Underwriting",
