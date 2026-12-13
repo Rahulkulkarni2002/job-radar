@@ -1,6 +1,23 @@
 {
- "found": "2026-12-11",
+ "found": "2026-12-13",
  "jobs": [
+  {
+   "company": "IBM",
+   "what_they_do": "Global technology and consulting company; this team runs IBM's own internal AI transformation",
+   "title": "Entry Level AI-First Transformation – Strategy Consultant 2027",
+   "location": "New York, NY or Armonk, NY",
+   "url": "https://www.linkedin.com/jobs/view/4458011679",
+   "posted": "2026-12-12",
+   "years": null,
+   "pay": "$134,400 - $201,600",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "none",
+   "why_fit": "It is an entry-level role with no coding that asks for a master's degree in progress or completed plus some prior full-time work, which his M.S. and two years of invoicing work cover on paper, and part of the job is evaluating and experimenting with AI tools and prototypes.",
+   "caution": "It is aimed at MBA-type graduates and is mostly strategy work (workflow redesign, financial models, executive decks) rather than building, the posting gives no start date for the 2027 cohort and says nothing about sponsorship, and it already had over 200 applicants.",
+   "verified": true,
+   "what_you_build": "Assess IBM's internal workflows in finance, HR, procurement and sales, design AI-native versions of them, evaluate and run experiments on AI tools and prototypes, and build roadmaps and value models for leadership.",
+   "h1b_n": 1086
+  },
   {
    "company": "Mix Tape Ventures",
    "what_they_do": "Atlanta private investment and operating company that buys and runs businesses in eCommerce, manufacturing, consumer products and industrial services",
