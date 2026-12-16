@@ -1,6 +1,23 @@
 {
- "found": "2026-12-15",
+ "found": "2026-12-16",
  "jobs": [
+  {
+   "company": "The Haskell Company",
+   "what_they_do": "Jacksonville design, engineering and construction firm; the role sits in Dysruptek, its venture and R&D arm that pilots new technology on building projects",
+   "title": "Business Analyst - AI",
+   "location": "Jacksonville, FL",
+   "url": "https://www.linkedin.com/jobs/view/4500795298",
+   "posted": "2026-12-15",
+   "years": 0,
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "none",
+   "why_fit": "It asks for a bachelor's degree in business or a related field, 0-3 years of experience including internships, and an interest in AI, with no coding or specific tools required, and the work is supporting AI pilots and rollouts across the company.",
+   "caution": "This is mostly coordinating, tracking and reporting on AI rollouts rather than building AI tools himself, no pay is listed, the posting says nothing about sponsorship and the company has only 4 H-1B approvals on record, and it involves visiting construction job sites.",
+   "verified": true,
+   "what_you_build": "Help run AI pilots and rollouts across offices and job sites, track AI tool licenses and usage, document initiatives and timelines, collect user feedback, report on adoption, and coordinate hand-offs with the technical AI team.",
+   "h1b_n": 4
+  },
   {
    "company": "NYC Alliance",
    "what_they_do": "New York fashion and apparel company that designs and sells clothing brands to retailers",
