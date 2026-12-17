@@ -28,7 +28,8 @@
     },
     "sponsor": {
      "pass": true,
-     "note": "23 H-1B approvals on record"
+     "note": "23 H-1B approvals on record",
+     "confirmed": true
     }
    }
   },
@@ -58,8 +59,9 @@
      "note": "No direct experience required"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say; only 1 H-1B approval on record"
+     "pass": true,
+     "note": "Posting does not say; only 1 H-1B approval on record. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -90,7 +92,8 @@
     },
     "sponsor": {
      "pass": true,
-     "note": "76 H-1B approvals on record (Intuitive Surgical Operations)"
+     "note": "76 H-1B approvals on record (Intuitive Surgical Operations)",
+     "confirmed": true
     }
    }
   },
@@ -121,7 +124,8 @@
     },
     "sponsor": {
      "pass": true,
-     "note": "207 H-1B approvals on record"
+     "note": "207 H-1B approvals on record",
+     "confirmed": true
     }
    }
   },
@@ -152,7 +156,8 @@
     },
     "sponsor": {
      "pass": true,
-     "note": "4,578 H-1B approvals on record"
+     "note": "4,578 H-1B approvals on record",
+     "confirmed": true
     }
    }
   },
@@ -183,7 +188,8 @@
     },
     "sponsor": {
      "pass": true,
-     "note": "17 H-1B approvals on record"
+     "note": "17 H-1B approvals on record",
+     "confirmed": true
     }
    }
   },
@@ -214,7 +220,8 @@
     },
     "sponsor": {
      "pass": true,
-     "note": "84 H-1B approvals on record"
+     "note": "84 H-1B approvals on record",
+     "confirmed": true
     }
    }
   },
@@ -243,8 +250,9 @@
      "note": "Asks about 1 year"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -273,8 +281,9 @@
      "note": "Asks 1 to 2 years in analytics"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -303,8 +312,9 @@
      "note": "0 to 2 years"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -335,7 +345,8 @@
     },
     "sponsor": {
      "pass": true,
-     "note": "87 H-1B approvals on record"
+     "note": "87 H-1B approvals on record",
+     "confirmed": true
     }
    }
   },
@@ -364,8 +375,9 @@
      "note": "Years not stated"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   }

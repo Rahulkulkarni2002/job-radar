@@ -27,7 +27,8 @@
     },
     "sponsor": {
      "pass": true,
-     "note": "Y Combinator listing says 'Will sponsor'"
+     "note": "Y Combinator listing says 'Will sponsor'",
+     "confirmed": true
     }
    }
   },
@@ -58,7 +59,8 @@
     },
     "sponsor": {
      "pass": true,
-     "note": "21 H-1B approvals on record"
+     "note": "21 H-1B approvals on record",
+     "confirmed": true
     }
    }
   },
@@ -87,8 +89,9 @@
      "note": "0 to 2 years, learning-focused"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -118,8 +121,9 @@
      "note": "0 to 3 years"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say; only 4 H-1B approvals on record"
+     "pass": true,
+     "note": "Posting does not say; only 4 H-1B approvals on record. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -148,8 +152,9 @@
      "note": "Entry level"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -179,8 +184,9 @@
      "note": "Asks 1 to 3 years in automation development"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say; under 10 H-1B approvals on record"
+     "pass": true,
+     "note": "Posting does not say; only 3 H-1B approvals on record. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -209,8 +215,9 @@
      "note": "Years not stated; asks a Computer Science or Engineering type degree"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -239,8 +246,9 @@
      "note": "Recent graduates welcome"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -269,8 +277,9 @@
      "note": "Asks 1 to 2 years in a technical or implementation role"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -299,8 +308,9 @@
      "note": "Early career, no years required"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -329,8 +339,9 @@
      "note": "Tagged entry level"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -359,8 +370,9 @@
      "note": "Years not stated"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
@@ -423,7 +435,8 @@
     },
     "sponsor": {
      "pass": true,
-     "note": "1,086 H-1B approvals on record"
+     "note": "1,086 H-1B approvals on record",
+     "confirmed": true
     }
    }
   },
@@ -452,8 +465,9 @@
      "note": "No years required; side projects welcome"
     },
     "sponsor": {
-     "pass": false,
-     "note": "Posting does not say, and no H-1B record found"
+     "pass": true,
+     "note": "Posting does not say and no H-1B record found. Ask early",
+     "confirmed": false
     }
    }
   },
