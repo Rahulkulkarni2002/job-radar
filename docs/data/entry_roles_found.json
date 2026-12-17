@@ -16,7 +16,21 @@
    "caution": "Client-facing support work more than analysis. Sponsorship not mentioned.",
    "verified": true,
    "what_you_build": "Help clients set up and use FactSet data feeds and solve their data problems.",
-   "h1b_n": 23
+   "h1b_n": 23,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial data, SQL and Python, like the Bank Financial Ratio project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Entry program starting February 2027"
+    },
+    "sponsor": {
+     "pass": true,
+     "note": "23 H-1B approvals on record"
+    }
+   }
   },
   {
    "company": "Zuru",
@@ -33,7 +47,21 @@
    "caution": "Only 1 H-1B on record and sponsorship is not mentioned. Also open in Bentonville, AR. Pay not listed.",
    "verified": true,
    "what_you_build": "Turn retail sales data into reports and recommendations for the sales team.",
-   "h1b_n": 1
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Sales data reports, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "No direct experience required"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say; only 1 H-1B approval on record"
+    }
+   }
   },
   {
    "company": "Intuitive Surgical",
@@ -50,7 +78,21 @@
    "caution": "Mentions SAP and Smartsheet, which you have not used. Sponsorship not mentioned.",
    "verified": true,
    "what_you_build": "Build dashboards and automate recurring supply chain reports.",
-   "h1b_n": 3
+   "h1b_n": 76,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Dashboards and report automation, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "0 to 2 years; academic projects count"
+    },
+    "sponsor": {
+     "pass": true,
+     "note": "76 H-1B approvals on record (Intuitive Surgical Operations)"
+    }
+   }
   },
   {
    "company": "Uber",
@@ -67,7 +109,21 @@
    "caution": "Stretch: wants 1 year in a data role and your Inventa work was invoicing. Expect a SQL test.",
    "verified": true,
    "what_you_build": "Forecast claims workload and work out how many staff the insurance team needs.",
-   "h1b_n": 207
+   "h1b_n": 207,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and SQL, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Requires 1 year in a data-focused role"
+    },
+    "sponsor": {
+     "pass": true,
+     "note": "207 H-1B approvals on record"
+    }
+   }
   },
   {
    "company": "Amazon",
@@ -84,7 +140,21 @@
    "caution": "A preferred (not required) line asks for US citizen or green card for export control, so ask the recruiter early.",
    "verified": true,
    "what_you_build": "Build reports and financial models from large datasets for the delivery business.",
-   "h1b_n": 4578
+   "h1b_n": 4578,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Reports and models from large datasets with SQL"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Requires 1+ years of finance experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "note": "4,578 H-1B approvals on record"
+    }
+   }
   },
   {
    "company": "Brex",
@@ -101,7 +171,21 @@
    "caution": "Wants familiarity with commissions tools like CaptivateIQ, which you have not used. Posted 5 days ago.",
    "verified": true,
    "what_you_build": "Calculate and check sales commissions and improve the process.",
-   "h1b_n": 17
+   "h1b_n": 17,
+   "tests": {
+    "project": {
+     "pass": false,
+     "note": "Commission calculations; no project of yours is close"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Requires 1+ years in finance or sales operations"
+    },
+    "sponsor": {
+     "pass": true,
+     "note": "17 H-1B approvals on record"
+    }
+   }
   },
   {
    "company": "Snap",
@@ -118,7 +202,21 @@
    "caution": "Digital advertising experience is the main ask and you have none. Tableau and Looker are preferred.",
    "verified": true,
    "what_you_build": "Investigate ad product issues, size their impact and report on them.",
-   "h1b_n": 84
+   "h1b_n": 84,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Investigating issues with SQL and Python"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Requires 1+ years, mainly in digital advertising"
+    },
+    "sponsor": {
+     "pass": true,
+     "note": "84 H-1B approvals on record"
+    }
+   }
   },
   {
    "company": "Two Circles",
@@ -134,7 +232,21 @@
    "why_fit": "Analyst role at about 1 year with client work around data, and the pay is listed.",
    "caution": "No H-1B record for this company, so ask about sponsorship first.",
    "verified": true,
-   "what_you_build": "Analyse fan and sales data for sports clients and present findings."
+   "what_you_build": "Analyse fan and sales data for sports clients and present findings.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL analysis and presenting findings"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Asks about 1 year"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "Judi Health",
@@ -150,7 +262,21 @@
    "why_fit": "SQL, forecasting and report automation match your degree and projects.",
    "caution": "Asks 1 to 2 years in analytics and mentions Tableau. No H-1B record.",
    "verified": true,
-   "what_you_build": "Automate financial reports and build forecasting models on pharmacy spend."
+   "what_you_build": "Automate financial reports and build forecasting models on pharmacy spend.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and report automation"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Asks 1 to 2 years in analytics"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "ITS Logistics",
@@ -166,7 +292,21 @@
    "why_fit": "Explicitly entry level and open to new analysts.",
    "caution": "Dashboards in Power BI or Tableau are a main part of the job and you have not used either. No H-1B record. Posted 5 days ago.",
    "verified": true,
-   "what_you_build": "Analyse operations data and maintain dashboards and reports."
+   "what_you_build": "Analyse operations data and maintain dashboards and reports.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Dashboards and reports"
+    },
+    "entry": {
+     "pass": true,
+     "note": "0 to 2 years"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "Citizens Financial Group",
@@ -183,7 +323,21 @@
    "caution": "Treasury and banking knowledge helps and you have none. Posted 5 days ago.",
    "verified": true,
    "what_you_build": "Support funds transfer pricing analysis and reporting in the treasury team.",
-   "h1b_n": 87
+   "h1b_n": 87,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Bank finance, like the Bank Financial Ratio project"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Years not stated; treasury knowledge expected"
+    },
+    "sponsor": {
+     "pass": true,
+     "note": "87 H-1B approvals on record"
+    }
+   }
   },
   {
    "company": "United Talent Agency",
@@ -199,7 +353,21 @@
    "why_fit": "No years stated and it is research and analysis, close to home in Los Angeles.",
    "caution": "More media research than data analysis, and no H-1B record.",
    "verified": true,
-   "what_you_build": "Research talent, audience and social media trends and turn them into recommendations."
+   "what_you_build": "Research talent, audience and social media trends and turn them into recommendations.",
+   "tests": {
+    "project": {
+     "pass": false,
+     "note": "Media research, not data analysis"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Years not stated"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   }
  ]
 }

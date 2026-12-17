@@ -16,7 +16,21 @@
    "caution": "This is technical sales: the main work is product demos and presentations to customers, not building. The posting does not mention sponsorship and Box shows 21 H-1B approvals.",
    "verified": true,
    "what_you_build": "Learn the Box product in a 6-month academy, build and demo Box AI Agents, and show customers how the product solves their problem.",
-   "h1b_n": 21
+   "h1b_n": 21,
+   "tests": {
+    "project": {
+     "pass": false,
+     "note": "Mostly product demos and sales presentations; building AI agents is a small part"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Open to December 2026 graduates"
+    },
+    "sponsor": {
+     "pass": true,
+     "note": "21 H-1B approvals on record"
+    }
+   }
   },
   {
    "company": "Tennr",
@@ -32,7 +46,21 @@
    "why_fit": "Built for early-career people with 0-2 years. It accepts independent projects that show fluency in APIs and data workflows in place of a technical degree, and says the work is about solving operations problems, 'not just writing code'. He would build customer workflows on Tennr's own platform alongside senior staff.",
    "caution": "A Computer Science or Engineering degree is 'strongly preferred', and the title says Engineer, so expect technical questions about his projects. Sponsorship is not mentioned.",
    "verified": true,
-   "what_you_build": "Help set up Tennr for healthcare customers: build and tune automated workflows on the Tennr platform, keep implementation documents current, and join customer calls."
+   "what_you_build": "Help set up Tennr for healthcare customers: build and tune automated workflows on the Tennr platform, keep implementation documents current, and join customer calls.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building automated workflows for customers, like Omni and the pipeline"
+    },
+    "entry": {
+     "pass": true,
+     "note": "0 to 2 years, learning-focused"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "The Haskell Company",
@@ -49,7 +77,21 @@
    "caution": "This is mostly coordinating, tracking and reporting on AI rollouts rather than building AI tools himself, no pay is listed, the posting says nothing about sponsorship and the company has only 4 H-1B approvals on record, and it involves visiting construction job sites.",
    "verified": true,
    "what_you_build": "Help run AI pilots and rollouts across offices and job sites, track AI tool licenses and usage, document initiatives and timelines, collect user feedback, report on adoption, and coordinate hand-offs with the technical AI team.",
-   "h1b_n": 4
+   "h1b_n": 4,
+   "tests": {
+    "project": {
+     "pass": false,
+     "note": "Coordinating and tracking AI rollouts, not building"
+    },
+    "entry": {
+     "pass": true,
+     "note": "0 to 3 years"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say; only 4 H-1B approvals on record"
+    }
+   }
   },
   {
    "company": "NYC Alliance",
@@ -65,7 +107,21 @@
    "why_fit": "It is an entry-level role for an early-career person that needs only a bachelor's degree in any field and hands-on use of tools like ChatGPT, Claude and Copilot, says he does not need to be a programmer, and includes setting up AI-powered workflows and automations for departments.",
    "caution": "Most of the job is teaching and encouraging staff to use AI tools rather than building, the pay is on the low side for Manhattan, and the posting says nothing about sponsorship and the company has no H-1B record in the lookup.",
    "verified": true,
-   "what_you_build": "Work with design, sales, production, finance and store teams to find where AI saves time, test AI solutions for their needs, help set up AI-powered workflows and automations, and write simple guides and training materials."
+   "what_you_build": "Work with design, sales, production, finance and store teams to find where AI saves time, test AI solutions for their needs, help set up AI-powered workflows and automations, and write simple guides and training materials.",
+   "tests": {
+    "project": {
+     "pass": false,
+     "note": "Mostly training staff to use AI tools, not building"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Entry level"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "WilmerHale",
@@ -82,7 +138,21 @@
    "caution": "It asks for 1-3 years in workflow or automation development or in business analysis with hands-on Power Platform or AI tools, which his invoicing work does not clearly cover, he has not used the Microsoft Power Platform, and the posting does not mention sponsorship and the firm shows only 3 H-1B approvals.",
    "verified": true,
    "what_you_build": "Build reusable automations and AI agents for the firm with Microsoft Copilot, Copilot Studio and Power Platform, write and refine AI skills and agent instructions, connect them to firm data, and test them before release.",
-   "h1b_n": 3
+   "h1b_n": 3,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building and testing AI agents and automations, like Omni"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Asks 1 to 3 years in automation development"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say; under 10 H-1B approvals on record"
+    }
+   }
   },
   {
    "company": "Qnity",
@@ -98,7 +168,21 @@
    "why_fit": "No years of experience are stated, it asks only for foundational SQL and Python, which he has, and the core of the job is supporting the company-wide rollout of Microsoft Copilot and other AI tools with demos, training and usage reports.",
    "caution": "It asks for a degree in Computer Science, Data Science, Engineering or a related field and includes developing and monitoring data pipelines, which is more data engineering than he has done, and the short posting gives no pay or sponsorship information and Qnity has no H-1B record under its new name.",
    "verified": true,
-   "what_you_build": "Support the enterprise rollout of Microsoft Copilot and other AI tools, run demos and training, build automated workflows and data pipelines, and prepare usage reports with SQL and Python."
+   "what_you_build": "Support the enterprise rollout of Microsoft Copilot and other AI tools, run demos and training, build automated workflows and data pipelines, and prepare usage reports with SQL and Python.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "AI tool rollout, workflows and usage reports with SQL and Python"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Years not stated; asks a Computer Science or Engineering type degree"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "Dave Jones",
@@ -114,7 +198,21 @@
    "why_fit": "The posting explicitly welcomes recent graduates, needs only an associate's or bachelor's degree and no coding, and the role helps evaluate, test and roll out AI tools such as Microsoft 365 Copilot and Claude.",
    "caution": "It is mainly project coordination (schedules, follow-ups, meetings) rather than building with LLMs, he must live in or commute daily to the Madison area, and a small contractor with no pay or sponsorship information and no H-1B record is unlikely to sponsor.",
    "verified": true,
-   "what_you_build": "Coordinate the company's AI, automation and business improvement projects: find inefficient processes, help test and implement AI tools like Copilot and Claude, and support training and adoption."
+   "what_you_build": "Coordinate the company's AI, automation and business improvement projects: find inefficient processes, help test and implement AI tools like Copilot and Claude, and support training and adoption.",
+   "tests": {
+    "project": {
+     "pass": false,
+     "note": "Project coordination, not building"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Recent graduates welcome"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "Hippocratic AI",
@@ -130,7 +228,21 @@
    "why_fit": "It is a junior, mentored role where the work is configuring AI agents, updating system prompts, building conversation flows and rigorously testing agents before launch, which matches the evals he built for his RAG agent, and it only asks for comfort reading Python.",
    "caution": "It asks for 1-2 years in a technical role, healthcare operations or software implementation, which his invoicing work does not clearly cover, healthcare and EHR knowledge is a major plus he lacks, and the posting gives no pay or sponsorship information and the company has no H-1B record in the lookup.",
    "verified": true,
-   "what_you_build": "Configure generative AI patient-call agents for healthcare customers: set agent parameters, build conversation flows, update system prompts, simulate patient conversations to test and debug them, and monitor live agents."
+   "what_you_build": "Configure generative AI patient-call agents for healthcare customers: set agent parameters, build conversation flows, update system prompts, simulate patient conversations to test and debug them, and monitor live agents.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Configuring and testing AI agents, like Omni's tests"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Asks 1 to 2 years in a technical or implementation role"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "Aonic",
@@ -146,7 +258,21 @@
    "why_fit": "It is explicitly designed for someone early in their career with no years required, the work is building AI-powered workflows and low-code automations directly with the CEO, and business graduates only need self-taught basic coding, which his Python covers.",
    "caution": "A hard requirement is a degree from a top-tier university and the role is intense, fully onsite and spans operations, sourcing, growth and finance, and the posting says nothing about sponsorship and the startup has no H-1B record.",
    "verified": true,
-   "what_you_build": "Build AI-assisted workflows, internal tools and scripts across operations, supplier sourcing and outreach, growth reporting and finance models, working directly with the CEO."
+   "what_you_build": "Build AI-assisted workflows, internal tools and scripts across operations, supplier sourcing and outreach, growth reporting and finance models, working directly with the CEO.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building AI workflows and internal tools"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Early career, no years required"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "Marketopia",
@@ -162,7 +288,21 @@
    "why_fit": "It is tagged entry level, a bachelor's degree is enough with no years required, the posting says he will not write production code, and the core work is directing AI coding agents like Claude Code and checking their output, which is how he built his own projects.",
    "caution": "It requires experience writing requirements, user stories, SOPs or test plans that someone else built from, which he has not done in a job, and the posting gives no pay or sponsorship information and the company has no H-1B record.",
    "verified": true,
-   "what_you_build": "Turn client and staff requests into product specs, direct AI coding agents on well-scoped tasks and review what they produce, verify new features before release, and check that dashboard numbers match source systems."
+   "what_you_build": "Turn client and staff requests into product specs, direct AI coding agents on well-scoped tasks and review what they produce, verify new features before release, and check that dashboard numbers match source systems.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Directing AI coding agents and checking their output, like your Claude Code work"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Tagged entry level"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "Barco Rent A Truck",
@@ -178,7 +318,21 @@
    "why_fit": "No years of experience, degree or coding are required, only hands-on experience with tools like ChatGPT, Copilot and Claude and an interest in finding tasks to automate, which he can show through his projects.",
    "caution": "It is a newly created role on the office support team at a small truck rental company, so it is more about recommending and rolling out AI tools than building with LLMs, with no pay or sponsorship information and little sign the company has sponsored visas before.",
    "verified": true,
-   "what_you_build": "Learn each department's processes, find repetitive tasks to automate, evaluate and recommend AI tools, and help staff adopt the solutions you put in place."
+   "what_you_build": "Learn each department's processes, find repetitive tasks to automate, evaluate and recommend AI tools, and help staff adopt the solutions you put in place.",
+   "tests": {
+    "project": {
+     "pass": false,
+     "note": "Recommending and rolling out AI tools, not building"
+    },
+    "entry": {
+     "pass": false,
+     "note": "Years not stated"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "Silna Health",
@@ -227,7 +381,21 @@
    "caution": "It is aimed at MBA-type graduates and is mostly strategy work (workflow redesign, financial models, executive decks) rather than building, the posting gives no start date for the 2027 cohort and says nothing about sponsorship, and it already had over 200 applicants.",
    "verified": true,
    "what_you_build": "Assess IBM's internal workflows in finance, HR, procurement and sales, design AI-native versions of them, evaluate and run experiments on AI tools and prototypes, and build roadmaps and value models for leadership.",
-   "h1b_n": 1086
+   "h1b_n": 1086,
+   "tests": {
+    "project": {
+     "pass": false,
+     "note": "Strategy work: workflow redesign, financial models and decks, not building"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Entry level program"
+    },
+    "sponsor": {
+     "pass": true,
+     "note": "1,086 H-1B approvals on record"
+    }
+   }
   },
   {
    "company": "Mix Tape Ventures",
@@ -243,7 +411,21 @@
    "why_fit": "No years of experience or specific degree are required, they say they care more about what he has built with AI tools than where he has worked and welcome school and side projects, and coding (Python, JavaScript) is listed as a plus but not required.",
    "caution": "The posting gives no pay and says nothing about sponsorship, the company has no H-1B record in the lookup, and he would be the main AI person expected to build automations and scripts across several portfolio companies and connect systems like Shopify and Amazon that he has not used.",
    "verified": true,
-   "what_you_build": "Shadow teams across the firm and its portfolio companies, then build AI agents, automations, scripts and tools that remove manual work, connect systems such as Shopify, Google Workspace and CRMs, and train teammates to use them."
+   "what_you_build": "Shadow teams across the firm and its portfolio companies, then build AI agents, automations, scripts and tools that remove manual work, connect systems such as Shopify, Google Workspace and CRMs, and train teammates to use them.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building AI agents and automations"
+    },
+    "entry": {
+     "pass": true,
+     "note": "No years required; side projects welcome"
+    },
+    "sponsor": {
+     "pass": false,
+     "note": "Posting does not say, and no H-1B record found"
+    }
+   }
   },
   {
    "company": "Fidelity National Financial",
