@@ -49,8 +49,8 @@
    "h1b_n": 21,
    "tests": {
     "project": {
-     "pass": false,
-     "note": "Mostly product demos and sales presentations; building AI agents is a small part"
+     "pass": true,
+     "note": "Similar kind of work: building and demoing Box AI Agents for customers (mostly demos, less building)"
     },
     "entry": {
      "pass": true,
@@ -110,8 +110,8 @@
    "h1b_n": 4,
    "tests": {
     "project": {
-     "pass": false,
-     "note": "Coordinating and tracking AI rollouts, not building"
+     "pass": true,
+     "note": "Similar kind of work: supporting AI pilots and rollouts (coordination, not building)"
     },
     "entry": {
      "pass": true,
@@ -140,8 +140,8 @@
    "what_you_build": "Work with design, sales, production, finance and store teams to find where AI saves time, test AI solutions for their needs, help set up AI-powered workflows and automations, and write simple guides and training materials.",
    "tests": {
     "project": {
-     "pass": false,
-     "note": "Mostly training staff to use AI tools, not building"
+     "pass": true,
+     "note": "Similar kind of work: testing AI tools and setting up AI workflows (mostly training staff)"
     },
     "entry": {
      "pass": true,
@@ -231,8 +231,8 @@
    "what_you_build": "Coordinate the company's AI, automation and business improvement projects: find inefficient processes, help test and implement AI tools like Copilot and Claude, and support training and adoption.",
    "tests": {
     "project": {
-     "pass": false,
-     "note": "Project coordination, not building"
+     "pass": true,
+     "note": "Similar kind of work: testing and rolling out AI tools (mostly coordination)"
     },
     "entry": {
      "pass": true,
@@ -414,8 +414,8 @@
    "h1b_n": 1086,
    "tests": {
     "project": {
-     "pass": false,
-     "note": "Strategy work: workflow redesign, financial models and decks, not building"
+     "pass": true,
+     "note": "Similar kind of work: testing AI tools and prototypes and redesigning workflows around them (mostly strategy, less building)"
     },
     "entry": {
      "pass": true,
