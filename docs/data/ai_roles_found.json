@@ -64,37 +64,6 @@
    }
   },
   {
-   "company": "Aurelian",
-   "what_they_do": "Y Combinator startup (45 people, Seattle) whose AI agent answers non-emergency calls for 911 centers",
-   "title": "Forward Deployed Engineer",
-   "location": "Seattle, WA",
-   "url": "https://www.ycombinator.com/companies/aurelian/jobs/iyUFNiC-forward-deployed-engineer",
-   "posted": "2026-12-17",
-   "years": "0 (new grads ok)",
-   "pay": "$100K - $130K",
-   "sponsorship": "says sponsors",
-   "coding": "not stated",
-   "why_fit": "You would set up the company's AI call agent at customer sites: connect it to their existing systems, fix problems on the spot, and work with the customer's staff. The posting lists no programming language or years of experience; it asks for motivation, communication and hands-on problem solving. Same job family as the Tennr role.",
-   "caution": "Y Combinator files it under 'Engineering, Full stack', so the interview may include coding even though the posting does not ask for it. It says they only consider people who have already graduated and can start ASAP, and your OPT starts Jan 28, so say that date up front. Regular travel to customer sites. It is in Seattle. The listing has been open about 2 months; it was still open when read on Dec 17.",
-   "verified": true,
-   "what_you_build": "Integrations between Aurelian's AI agent and each 911 center's older systems, on site with the customer.",
-   "tests": {
-    "project": {
-     "pass": true,
-     "note": "Deploying and connecting an AI agent for customers, the same kind of work as Omni"
-    },
-    "entry": {
-     "pass": true,
-     "note": "Listing says 'Any (new grads ok)'; no years asked in the posting"
-    },
-    "sponsor": {
-     "pass": true,
-     "confirmed": true,
-     "note": "Y Combinator listing says 'Will sponsor'"
-    }
-   }
-  },
-  {
    "company": "Clicks Health",
    "what_they_do": "Y Combinator startup (11 people, $4.5M raised) building AI agents that do healthcare billing work such as prior authorizations and denied claims",
    "title": "Forward Deployed Strategist",
