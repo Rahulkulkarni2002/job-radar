@@ -140,9 +140,9 @@
    "expect": {
     "project": null,
     "entry": false,
-    "sponsor": false
+    "sponsor": true
    },
-   "why": "Says not sponsoring new visas; roughly 1-5 years"
+   "why": "Says not sponsoring new visas (a warning, not a blocker); roughly 1-5 years"
   },
   {
    "id": "outset",

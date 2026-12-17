@@ -2,7 +2,8 @@
 
   1. project  - is the daily work the same KIND of work as the candidate's projects?
   2. entry    - is it really open to someone with no full-time experience in this kind of role?
-  3. sponsor  - passes unless the posting refuses visa sponsorship / requires citizenship.
+  3. sponsor  - fails only if the posting requires US citizenship, a green card or a clearance.
+                A posting that only says "no sponsorship" passes with a warning (OPT covers it).
 
 The model must give a short word-for-word quote from the posting for each verdict.
 A plain Python check (no LLM) then confirms each quote really is in the posting, so a
@@ -16,7 +17,7 @@ import json, os, re, sys, time, urllib.request, urllib.error
 HERE = os.path.dirname(os.path.abspath(__file__))
 JOBS = os.path.join(HERE, "..", "docs", "data", "jobs.json")
 CACHE = os.path.join(HERE, "judge_cache.json")
-VERSION = "v1"                      # bump when the prompt or rules change: old verdicts are redone
+VERSION = "v2"                      # bump when the prompt or rules change: old verdicts are redone
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 MAX_NEW = int(os.environ.get("JUDGE_MAX_NEW", "60"))     # new postings judged per run
 PAUSE = float(os.environ.get("JUDGE_PAUSE", "6.5"))      # seconds between calls (free tier limit)
@@ -56,10 +57,12 @@ RULES = """THE THREE CHECKS
    "1+ years" of experience in the same kind of role as a requirement, or the title or duties
    are senior, lead or manager level. If the posting says "no degree required", FAIL.
 
-3. sponsor: FAIL only if the posting refuses sponsorship or requires US citizenship, a green
-   card, a security clearance, or "authorized to work without sponsorship now or in the future".
-   Otherwise PASS. Set says_sponsors to true only if the posting itself says it will sponsor
-   or consider sponsoring a work visa.
+3. sponsor: FAIL only if the posting requires US citizenship, a green card or permanent
+   residency, or a security clearance. Those are real blockers. A posting that only says it
+   will not sponsor a visa is NOT a fail, because the candidate can work on OPT: PASS it and
+   set no_sponsorship to true. Set says_sponsors to true only if the posting itself says it
+   will sponsor or consider sponsoring a work visa. If the posting says nothing, PASS with
+   both flags false.
 
 For every check give "quote": a short phrase copied word for word from the posting that your
 verdict rests on (at most 25 words). If nothing in the posting speaks to the check, use "".
@@ -68,7 +71,7 @@ Give "note": one plain sentence, written to the candidate as "you".
 Answer with JSON only, in exactly this shape:
 {"project":{"pass":true,"note":"","quote":""},
  "entry":{"pass":true,"note":"","quote":""},
- "sponsor":{"pass":true,"says_sponsors":false,"note":"","quote":""}}
+ "sponsor":{"pass":true,"says_sponsors":false,"no_sponsorship":false,"note":"","quote":""}}
 """
 
 
@@ -143,7 +146,9 @@ def finish(verdict, job):
     unverified = [k for k in out if out[k]["pass"] is False and out[k]["quote_ok"] is not True]
     h1b = job.get("h1b_approvals") or 0
     says = bool(verdict["sponsor"].get("says_sponsors")) and out["sponsor"]["quote_ok"] is True
-    out["sponsor"]["confirmed"] = bool(out["sponsor"]["pass"] and (says or h1b >= H1B_PROOF))
+    refuses = bool(verdict["sponsor"].get("no_sponsorship")) and out["sponsor"]["pass"]
+    out["sponsor"]["no_sponsorship"] = refuses          # shown as a warning, not a blocker
+    out["sponsor"]["confirmed"] = bool(out["sponsor"]["pass"] and not refuses and (says or h1b >= H1B_PROOF))
     out["all_pass"] = all(out[k]["pass"] for k in ("project", "entry", "sponsor"))
     out["needs_review"] = unverified
     out["model"] = MODEL

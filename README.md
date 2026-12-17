@@ -37,7 +37,7 @@ After each scrape, `scraper/judge.py` gives every posting's full text to an LLM 
 
 1. Is the daily work the same kind of work as my projects?
 2. Is it really open to someone with no experience?
-3. Does the posting refuse visa sponsorship?
+3. Does the posting require US citizenship, a green card or a security clearance? A posting that only says "no sponsorship" passes with a warning, because OPT covers the first years.
 
 For each answer the model must copy a short quote from the posting. A plain Python check then confirms the quote is really in the posting. A "fail" with a missing or made-up quote is not trusted and is marked "check by hand". Proof of sponsorship is decided in code (the posting says so with a real quote, or 10 or more H-1B approvals on record), not by the model.
 

@@ -11,9 +11,9 @@ def fake(reply):
     return lambda prompt: reply if isinstance(reply, str) else json.dumps(reply)
 
 
-def v(p=True, e=True, s=True, pq="Build dashboards in Tableau", eq="New grads welcome", sq="", says=False):
+def v(p=True, e=True, s=True, pq="Build dashboards in Tableau", eq="New grads welcome", sq="", says=False, nos=False):
     return {"project": {"pass": p, "note": "n", "quote": pq}, "entry": {"pass": e, "note": "n", "quote": eq},
-            "sponsor": {"pass": s, "says_sponsors": says, "note": "n", "quote": sq}}
+            "sponsor": {"pass": s, "says_sponsors": says, "no_sponsorship": nos, "note": "n", "quote": sq}}
 
 
 def run():
@@ -48,7 +48,13 @@ def run():
     r = judge.judge_job(JOB, fake(v(says=True, sq="We will sponsor your H-1B")))   # invented quote
     assert r["sponsor"]["confirmed"] is False
     r = judge.judge_job(dict(JOB, h1b_approvals=50), fake(v(s=False, sq="We do not sponsor visas")))
-    assert r["sponsor"]["confirmed"] is False            # a refusal beats the record
+    assert r["sponsor"]["confirmed"] is False            # a blocker beats the record
+
+    # "no sponsorship" is a warning, not a blocker: it passes, is flagged, and is never "confirmed"
+    r = judge.judge_job(dict(JOB, h1b_approvals=50), fake(v(nos=True, sq="We do not sponsor visas")))
+    assert r["all_pass"] and r["sponsor"]["no_sponsorship"] is True and r["sponsor"]["confirmed"] is False
+    assert judge.judge_job(JOB, fake(v()))["sponsor"]["no_sponsorship"] is False
+    assert "US citizenship" in judge.RULES and "NOT a fail" in judge.RULES
 
     # replies wrapped in text or code fences still parse; broken replies raise
     assert judge.parse_verdict("```json\n" + json.dumps(v()) + "\n```")["entry"]["pass"] is True
