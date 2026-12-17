@@ -30,3 +30,17 @@ A personal job board that refreshes itself about every 1–3 hours (hourly sched
 3. Open `https://<username>.github.io/<repo>/`.
 
 **Note:** the chance % is a rough estimate. It starts from typical callback rates for cold applications and adjusts for ATS match, how fresh the posting is, sponsorship, and the experience required.
+
+## LLM judge
+
+After each scrape, `scraper/judge.py` gives every posting's full text to an LLM (Gemini) and asks three questions:
+
+1. Is the daily work the same kind of work as my projects?
+2. Is it really open to someone with no experience?
+3. Does the posting refuse visa sponsorship?
+
+For each answer the model must copy a short quote from the posting. A plain Python check then confirms the quote is really in the posting. A "fail" with a missing or made-up quote is not trusted and is marked "check by hand". Proof of sponsorship is decided in code (the posting says so with a real quote, or 10 or more H-1B approvals on record), not by the model.
+
+`scraper/judge_eval.py` scores the judge against 14 real postings that were read and labeled by hand (`scraper/judge_cases.json`) and lists every disagreement. Run it from the Actions tab: "Score the LLM judge".
+
+The judge needs a `GEMINI_API_KEY` repository secret. Without it the step skips itself and the rest of the tracker works as before. Offline tests: `python scraper/test_judge.py`.

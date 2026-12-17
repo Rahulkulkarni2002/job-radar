@@ -19,13 +19,21 @@ jobs:
           python-version: "3.12"
       - name: Rule tests (every reported mistake)
         run: python scraper/test_rules.py
+      - name: Judge tests (offline)
+        run: python scraper/test_judge.py
       - name: Scrape company career pages
         run: python scraper/scrape.py
+      - name: LLM judge reads each posting (skips itself if no key is set)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+        run: python scraper/judge.py
       - name: Publish
         run: |
           git config user.name "job-radar-bot"
           git config user.email "job-radar-bot@users.noreply.github.com"
           git add docs/data/jobs.json docs/data/companies.json scraper/h1b_counts.json scraper/tiktok_seen.json 2>/dev/null || git add docs/data/jobs.json
+          git add scraper/judge_cache.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Update jobs $(date -u +'%Y-%m-%d %H:%M UTC')"
           git pull --rebase -X theirs origin main || true
           git push
