@@ -33,7 +33,7 @@ A personal job board that refreshes itself about every 1–3 hours (hourly sched
 
 ## LLM judge
 
-After each scrape, `scraper/judge.py` gives every posting's full text to an LLM (Gemini) and asks three questions:
+After each scrape, `scraper/judge.py` gives every posting's full text to an LLM (Claude) and asks three questions:
 
 1. Is the daily work the same kind of work as my projects?
 2. Is it really open to someone with no experience?
@@ -43,4 +43,4 @@ For each answer the model must copy a short quote from the posting. A plain Pyth
 
 `scraper/judge_eval.py` scores the judge against 14 real postings that were read and labeled by hand (`scraper/judge_cases.json`) and lists every disagreement. Run it from the Actions tab: "Score the LLM judge".
 
-The judge needs a `GEMINI_API_KEY` repository secret. Without it the step skips itself and the rest of the tracker works as before. Offline tests: `python scraper/test_judge.py`.
+The judge model is Claude, run from a scheduled task twice a day: `judge.py --pending` lists the postings that need a verdict, Claude reads them and writes its verdicts, and `judge.py --apply` verifies every quote and saves them. No API key is needed. Gemini can be used instead inside GitHub Actions by adding a `GEMINI_API_KEY` secret. The hourly scrape only re-attaches saved verdicts. Offline tests: `python scraper/test_judge.py`.
