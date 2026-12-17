@@ -1,6 +1,322 @@
 {
- "found": "2026-12-16",
+ "found": "2026-12-17",
  "jobs": [
+  {
+   "company": "DaVita Kidney Care",
+   "what_they_do": "Large US dialysis provider; this team supports its hospital services group",
+   "title": "Hospital Services Strategy and Operations Analyst",
+   "location": "Denver, CO",
+   "url": "https://www.linkedin.com/jobs/view/4503009217",
+   "posted": "2026-12-16",
+   "years": "0 (posting says 0-2 years)",
+   "pay": "$57,784 - $76,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Tableau, Excel; SQL a plus; Anaplan",
+   "why_fit": "Day-to-day work is building and maintaining operational dashboards in Tableau and Excel, running recurring reports and ad hoc analyses, and it counts capstone projects and coursework as experience. SQL is a plus and it also includes building simple AI agents.",
+   "caution": "Anaplan is named alongside Tableau and you have not used it. Pay starts low for Denver. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Operational dashboards and recurring reports for hospital services, ad hoc data pulls, metric checks and user guides.",
+   "h1b_n": 19,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Tableau dashboards and reporting, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 0-2 years; capstone projects count"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "19 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Medpace",
+   "what_they_do": "Cincinnati company that runs clinical trials for drug and device makers",
+   "title": "Junior Business Intelligence Analyst",
+   "location": "Cincinnati, OH",
+   "url": "https://www.linkedin.com/jobs/view/4478174709",
+   "posted": "2026-12-17",
+   "years": "0 (posting says 0-3 years)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "SQL; Power BI and DAX preferred",
+   "why_fit": "A junior BI role that asks for a bachelor's degree, 0-3 years, and either experience in or a strong desire to learn SQL, data modeling and dashboards.",
+   "caution": "The team's dashboard tool is Power BI (with DAX), which you do not know; it is listed as preferred, not required, so you would be learning it on the job. No pay is listed.",
+   "verified": true,
+   "what_you_build": "Metrics, reports and dashboards for leadership, plus SQL and data-model work behind them.",
+   "h1b_n": 6,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL and dashboards, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 0-3 years of experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 6 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Sony Music Entertainment",
+   "what_they_do": "Major record company; this is the central finance team for its US labels",
+   "title": "Analyst, Financial Planning & Analysis - Data and Reporting",
+   "location": "New York, NY",
+   "url": "https://www.linkedin.com/jobs/view/4501840716",
+   "posted": "2026-12-15",
+   "years": "0 (posting says 0-2 years, internships count)",
+   "pay": "$66,300 - $69,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "SQL (Amazon Redshift), Excel with Power Query; SAP a plus",
+   "why_fit": "It combines finance reporting with SQL: you write queries to pull and check data, build reports and dashboards, and help with budgets and forecasts. A data analytics degree is listed and SAP is preferred, not required.",
+   "caution": "It expects a firm grounding in finance and accounting and advanced Excel including VBA, and the planning systems are SAP, which you have not used. The pay band is narrow and low for New York.",
+   "verified": true,
+   "what_you_build": "Financial reports and dashboards, SQL queries on the data warehouse, and budget and forecast support.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL on financial data and reporting, like the Bank Financial Ratio project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 0-2 years including internships"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 1 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Internet Brands",
+   "what_they_do": "Owner of consumer websites such as WebMD, Cars.com forums and legal and health directories",
+   "title": "Financial Analyst",
+   "location": "El Segundo, CA",
+   "url": "https://www.linkedin.com/jobs/view/4501618660",
+   "posted": "2026-12-16",
+   "years": "0 (posting says 0-2 years, new grads welcome)",
+   "pay": "From $55K",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel financial modeling; AI tools",
+   "why_fit": "An FP&A role that says new grads with strong internships are welcome; you would build financial models, own parts of the monthly forecast and budget, and use the team's AI tools for the heavy analysis.",
+   "caution": "It wants corporate finance, FP&A or accounting grounding and strong Excel modeling rather than SQL or Python. Pay starts at $55K, which is low for Los Angeles.",
+   "verified": true,
+   "what_you_build": "Financial models, pieces of the monthly forecast and annual budget, and analysis for business unit leads.",
+   "h1b_n": 7,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and financial analysis, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 0-2 years; new grads welcome"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 7 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Fleet Farm",
+   "what_they_do": "Midwest chain of farm, home and outdoor retail stores",
+   "title": "Financial Analyst",
+   "location": "Appleton, WI",
+   "url": "https://www.linkedin.com/jobs/view/4501996623",
+   "posted": "2026-12-14",
+   "years": "0 (posting says 0-2 years, recent graduates encouraged)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel; SQL, Oracle or Power BI a plus",
+   "why_fit": "The posting calls it an opportunity for a recent graduate, lists an analytics degree, and needs only foundational Excel; SQL is a plus. The work is reporting, dashboards, budgets and rolling forecasts.",
+   "caution": "It is a finance (FP&A) seat in Appleton, Wisconsin, with no pay listed. The posting does not mention sponsorship and no H-1B record was found.",
+   "verified": true,
+   "what_you_build": "Daily, weekly and monthly financial reports and dashboards, budget and forecast analysis.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Reporting and forecasting on retail data, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 0-2 years; recent graduates encouraged"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Aramark",
+   "what_they_do": "Food service and facilities company serving schools, hospitals and stadiums",
+   "title": "Financial Analyst, Procurement Finance",
+   "location": "Philadelphia, PA",
+   "url": "https://www.linkedin.com/jobs/view/4502195382",
+   "posted": "2026-12-16",
+   "years": "0 (posting says entry-level, 0-1 year)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel",
+   "why_fit": "It says entry-level with 0-1 year and welcomes any field of study; the work is spend analysis, a monthly forecast and variance explanations, which is close to your Qualcomm spend forecasting capstone.",
+   "caution": "Excel is the only tool named, so little SQL or Python. No pay is listed, the posting does not mention sponsorship and no H-1B record was found under this name.",
+   "verified": true,
+   "what_you_build": "Financial models for supplier bids, monthly reports and the supplier allowance forecast, with variance explanations.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Spend forecasting and analysis, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says entry-level, 0-1 year of experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Deckers Brands",
+   "what_they_do": "Footwear company behind UGG and HOKA",
+   "title": "Financial Analyst - Retail",
+   "location": "Remote (approved US states, including California)",
+   "url": "https://www.linkedin.com/jobs/view/4500372762",
+   "posted": "2026-12-15",
+   "years": "0 (posting says 0-2 years)",
+   "pay": "$66,000 - $89,100",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel; Oracle or Hyperion preferred",
+   "why_fit": "A remote FP&A role for the retail business asking for a business degree, 0-2 years and proficient Excel; you would update forecast and budget models and write variance reports.",
+   "caution": "It is finance work in Excel rather than SQL or Python, and Oracle or Hyperion experience is preferred. The posting does not mention sponsorship and the company has 9 H-1B approvals on record.",
+   "verified": true,
+   "what_you_build": "Quarterly forecast and annual budget models, variance analysis and summary reports for finance leaders.",
+   "h1b_n": 9,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and variance analysis, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 0-2 years of experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 9 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "American Bankers Association",
+   "what_they_do": "Trade association for US banks, based in Washington, DC",
+   "title": "Economic Research Associate",
+   "location": "Washington, DC",
+   "url": "https://www.linkedin.com/jobs/view/4501491715",
+   "posted": "2026-12-15",
+   "years": "0 (posting says 0-2 years)",
+   "pay": "$61,645 - $106,355",
+   "sponsorship": "unknown",
+   "coding": "Excel, PowerPoint; R, Python or Power BI",
+   "why_fit": "You would analyze banking industry data, make charts and tables, and help with surveys; it accepts Python as the coding skill and your SEC-filings bank ratio project is directly relevant.",
+   "caution": "It is policy research with a lot of writing and presentations, and it wants demonstrated interest in bank policy. The posting does not mention sponsorship and no H-1B record was found.",
+   "verified": true,
+   "what_you_build": "Analyses of banking industry trends, charts and tables for senior staff, survey results and written summaries.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Analysis of bank data, like the Bank Financial Ratio project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 0-2 years of experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "VyStar Credit Union",
+   "what_they_do": "Large Florida credit union",
+   "title": "Financial Analyst I",
+   "location": "Jacksonville, FL",
+   "url": "https://www.linkedin.com/jobs/view/4498838321",
+   "posted": "2026-12-16",
+   "years": "0 (posting says 0-3 years)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel; SQL, R or SAS",
+   "why_fit": "An FP&A analyst seat that asks for 0-3 years, knowledge of SQL (R or SAS are alternatives), and prefers a master's in a quantitative field; the work includes financial statements, ratios and a rolling forecast.",
+   "caution": "The 0-3 years is described as bank or credit union experience, which you do not have. No pay is listed, the posting does not mention sponsorship and no H-1B record was found.",
+   "verified": true,
+   "what_you_build": "Budget packages with financial statements and ratios, branch pro-forma analysis and a rolling forecast.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial ratios and forecasting, like the Bank Financial Ratio project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 0-3 years of experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Weber Shandwick",
+   "what_they_do": "Global public relations agency; this is its Analytics & AI team",
+   "title": "Analyst, Weber Analytics",
+   "location": "New York, NY (hybrid)",
+   "url": "https://www.linkedin.com/jobs/view/4502380137",
+   "posted": "2026-12-17",
+   "years": "0 (posting says 0-2 years, internships count)",
+   "pay": "$66,300 - $75,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel or Google Sheets; Tableau, Looker Studio or similar",
+   "why_fit": "It asks for 0-2 years including internships, Excel data work and exposure to a reporting tool such as Tableau; the job is collecting data, analyzing it and reporting on client campaigns.",
+   "caution": "The data is marketing and social media (social listening, campaign measurement), a field you have not worked in, and there is no SQL or Python. The company has only 1 H-1B approval on record.",
+   "verified": true,
+   "what_you_build": "Campaign measurement reports, social listening research and quality-checked data for client teams.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Reporting and dashboards, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 0-2 years of internship or full-time experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 1 H-1B approvals on record. Ask early"
+    }
+   }
+  },
   {
    "company": "FactSet",
    "what_they_do": "Financial data and analytics software for investors",
