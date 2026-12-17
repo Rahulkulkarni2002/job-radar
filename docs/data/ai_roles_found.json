@@ -2,6 +2,36 @@
  "found": "2026-12-16",
  "jobs": [
   {
+   "company": "Spine",
+   "what_they_do": "Y Combinator startup (Fall 2026 batch) that runs benefits, payroll and compliance for startups",
+   "title": "AI & Operations Associate",
+   "location": "California or remote within California",
+   "url": "https://www.ycombinator.com/companies/spine/jobs/kagk5VW-ai-operations-associate",
+   "posted": "2026-12-16",
+   "years": "0 (junior, new grads ok)",
+   "pay": "$70K - $140K",
+   "sponsorship": "says sponsors",
+   "coding": "light",
+   "why_fit": "The job is building AI workflows for the company itself: connecting tools with APIs, automating onboarding, documents and reporting, and testing new AI tools. Projects like Omni are named as a plus: 'familiarity with LLM APIs, AI agents, RAG' and 'experience building AI-powered tools or personal projects'.",
+   "caution": "It names n8n, Zapier and Make as nice-to-have tools, and you have not used them. It is a very young company with two founders. The Y Combinator page does not show the posting date; it was open when read on Dec 16.",
+   "verified": true,
+   "what_you_build": "Connect Gmail, Slack and Drive into one AI knowledge system, and build automations and AI agents for client onboarding, document processing, meeting follow-ups and reporting, working directly with the founders.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building AI workflows, agents and integrations, like Omni"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Junior / early career; new grads ok"
+    },
+    "sponsor": {
+     "pass": true,
+     "note": "Y Combinator listing says 'Will sponsor'"
+    }
+   }
+  },
+  {
    "company": "Box",
    "what_they_do": "Public company that makes cloud file storage and content management software with AI agents built in",
    "title": "Associate Solutions Engineer",
