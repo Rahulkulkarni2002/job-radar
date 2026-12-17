@@ -9,8 +9,14 @@ The model must give a short word-for-word quote from the posting for each verdic
 A plain Python check (no LLM) then confirms each quote really is in the posting, so a
 made-up reason is caught instead of trusted.
 
-Needs GEMINI_API_KEY in the environment. Without it this step does nothing and exits 0,
-so the scraper keeps working. Standard library only.
+Two ways to run the judge:
+  * Claude, from a scheduled task (no key needed):
+      python scraper/judge.py --pending 40 todo.json     # postings that need a verdict
+      ...Claude reads them and writes verdicts.json as {job id: verdict}...
+      python scraper/judge.py --apply verdicts.json claude
+  * Gemini, inside GitHub Actions, if a GEMINI_API_KEY secret is set.
+With no arguments and no key it only re-attaches saved verdicts to jobs.json, so the hourly
+scrape never loses them. Standard library only.
 """
 import json, os, re, sys, time, urllib.request, urllib.error
 
@@ -56,9 +62,11 @@ RULES = """THE THREE CHECKS
    or asks for no years at all and reads junior. FAIL if it requires 2 or more years, says
    "1+ years" of experience in the same kind of role as a requirement, or the title or duties
    are senior, lead or manager level. If the posting says "no degree required", FAIL.
+   If it is an internship or a working-student job that requires current enrolment, FAIL.
 
 3. sponsor: FAIL only if the posting requires US citizenship, a green card or permanent
-   residency, or a security clearance. Those are real blockers. A posting that only says it
+   residency, or a security clearance, or if the job is located outside the United States
+   (OPT only covers work in the US; quote the location). Those are real blockers. A posting that only says it
    will not sponsor a visa is NOT a fail, because the candidate can work on OPT: PASS it and
    set no_sponsorship to true. Set says_sponsors to true only if the posting itself says it
    will sponsor or consider sponsoring a work visa. If the posting says nothing, PASS with
@@ -134,7 +142,8 @@ def parse_verdict(raw):
 
 def finish(verdict, job):
     """Rules applied in plain Python after the model answers. No LLM involved."""
-    jd = job.get("jd") or ""
+    # quotes may come from the title or location line as well as the posting text
+    jd = "%s\n%s\n%s" % (job.get("title") or "", job.get("location") or "", job.get("jd") or "")
     out = {}
     for k in ("project", "entry", "sponsor"):
         c = verdict[k]
@@ -168,23 +177,95 @@ def load(path, default):
         return default
 
 
-def main():
-    if not os.environ.get("GEMINI_API_KEY"):
-        print("judge: GEMINI_API_KEY is not set, skipping (nothing changed)")
-        return 0
+def attach(data, cache):
+    """Copy saved verdicts onto the jobs. Returns the cache without postings that are gone."""
+    live = set()
+    for job in data["jobs"]:
+        key = "%s:%s" % (job["id"], VERSION)
+        live.add(key)
+        if key in cache:
+            job["judge"] = cache[key]
+        else:
+            job.pop("judge", None)
+    return {k: v for k, v in cache.items() if k in live}
+
+
+def save(data, cache):
+    with open(CACHE, "w") as f:
+        json.dump(cache, f, indent=0, ensure_ascii=False)
+    with open(JOBS, "w") as f:
+        json.dump(data, f, ensure_ascii=False)
+
+
+def report(data, new=0, errors=0):
+    judged = [j for j in data["jobs"] if "judge" in j]
+    print("judge: %d new, %d of %d judged, %d pass all three, %d need review, %d errors"
+          % (new, len(judged), len(data["jobs"]), sum(j["judge"]["all_pass"] for j in judged),
+             sum(bool(j["judge"]["needs_review"]) for j in judged), errors))
+
+
+def pending(data, cache, limit):
+    """Postings with no verdict yet, newest first."""
+    todo = [j for j in data["jobs"] if "%s:%s" % (j["id"], VERSION) not in cache and (j.get("jd") or "").strip()]
+    todo.sort(key=lambda j: j.get("posted") or "", reverse=True)
+    return todo[:limit]
+
+
+def cmd_pending(limit, out):
+    """Write the postings that still need a verdict, plus the rules, for an outside judge to read."""
+    data, cache = load(JOBS, None), load(CACHE, {})
+    todo = pending(data, cache, limit)
+    with open(out, "w") as f:
+        json.dump({"profile": PROFILE, "rules": RULES,
+                   "postings": [{"id": j["id"], "company": j.get("company"), "title": j.get("title"),
+                                 "location": j.get("location"), "jd": (j.get("jd") or "")[:8000]} for j in todo]},
+                  f, indent=1, ensure_ascii=False)
+    print("judge: wrote %d postings that need a verdict to %s" % (len(todo), out))
+    return 0
+
+
+def cmd_apply(path, model):
+    """Take verdicts written by an outside judge ({job id: verdict}), verify every quote in
+    plain Python, and save them. A verdict that is not well formed is skipped and reported."""
+    global MODEL
+    MODEL = model
+    data, cache = load(JOBS, None), load(CACHE, {})
+    by_id = {j["id"]: j for j in data["jobs"]}
+    new = errors = 0
+    for jid, raw in load(path, {}).items():
+        job = by_id.get(jid)
+        if not job:
+            continue
+        try:
+            cache["%s:%s" % (jid, VERSION)] = finish(parse_verdict(json.dumps(raw)), job)
+            new += 1
+        except ValueError as e:
+            errors += 1
+            print("judge: bad verdict for %s: %s" % (jid, e))
+    cache = attach(data, cache)
+    save(data, cache)
+    report(data, new, errors)
+    return 0
+
+
+def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ["--pending"]:
+        return cmd_pending(int(argv[1]), argv[2])
+    if argv[:1] == ["--apply"]:
+        return cmd_apply(argv[1], argv[2] if len(argv) > 2 else "claude")
     data = load(JOBS, None)
     if not data:
         print("judge: no jobs.json")
         return 0
     cache = load(CACHE, {})
     new = errors = 0
-    for job in data["jobs"]:
-        key = "%s:%s" % (job["id"], VERSION)
-        if key not in cache:
-            if new >= MAX_NEW or not (job.get("jd") or "").strip():
-                continue
+    if not os.environ.get("GEMINI_API_KEY"):
+        print("judge: GEMINI_API_KEY is not set, so no new postings are judged here; keeping saved verdicts")
+    else:
+        for job in pending(data, cache, MAX_NEW):
             try:
-                cache[key] = judge_job(job)
+                cache["%s:%s" % (job["id"], VERSION)] = judge_job(job)
                 new += 1
             except Exception as e:            # one bad reply must not stop the run
                 errors += 1
@@ -193,18 +274,9 @@ def main():
                     print("judge: too many failures, stopping early")
                     break
             time.sleep(PAUSE)
-        if key in cache:
-            job["judge"] = cache[key]
-    live = {"%s:%s" % (j["id"], VERSION) for j in data["jobs"]}
-    cache = {k: v for k, v in cache.items() if k in live}      # forget postings that are gone
-    with open(CACHE, "w") as f:
-        json.dump(cache, f, indent=0, ensure_ascii=False)
-    with open(JOBS, "w") as f:
-        json.dump(data, f, ensure_ascii=False)
-    judged = [j for j in data["jobs"] if "judge" in j]
-    print("judge: %d new, %d judged in total, %d pass all three, %d need review, %d errors"
-          % (new, len(judged), sum(j["judge"]["all_pass"] for j in judged),
-             sum(bool(j["judge"]["needs_review"]) for j in judged), errors))
+    cache = attach(data, cache)
+    save(data, cache)
+    report(data, new, errors)
     return 0
 
 

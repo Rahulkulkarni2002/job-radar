@@ -56,6 +56,11 @@ def run():
     assert judge.judge_job(JOB, fake(v()))["sponsor"]["no_sponsorship"] is False
     assert "US citizenship" in judge.RULES and "NOT a fail" in judge.RULES
 
+    # a job outside the US is a blocker, and the location line can be the quoted proof
+    r = judge.judge_job(dict(JOB, location="Darmstadt, DE"), fake(v(s=False, sq="Darmstadt, DE")))
+    assert not r["all_pass"] and r["sponsor"]["quote_ok"] is True and r["needs_review"] == []
+    assert "outside the United States" in judge.RULES and "current enrolment" in judge.RULES
+
     # replies wrapped in text or code fences still parse; broken replies raise
     assert judge.parse_verdict("```json\n" + json.dumps(v()) + "\n```")["entry"]["pass"] is True
     for bad in ("sorry", "{}", json.dumps({"project": {"pass": "yes"}})):
@@ -79,26 +84,43 @@ def run():
     cases = json.load(open(judge_eval.CASES))["cases"]
     assert len(cases) >= 10 and all(c["jd"] and set(c["expect"]) == {"project", "entry", "sponsor"} for c in cases)
 
-    # full run: writes verdicts, reuses the cache, and does nothing without a key
+    # full run with a key: writes verdicts and reuses the cache
     d = tempfile.mkdtemp()
     judge.JOBS, judge.CACHE, judge.PAUSE = os.path.join(d, "jobs.json"), os.path.join(d, "cache.json"), 0
     json.dump({"jobs": [JOB, dict(JOB, id="x2", jd="")]}, open(judge.JOBS, "w"))
     os.environ.pop("GEMINI_API_KEY", None)
-    assert judge.main() == 0 and "judge" not in json.load(open(judge.JOBS))["jobs"][0]
+    assert judge.main([]) == 0 and "judge" not in json.load(open(judge.JOBS))["jobs"][0]
     os.environ["GEMINI_API_KEY"] = "test"
     calls = []
     real = judge.call_gemini
-    judge.call_gemini = lambda prompt: calls.append(1) or json.dumps(v())
-    judge.judge_job.__defaults__ = (judge.call_gemini,)
+    judge.judge_job.__defaults__ = (lambda prompt: calls.append(1) or json.dumps(v()),)
     try:
-        assert judge.main() == 0 and judge.main() == 0
+        assert judge.main([]) == 0 and judge.main([]) == 0
     finally:
-        judge.call_gemini = real
         judge.judge_job.__defaults__ = (real,)
         os.environ.pop("GEMINI_API_KEY", None)
     jobs = json.load(open(judge.JOBS))["jobs"]
     assert jobs[0]["judge"]["all_pass"] and "judge" not in jobs[1]      # empty posting is not judged
     assert len(calls) == 1, calls                                         # second run used the cache
+
+    # the hourly scrape rewrites jobs.json without verdicts; a run with no key puts them back
+    json.dump({"jobs": [JOB, dict(JOB, id="x3")]}, open(judge.JOBS, "w"))
+    assert judge.main([]) == 0
+    jobs = json.load(open(judge.JOBS))["jobs"]
+    assert jobs[0]["judge"]["all_pass"] and "judge" not in jobs[1]
+
+    # outside judge (Claude): --pending lists what is left, --apply verifies quotes and saves
+    todo = os.path.join(d, "todo.json")
+    assert judge.main(["--pending", "10", todo]) == 0
+    t = json.load(open(todo))
+    assert [p["id"] for p in t["postings"]] == ["x3"] and "THE THREE CHECKS" in t["rules"] and t["profile"]
+    vfile = os.path.join(d, "verdicts.json")
+    json.dump({"x3": v(e=False, eq="Requires 9 years"), "gone": v(), "x1": {"project": "broken"}}, open(vfile, "w"))
+    assert judge.main(["--apply", vfile, "claude-test"]) == 0
+    jobs = {j["id"]: j for j in json.load(open(judge.JOBS))["jobs"]}
+    assert jobs["x3"]["judge"]["needs_review"] == ["entry"] and jobs["x3"]["judge"]["model"] == "claude-test"
+    assert jobs["x1"]["judge"]["all_pass"]                                # a broken verdict did not overwrite a good one
+    assert judge.main(["--pending", "10", todo]) == 0 and json.load(open(todo))["postings"] == []
     print("judge tests passed")
 
 
