@@ -2,37 +2,6 @@
  "found": "2026-12-17",
  "jobs": [
   {
-   "company": "ReadyOn AI",
-   "what_they_do": "San Francisco startup (about 90 people, $22M Series A) whose AI software schedules and matches frontline workers to shifts for very large employers such as hotel and food-service groups",
-   "title": "Deployment Strategist",
-   "location": "San Francisco, CA",
-   "url": "https://www.linkedin.com/jobs/view/4502311691",
-   "posted": "2026-12-17",
-   "years": "0 (posting says 0-3 years)",
-   "pay": "$95K - $150K",
-   "sponsorship": "unknown",
-   "coding": "light",
-   "why_fit": "You would set up the company's AI workforce software for Fortune 500 customers: turn each customer's data and rules into configurations, test them before go-live, train managers, and build dashboards and reusable scripts. It asks for 0-3 years and a degree in business, data analytics or similar, basic comfort reading scripts, and names Claude Code and Cursor as the tools; Python is only nice to have.",
-   "caution": "It is customer-facing work on live Fortune 500 rollouts, and it expects you to understand APIs, data sync and webhooks well enough to diagnose problems with engineers. The AI is inside the product you configure, so you are deploying an AI tool rather than building agents from scratch. The posting does not mention sponsorship and no H-1B record was found, so ask early. 89 people had applied when read.",
-   "verified": true,
-   "what_you_build": "Customer configurations of ReadyOn's AI scheduling platform, validation and acceptance tests, deployment health dashboards, and reusable templates, scripts and playbooks.",
-   "tests": {
-    "project": {
-     "pass": true,
-     "note": "Configuring, testing and rolling out an AI platform for customers, using Claude Code and Cursor"
-    },
-    "entry": {
-     "pass": true,
-     "note": "Posting says '0-3 years of professional experience'"
-    },
-    "sponsor": {
-     "pass": true,
-     "confirmed": false,
-     "note": "Posting does not say and no H-1B record found. Ask early"
-    }
-   }
-  },
-  {
    "company": "Trayd",
    "what_they_do": "Y Combinator startup (34 people, New York) that makes payroll and compliance software for construction subcontractors",
    "title": "AI Support Specialist",
