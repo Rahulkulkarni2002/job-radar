@@ -33,6 +33,68 @@
    }
   },
   {
+   "company": "Clicks Health",
+   "what_they_do": "Y Combinator startup (11 people, $4.5M raised) building AI agents that do healthcare billing work such as prior authorizations and denied claims",
+   "title": "Forward Deployed Strategist",
+   "location": "San Francisco, CA",
+   "url": "https://www.ycombinator.com/companies/clicks-health/jobs/YsqWAXA-forward-deployed-strategist",
+   "posted": "2026-12-17",
+   "years": "0 to 2 (built for early-career people)",
+   "pay": "$120K - $170K",
+   "sponsorship": "not stated in posting",
+   "coding": "none ('you don't need to write production code')",
+   "why_fit": "About 80% of the job is setting up AI agents for customers: learning how their team works, writing the instructions and rules the agent follows, testing the agent on past cases, and finding out why it failed. That is what you did in Omni with evals. 'You've built with LLMs: side projects, agents, prompt pipelines, evals' is listed as a plus, and the interview is a take-home case with no coding.",
+   "caution": "The Y Combinator listing is tagged 'US citizen/visa only', which means they want someone who can already work in the US. From Jan 28 you can, on OPT. The posting text itself says nothing about sponsorship, so ask about it early. It asks for a degree in a quantitative field; your M.S. in Business Analytics fits that, but your bachelor's is commerce. In person in San Francisco, with a trial day in the office. Open about 2 months; the CEO was active on the listing 7 days ago.",
+   "verified": true,
+   "what_you_build": "Agent instructions, decision rules and tests for each customer's billing workflow, then tracking automation rate and accuracy.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Writing agent instructions and testing agents on real cases, like Omni's evals"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'New grad to 2 years. This role is built for early-career people'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not mention sponsorship; listing tag asks for existing US work rights, which OPT gives you"
+    }
+   }
+  },
+  {
+   "company": "Margin",
+   "what_they_do": "Y Combinator startup (10 people, profitable) making checkout and store software for liquor stores",
+   "title": "Support Engineer",
+   "location": "New York, NY or remote in the US",
+   "url": "https://www.ycombinator.com/companies/margin/jobs/DErsi1P-support-engineer",
+   "posted": "2026-12-15",
+   "years": "0 (new grads ok)",
+   "pay": "$70K - $120K",
+   "sponsorship": "not stated in posting",
+   "coding": "light (SQL, reading logs, small scripts)",
+   "why_fit": "Half support, half building: you help store staff on calls, look up what happened with SQL, and build AI tools that answer common requests automatically, then test those tools against past cases. It asks for SQL, APIs and scripts, which you have, and 'you've used AI to solve a real problem and can explain how you checked its work', which is the Omni story.",
+   "caution": "The Y Combinator listing is tagged 'US citizen/visa only', which means they want someone who can already work in the US. From Jan 28 you can, on OPT. The posting text itself says nothing about sponsorship, so ask about it early. Lots of phone calls with store owners and cashiers, and scheduled on-call shifts. The posting says 'we're not a 9-5 company'. Posted 2 days before Dec 17.",
+   "verified": true,
+   "what_you_build": "AI tools that gather context, run routine checks and resolve common support requests, plus tests that show whether customers got accurate answers.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL plus building and testing AI tools that answer questions, like Omni"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Listing says 'Any (new grads ok)'; no years asked"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not mention sponsorship; listing tag asks for existing US work rights, which OPT gives you"
+    }
+   }
+  },
+  {
    "company": "Spine",
    "what_they_do": "Y Combinator startup (Fall 2026 batch) that runs benefits, payroll and compliance for startups",
    "title": "AI & Operations Associate",
