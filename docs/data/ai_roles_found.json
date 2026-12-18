@@ -1,6 +1,38 @@
 {
- "found": "2026-12-17",
+ "found": "2026-12-18",
  "jobs": [
+  {
+   "company": "Avnet",
+   "what_they_do": "Fortune 500 distributor of electronic components, based in Phoenix; the role is in Avnet Digital, its internal technology group",
+   "title": "Digital Associate",
+   "location": "Tempe, AZ",
+   "url": "https://www.linkedin.com/jobs/view/4503774878",
+   "posted": "2026-12-17",
+   "years": "0 (early-career program, typically less than 2 years)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "not stated",
+   "why_fit": "An 18-month program for early-career people with three six-month rotations, each ending in something you built. The example first rotation is building an AI agent that finds sales leads, loads them into the sales tools and enriches customer data, which is the same kind of work as Omni. It asks only for a bachelor's degree and names no programming language.",
+   "caution": "The posting does not say how much coding the builds need, and the second rotation is a working prototype of a sales tool, so ask about that early. The rotations listed are examples, so the AI agent work is not guaranteed. No pay or start date is listed. The posting does not mention sponsorship and the company has only 8 H-1B approvals on record, so ask early. It is on site in Tempe, Arizona.",
+   "verified": true,
+   "what_you_build": "One deliverable per rotation, for example an AI lead-finding agent, a prototype of a new sales tool, and a component of an internal initiative called Hive Mind.",
+   "h1b_n": 8,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Example rotation is building an AI agent for sales leads, like Omni"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says early-career program, typically less than 2 years with a bachelor's"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 8 H-1B approvals on record. Ask early"
+    }
+   }
+  },
   {
    "company": "Trayd",
    "what_they_do": "Y Combinator startup (34 people, New York) that makes payroll and compliance software for construction subcontractors",
