@@ -77,32 +77,6 @@
 "model": "claude",
 "v": "v2"
 },
-"0af765446f08:v2": {
-"project": {
-"pass": true,
-"note": "You would forecast revenue, query data in SQL and build dashboards, which matches your forecasting and reporting projects.",
-"quote": "Work hands-on with large, complex datasets using SQL to investigate trends, validate assumptions, identify drivers, and answer business questions.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires at least 3 years of finance or similar experience.",
-"quote": "at least 3 years of experience in Sales Finance, Corporate Finance, FP&A, Investment Banking, or another quantitative field",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "It only says applicants must be based in the US and does not ask for citizenship or a clearance.",
-"quote": "US based applicants only",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "f72cb63d6a5d:v2": {
 "project": {
 "pass": true,
@@ -123,32 +97,6 @@
 "quote_ok": true,
 "no_sponsorship": false,
 "confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"f38b18799653:v2": {
-"project": {
-"pass": false,
-"note": "The job is mainly choosing, scheduling and promoting streaming content, which is programming and marketing work rather than data analysis.",
-"quote": "Build 24/7 schedules for owned-and-operated FAST Channels",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for prior experience running streaming service programming, which you do not have.",
-"quote": "Experience leading streaming service (AVOD/SVOD/FAST) with a focus on programming, merchandising, editorial, content strategy, and/or scheduling",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
 },
 "all_pass": false,
 "needs_review": [],
@@ -565,32 +513,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"e0af6a4ead18:v2": {
-"project": {
-"pass": true,
-"note": "You would do financial reporting, forecasting models and dashboards with SQL and Python, which matches your projects.",
-"quote": "Develop and maintain automated reporting and analytical workflows using SQL, Python, and other analytical tools.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 1 to 2 years of data analytics experience plus healthcare industry experience.",
-"quote": "1–2 years of experience in data analytics, business intelligence, finance analytics, or a related field.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
 },
 "all_pass": false,
 "needs_review": [],
