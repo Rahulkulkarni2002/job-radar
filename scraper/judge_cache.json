@@ -1532,5 +1532,1045 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"df4ec29bc635:v2": {
+"project": {
+"pass": true,
+"note": "The work is sales reporting, CRM data checks and dashboards, which is the same kind of analysis and reporting you have done.",
+"quote": "supporting sales and revenue teams through data analysis, reporting, process administration, and operational execution",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for no number of years and describes a young, ambitious hire, so it reads as a junior role.",
+"quote": "Currently we are looking for young and ambitious person to join our amazing team as Sales Business Analyst.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": false,
+"note": "The job is based in Bulgaria or Hungary, and your OPT only lets you work in the United States.",
+"quote": "Remote - Bulgaria; Remote - Hungary",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"8e16f3282a1b:v2": {
+"project": {
+"pass": true,
+"note": "Building data pipelines and evaluation frameworks for AI agents is close to your RAG evals work, though the video and audio modelling goes beyond it.",
+"quote": "Create evaluation frameworks and metrics to measure model and agent performance against human judgment.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires at least three years as a data scientist, which you do not have.",
+"quote": "At least 3 years of industry experience as a Data Scientist or ML Scientist.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"d566b84bdd40:v2": {
+"project": {
+"pass": true,
+"note": "The work is analysing large datasets and building dashboards and reports, which matches your analysis and Tableau projects.",
+"quote": "Build and maintain dashboards, reports, and other analytics deliverables",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires two or more years in an analytical job, which you do not have yet.",
+"quote": "2+ years of experience in an analytical function",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "It only asks that you are authorized to work in the United States, which OPT gives you; it does not mention sponsorship either way.",
+"quote": "Applicants must be currently authorized to work in the United States on a full-time basis.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e0c691180c71:v2": {
+"project": {
+"pass": true,
+"note": "The work is Tableau dashboards, weekly reports and data quality on program data, which matches your dashboard and reporting projects.",
+"quote": "You build and maintain Tableau dashboards that give Program Managers and Ford stakeholders instant visibility into program performance.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires three or more years in data analysis or reporting, which you do not have.",
+"quote": "You have 3+ years in data analysis, business intelligence, or reporting",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"6e67b6117dd8:v2": {
+"project": {
+"pass": true,
+"note": "The work is cleaning data, building predictive and forecasting models and dashboards, which matches your capstone and Tableau projects.",
+"quote": "Develop predictive models to support forecasting and business planning.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires previous experience in data science or a related analytical role and never says entry level, so under the strict rule it fails.",
+"quote": "Previous experience in data science, statistical analysis, or a related analytical role.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"97793c67691b:v2": {
+"project": {
+"pass": true,
+"note": "The work is cleaning data, building predictive and forecasting models and dashboards, which matches your capstone and Tableau projects.",
+"quote": "Develop predictive models to support forecasting and business planning.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires previous experience in data science or a related analytical role and never says entry level, so under the strict rule it fails.",
+"quote": "Previous experience in data science, statistical analysis, or a related analytical role.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e9cd010dcffd:v2": {
+"project": {
+"pass": true,
+"note": "The work is validating data and preparing reports and dashboards, which is the same kind of work as your reporting and Tableau projects.",
+"quote": "Prepare reports, dashboards, and visual summaries to communicate important findings.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "Prior analyst experience is only an advantage, not a requirement, so you can apply without it.",
+"quote": "Previous experience in data analysis, reporting, business intelligence, or a similar role is an advantage.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"185e4800c2d2:v2": {
+"project": {
+"pass": true,
+"note": "The work is validating data and preparing reports and dashboards, which is the same kind of work as your reporting and Tableau projects.",
+"quote": "Prepare reports, dashboards, and visual summaries to communicate important findings.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "Prior analyst experience is only an advantage, not a requirement, so you can apply without it.",
+"quote": "Previous experience in data analysis, reporting, business intelligence, or a similar role is an advantage.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e2a99d9d2315:v2": {
+"project": {
+"pass": true,
+"note": "The work is cleaning data, building predictive and forecasting models and dashboards, which matches your capstone and Tableau projects.",
+"quote": "Develop predictive models to support forecasting and business planning.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires previous experience in data science or a related analytical role and never says entry level, so under the strict rule it fails.",
+"quote": "Previous experience in data science, statistical analysis, or a related analytical role.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"bc480c2a0181:v2": {
+"project": {
+"pass": true,
+"note": "The work is client dashboards and analysis in Tableau, SQL and Excel, which are the tools and kind of work in your projects.",
+"quote": "The tools leveraged will include Tableau, SQL and Excel.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It lists one year of analytics or business intelligence experience as an essential skill, and you have no full-time experience in that role.",
+"quote": "1 year of analytics or business intelligence experience, preferably in the sports and entertainment industry.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"d444c263f7bb:v2": {
+"project": {
+"pass": true,
+"note": "The work is data analysis, dashboards and data quality tooling on Snowflake, which matches your pipeline and dashboard projects.",
+"quote": "design and develop tools, techniques, metrics, and dashboards for insights and data visualization",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "The title is Senior, so this is not an entry-level opening even though a Master's degree can stand in for the two years.",
+"quote": "Senior Data Analyst - Commercial Deposit Analytics",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says Capital One will consider sponsoring you for this position.",
+"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"8517b939bb7a:v2": {
+"project": {
+"pass": true,
+"note": "The work is data analysis, dashboards and data quality tooling on Snowflake, which matches your pipeline and dashboard projects.",
+"quote": "design and develop tools, techniques, metrics, and dashboards for insights and data visualization",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "The title is Senior, so this is not an entry-level opening even though a Master's degree can stand in for the two years.",
+"quote": "Senior Data Analyst - Enterprise Services",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says Capital One will consider sponsoring you for this position.",
+"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"dc8469d40042:v2": {
+"project": {
+"pass": true,
+"note": "The work is building data and visualization tools for a chip company's operations team, close to your capstone and dashboard projects.",
+"quote": "developing tools for the business unit using data management and visualization to identify and solve problems quickly",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for zero to two years of experience, so you can apply as a new graduate.",
+"quote": "BS/BA degree required; 0-2 years of related work experience preferred.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"acf614de3ee2:v2": {
+"project": {
+"pass": true,
+"note": "The work is predictive modelling and statistical analysis of user data, which matches your forecasting and churn modelling projects.",
+"quote": "Develop and deploy predictive models and machine learning algorithms",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for zero to two years of experience, so you can apply as a new graduate.",
+"quote": "0-2 years of related experience in a professional role or equivalent experience",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"ba93d912255a:v2": {
+"project": {
+"pass": true,
+"note": "The work is metrics reporting, forecasting models and automated reports in SQL, which matches your forecasting and pipeline projects.",
+"quote": "managing metrics reporting and performing mathematical and statistical modeling to produce business forecasts",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "This is a level II role that requires a year in the same job or as a data engineer, which you do not have.",
+"quote": "one year of experience in the job offered, or as a Data Engineer, Data Miner, or a related occupation",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"bf6c035a2267:v2": {
+"project": {
+"pass": true,
+"note": "Much of the job is running monthly commission payouts, but it also has dashboards and reporting automation like your projects.",
+"quote": "Build dashboards and tools to improve visibility into attainment, quota coverage, and comp trends",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires one or more years in finance, sales operations or commissions roles, which is experience in this same kind of job.",
+"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"18e326be3344:v2": {
+"project": {
+"pass": true,
+"note": "The work mixes campaign data analysis with building and testing AI-assisted tools, and someone else owns the commercial deal.",
+"quote": "Test prototypes and AI-assisted workflows with sellers and BPO on live accounts.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It names no years but expects you to have already advised advertisers on campaigns, so it does not read as a junior role.",
+"quote": "advised advertisers directly on campaign performance",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"67d7909590ed:v2": {
+"project": {
+"pass": true,
+"note": "The work is SQL and AI-assisted analysis on Databricks with dashboards and evaluation test cases, which matches your projects well.",
+"quote": "analyze customer engagement programs using Databricks Genie, Claude, SQL, and qualitative research",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires at least two years of analysis experience, which you do not have.",
+"quote": "2-4+ years of experience in data, sales, financial, or marketing analysis",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The job is remote in the US and the posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"c5c2d25040e1:v2": {
+"project": {
+"pass": true,
+"note": "The work is supply chain data analysis, SQL extraction and dashboards, which is the same kind of work as your projects.",
+"quote": "Design, build, and maintain standardized reports and interactive dashboards",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It asks for five or more years of hands-on data analysis, far more than you have.",
+"quote": "5+ years of hands-on data analysis experience",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"acb80f1beb41:v2": {
+"project": {
+"pass": true,
+"note": "The work is revenue reporting and variance analysis, which is analysis and reporting, though it leans on accounting accruals more than your projects do.",
+"quote": "Perform monthly variance analysis comparing budgeted, forecasted, and actual results, identifying key drivers and trends",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires three or more years working with revenue recognition and accruals, which you do not have.",
+"quote": "3+ years of relevant work experience with revenue recognition and accruals.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"fd153bee1419:v2": {
+"project": {
+"pass": true,
+"note": "The work is pricing analysis, SQL, scorecards and QuickSight dashboards, which matches your analytics and dashboard projects.",
+"quote": "Build and evolve the monthly Pricing & Competitive Health Scorecard and MBR content used by Director and VP leaders",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It only asks for one year of Excel or Tableau use, which you have, though you would also direct contractors.",
+"quote": "1+ years of Excel or Tableau (data manipulation, macros, charts and pivot tables) experience",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"4c59ef3410a3:v2": {
+"project": {
+"pass": true,
+"note": "Reviewing and testing credit loss forecasts is close to your forecasting and modelling projects.",
+"quote": "review and challenge the credit loss forecasts for our various lines of business",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It is a Senior title and requires at least 2 years of professional analysis experience, which you do not have.",
+"quote": "At least 2 years of professional experience performing analysis",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says Capital One will consider sponsoring you for this role.",
+"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"8375dd4c9ae2:v2": {
+"project": {
+"pass": true,
+"note": "Analysing production data and building ML applications and KPI dashboards is the same kind of work as your projects.",
+"quote": "Entwicklung automatisierter Datenanalysen und KPI-Dashboards",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for a completed degree and no years of experience, though it also wants very good German.",
+"quote": "Abgeschlossenes Studium in Data Science, Informatik, Automatisierungstechnik oder vergleichbarer Qualifikation",
+"quote_ok": true
+},
+"sponsor": {
+"pass": false,
+"note": "The job is in Meerane, Germany, and your OPT only covers work in the United States.",
+"quote": "Meerane, DE",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"b894e652f02d:v2": {
+"project": {
+"pass": true,
+"note": "Recurring reporting, dashboards and ad hoc analysis of HR data is the same kind of work as your reporting and dashboard projects.",
+"quote": "Deliver recurring workforce and recruiting reporting that supports Global HR teams and business leaders.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for one year that can be academic or internship experience, so your master's work counts.",
+"quote": "One (1) year of professional, internship, or academic experience in data analytics, human resources, talent acquisition, business analytics or another related field.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"f4084fa5f21f:v2": {
+"project": {
+"pass": true,
+"note": "Pulling and analysing claims data and building reports matches your data analysis projects.",
+"quote": "Analyzes claims and other data sources to identify early signs of trends or other issues related to medical care costs.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires at least 2 years of health care analytics experience, which you do not have.",
+"quote": "At least 2 years of health care analytics and/or medical economics experience",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"725263d5e75b:v2": {
+"project": {
+"pass": true,
+"note": "Forecasting models, variance analysis and recurring reporting are close to your forecasting and reporting work, though it is finance-flavoured.",
+"quote": "Develop and maintain operating expense and headcount forecasting models using standard financial modeling techniques.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires one year of experience in this same finance analyst job or a related one, which you do not have.",
+"quote": "plus one year (1) of experience in job offered or related occupation",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"9c030e20ac09:v2": {
+"project": {
+"pass": true,
+"note": "Building evals and SQL-monitored enforcement workflows for an LLM is close to your eval work, though much of the day is reviewing harmful content.",
+"quote": "Develop and maintain evals that measure model performance on these policy areas, surface regressions, and inform policy and model improvements",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It needs deep weapons expertise and prior policy enforcement experience, so it is not an entry-level role for you.",
+"quote": "Have deep, applied expertise in weapons systems and can translate complex technical evidence to make enforcement decisions",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says Anthropic sponsors visas, though not for every role and candidate.",
+"quote": "Visa sponsorship: We do sponsor visas!",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e875f327a3f1:v2": {
+"project": {
+"pass": true,
+"note": "Building datasets, dashboards and AI agents and analysing funnels is the same kind of work as your projects.",
+"quote": "You will build trusted, reusable datasets, dashboards, and AI agents that teams rely on to monitor marketing and growth metrics",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It expects you to have already worked as a data scientist with marketing teams, which you have not.",
+"quote": "You've spent meaningful time as data scientist partnering with Marketing and Growth teams.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"2121d7f14c12:v2": {
+"project": {
+"pass": true,
+"note": "Building price models in Python and SQL is like your forecasting and trading-model projects, though it also wants production software engineering.",
+"quote": "Build a price model for PJM, so Base can track risk and make hedging decisions there as well as it already does in ERCOT",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "The posting calls this a mid-to-senior role and expects energy market expertise you do not have.",
+"quote": "This is a mid-to-senior role that combines quantitative analysis, software engineering, and energy market expertise.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"196d46f6f07d:v2": {
+"project": {
+"pass": true,
+"note": "Dashboards, dbt data models, AI agents and product deep dives match your analytics and AI projects well.",
+"quote": "building and maintaining dashboards, AI agents, self-serve skills, and reference docs that teams use to answer their own questions",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 2+ years of full-time experience in a data role, which you do not have.",
+"quote": "2+ years of full-time experience in a data-driven role where you've balanced the needs of multiple stakeholders",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting does not rule out or promise sponsorship; it only invites you to ask about immigration.",
+"quote": "If you have questions about immigration, reach out to us at recruiting@ello.com.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"0ea61b3dfb85:v2": {
+"project": {
+"pass": true,
+"note": "Building SQL queries, analysing trends and building statistical and ML models matches your projects.",
+"quote": "Acquire data by building the necessary SQL / ETL queries.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It is a level II role that requires a master's plus one year of experience as a data scientist.",
+"quote": "one year of experience in the job offered or a related occupation",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"001378892c5f:v2": {
+"project": {
+"pass": false,
+"note": "This is mainly month-end accounting work such as journal entries, accruals and reconciliations, not analytics or AI work.",
+"quote": "Own the full month‑end compensation accounting process, including journal entries, accrual maintenance, corridor/scenario analysis and true‑ups.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 2-3 years of accounting or FP&A experience at a financial firm, which you do not have.",
+"quote": "2–3 years of accounting, financial reporting or FP&A experience in a broker‑dealer, investment bank or asset management environment.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"db479ab9e725:v2": {
+"project": {
+"pass": true,
+"note": "Gathering data with SQL, building Excel and Tableau visuals and writing reports is the same kind of work as your projects.",
+"quote": "The Analyst I role supports the QDM department by gathering and analyzing data, preparing reports, and assisting with financial and business process analysis.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is an Analyst I role that asks for no years of experience and expects you to work with guidance.",
+"quote": "Working with guidance from experienced team members, this role turns defined business questions into clear findings and solves simple to moderately complex problems.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"8b1f292247c3:v2": {
+"project": {
+"pass": false,
+"note": "This is an engineering job building production AI services, APIs and pipelines with production support, which is more coding than the light-code work you want.",
+"quote": "helps turn ideas into production-ready AI solutions spanning feasibility, data engineering, model development, and integration",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is a level 1 role where coursework and project experience count, so your projects qualify.",
+"quote": "with some hands-on experience building AI, machine learning, data, or software solutions through coursework, internships, or early professional experience",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"55093800d4ef:v2": {
+"project": {
+"pass": false,
+"note": "You would write and own production code including incidents and fixes, which is software engineering, and the posting also makes fluent French mandatory.",
+"quote": "Production ownership: own what you ship after launch, including monitoring, incidents and fixes.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is a junior title and says study projects count as experience.",
+"quote": "Work, internships and study projects all count.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"b5a17fd8fbe9:v2": {
+"project": {
+"pass": true,
+"note": "Pricing and network analysis with forecast-versus-actual checks is the same kind of analysis work as your projects.",
+"quote": "Provide data-driven pricing proposals to internal stakeholders based on account profitability goals, industry trends and competitive landscape.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It is an Analyst II role requiring a minimum of 2 years of analytics or related experience.",
+"quote": "Minimum 2 years of pricing, analytics, consulting, data science, business intelligence, Supply Chain or related experience",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"c13c92ec1734:v2": {
+"project": {
+"pass": true,
+"note": "Building SQL pipelines into Snowflake with data quality tests is very close to your Snowflake to Databricks pipeline project.",
+"quote": "Build and maintain ETL/ELT pipelines in dbt and Airflow that load source system data into Snowflake with tested, reliable, and timely delivery.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 1+ years in a data or analytics engineering role building production pipelines, which you do not have.",
+"quote": "1+ years of experience in data engineering, analytics engineering, or a similar role building and maintaining production data pipelines.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"cb6013299543:v2": {
+"project": {
+"pass": true,
+"note": "Monetization reporting, dashboards and pricing-rule analysis are the same kind of work as your reporting and dashboard projects.",
+"quote": "building, monitoring, and maintaining dashboards to track key revenue/monetization metrics for upper management",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for one year of any work or internship experience, with advertising only preferred, so your work history counts.",
+"quote": "have at least 1 year of work or internship experience, preferably with digital or programmatic advertising",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"523472fed8b6:v2": {
+"project": {
+"pass": true,
+"note": "Running data pipelines for AI training and evaluation and tracking quality metrics is close to your eval and pipeline work, though it is operations-heavy.",
+"quote": "Use model and evaluation results to identify where the data is falling short and what to improve next.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It asks for prior data operations experience and a track record of owning complex projects, so it does not read as entry level.",
+"quote": "A track record of owning complex projects from an unclear starting point through delivery.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"0f366e333a48:v2": {
+"project": {
+"pass": true,
+"note": "Developing, testing and measuring AI deployments is the same kind of work as your RAG agent and evals project.",
+"quote": "Develop, test, and refine AI deployments that extract structured information from healthcare documents",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The posting says it is a great role for a recent graduate.",
+"quote": "This is a great role for a recent graduate with a background in computer science, data science, or a non-technical field",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
