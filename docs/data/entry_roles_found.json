@@ -1,6 +1,133 @@
 {
- "found": "2026-12-17",
+ "found": "2026-12-18",
  "jobs": [
+  {
+   "company": "Applied Materials",
+   "what_they_do": "Largest maker of the equipment used to manufacture semiconductor chips",
+   "title": "Marketing Analyst - New College Grad-Master's",
+   "location": "Santa Clara, CA",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Marketing-Analyst--New-College-Grad--Master-s--Santa-Clara--CA-_R2635818",
+   "posted": "2026-12-16",
+   "years": "0 (new college grad, master's)",
+   "pay": "$83,000 - $114,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel, Tableau, PowerPoint; AI search tools",
+   "why_fit": "A new-college-grad role for master's graduates in business or STEM. Despite the title, the work is market sizing and segmentation data, competitor benchmarking, pricing and margin analysis and product forecasts, and it names Tableau and Excel. It is the same chip industry as your Qualcomm capstone.",
+   "caution": "Marketing experience is listed as highly desirable and one duty is helping field teams market products to key accounts, so it is less technical than your projects. The posting does not mention sponsorship, but the company has 125 H-1B approvals on record. Applications close by February 28, 2027 or earlier.",
+   "verified": true,
+   "what_you_build": "Market sizing and segmentation data, benchmarking analyses, pricing and margin analysis, product forecasts and financial plans.",
+   "h1b_n": 125,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting, segmentation and Tableau analysis, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Employee Type: New College Grad' and asks for no years"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "125 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Kiss Beauty Group",
+   "what_they_do": "Beauty products company (KISS nails and lashes) sold at Walmart, Target, CVS and other large retailers",
+   "title": "Category Data Analyst",
+   "location": "Port Washington, NY",
+   "url": "https://www.linkedin.com/jobs/view/4494738824",
+   "posted": "2026-12-16",
+   "years": "0 (experience range 0-2 years; recent graduates considered)",
+   "pay": "",
+   "sponsorship": "says sponsors",
+   "coding": "Excel, PowerPoint; SQL or a BI tool a plus",
+   "why_fit": "You would analyze weekly retail sales data for the company's categories at big retailers, which is the same kind of work as your Retail Sales Dashboard. The posting lists visa sponsorship (new H-1B and green card, paid by the company) as a benefit and says strong recent graduates are considered.",
+   "caution": "One line asks for 1-3 years and wants relevant internships from recent graduates, while another gives the range as 0-2 years, so it is not a pure no-experience role. The tools are Excel and PowerPoint with retail data systems (Circana, NIQ) you have not used. No pay is listed.",
+   "verified": true,
+   "what_you_build": "Weekly category and sales trend analyses from retail point-of-sale data, competitor tracking, and charts and decks for business reviews.",
+   "h1b_n": 2,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Retail sales data analysis, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Experience Range I: 0 - 2 years' and recent graduates considered"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "Posting lists 'Visa Sponsorships (100% paid by the company)' including new H-1B"
+    }
+   }
+  },
+  {
+   "company": "VF Corporation (Kipling)",
+   "what_they_do": "Apparel group that owns The North Face, Vans and Timberland; this role is for its Kipling bag brand",
+   "title": "Kipling: Financial Analyst, FP&A",
+   "location": "Jersey City, NJ",
+   "url": "https://www.linkedin.com/jobs/view/4502083376",
+   "posted": "2026-12-18",
+   "years": "0 (posting says 0 to 2 years)",
+   "pay": "$63,360 - $79,200",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel; data query tools",
+   "why_fit": "An FP&A analyst seat asking for 0 to 2 years: budgets, monthly forecasts, variance analysis and Excel dashboards for the Americas business, which is close to your forecasting capstone.",
+   "caution": "It asks for a degree in finance, accounting or economics and describes the 0 to 2 years as FP&A experience at a multinational company, so your analytics degree is a stretch. It is Excel finance work with little SQL or Python. The posting does not mention sponsorship; the H-1B record (15 approvals) is under the name VF Services.",
+   "verified": true,
+   "what_you_build": "Budget and monthly forecast models, variance analysis of results, and standard and ad hoc reports and Excel dashboards.",
+   "h1b_n": 15,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and variance analysis, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0 to 2 years of experience in the FP&A function'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "15 H-1B approvals on record under VF Services; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Solect Energy",
+   "what_they_do": "Massachusetts company that develops and finances commercial solar and energy storage projects",
+   "title": "Analyst, Project Finance",
+   "location": "Hopkinton, MA (hybrid, 3 days in office)",
+   "url": "https://www.linkedin.com/jobs/view/4487085137",
+   "posted": "2026-12-16",
+   "years": "0 (posting says 0-2 years)",
+   "pay": "$80,000 - $108,000",
+   "sponsorship": "says no sponsorship",
+   "coding": "Advanced Excel",
+   "why_fit": "It asks for 0-2 years and the work is maintaining financial models, analyzing project economics and preparing financial and operational reports, which is financial analysis like your bank ratio project.",
+   "caution": "The posting says Solect will not provide visa sponsorship, so you could work there on OPT but would need another route to an H-1B later; raise it early. The 0-2 years is described as project finance, banking or infrastructure investing experience, which you do not have, and the tool is advanced Excel rather than SQL.",
+   "verified": true,
+   "what_you_build": "Project financial models, economics and due diligence analyses, and financial and operational reports.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial modeling and analysis, like the Bank Financial Ratio project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 0-2 years of experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'Solect will not provide visa sponsorship'. No citizenship requirement"
+    }
+   }
+  },
   {
    "company": "DaVita Kidney Care",
    "what_they_do": "Large US dialysis provider; this team supports its hospital services group",
