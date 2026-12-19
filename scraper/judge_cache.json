@@ -2365,32 +2365,6 @@
 "model": "claude",
 "v": "v2"
 },
-"24f053fb7a0f:v2": {
-"project": {
-"pass": true,
-"note": "Despite the marketing title, the work is mostly market sizing, forecasting and pricing analysis, which is close to your analytics projects.",
-"quote": "Owns collection and use of market sizing and segmentation data in the BU strategy and marketing process.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is a new college graduate position for people with a master's degree, which fits you.",
-"quote": "Employee Type: New College Grad",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visa sponsorship, and the job is in the US.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "5bc4ff79cfcb:v2": {
 "project": {
 "pass": true,
