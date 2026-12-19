@@ -2469,32 +2469,6 @@
 "model": "claude",
 "v": "v2"
 },
-"bf6c035a2267:v2": {
-"project": {
-"pass": false,
-"note": "The core of the job is processing monthly sales commission payouts, with dashboards only a side part, so it is not like your projects.",
-"quote": "Own monthly commissions calculations and processing across our GTM org, ensuring 100% accuracy and timeliness",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 1+ years in finance, sales operations or commissions roles and does not read as entry level.",
-"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visa sponsorship, and the job is in the US.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "b894e652f02d:v2": {
 "project": {
 "pass": true,
