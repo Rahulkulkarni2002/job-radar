@@ -129,32 +129,6 @@
 "model": "claude",
 "v": "v2"
 },
-"9becde8cdffc:v2": {
-"project": {
-"pass": true,
-"note": "You would build dashboards and design, test and roll out AI workflows, which matches your reporting and AI agent projects.",
-"quote": "Lead the design and prototyping of prompts, knowledge workflows, and AI-assisted processes using approved platforms",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "The role leads projects on its own and mentors other analysts, so it is not a starting-level job.",
-"quote": "The role works with a high degree of independence, mentors other analysts",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "445752603342:v2": {
 "project": {
 "pass": true,
@@ -435,32 +409,6 @@
 "quote_ok": true,
 "no_sponsorship": false,
 "confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"5bc4ff79cfcb:v2": {
-"project": {
-"pass": true,
-"note": "You would maintain customer data and write Python and SQL data matching and AI-assisted fixes, which is close to your pipeline and ML projects.",
-"quote": "Develop data science and technical solutions, such as scripts, automation, and data matching programs, to improve data maintenance efficiency",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 2 or more years of experience in data science or analytics.",
-"quote": "2+ years of experience in data science, analytics, Master Data Management or equivalent related work",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
 },
 "all_pass": false,
 "needs_review": [],
@@ -1247,58 +1195,6 @@
 "model": "claude",
 "v": "v2"
 },
-"baae01ca86dd:v2": {
-"project": {
-"pass": true,
-"note": "This is revenue analysis, forecasting and reporting, the same kind of work as your forecasting and dashboard projects.",
-"quote": "Contribute to commercial forecasts and deliver focused ad hoc analyses and recurring reporting.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for about 3+ years in commercial analytics or similar, which you do not have.",
-"quote": "Approximately 3+ years in commercial analytics, insights, strategy consulting, market research, or commercial operations",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"4e3018519db5:v2": {
-"project": {
-"pass": true,
-"note": "This is financial forecasting, cost modelling and reporting, which is analysis work close to your forecasting projects though finance-focused.",
-"quote": "Lead budgeting, forecasting, and annual planning activities across a global cost base",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 2+ years in a financial analysis or FP&A role, which you do not have.",
-"quote": "2+ years of experience in financial analysis, FP&A, accounting, or a related finance role.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "fba4a8f84ebd:v2": {
 "project": {
 "pass": true,
@@ -1845,32 +1741,6 @@
 "model": "claude",
 "v": "v2"
 },
-"dc8469d40042:v2": {
-"project": {
-"pass": true,
-"note": "The work is building data and visualization tools for a chip company's operations team, close to your capstone and dashboard projects.",
-"quote": "developing tools for the business unit using data management and visualization to identify and solve problems quickly",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for zero to two years of experience, so you can apply as a new graduate.",
-"quote": "BS/BA degree required; 0-2 years of related work experience preferred.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "acf614de3ee2:v2": {
 "project": {
 "pass": true,
@@ -1908,32 +1778,6 @@
 "pass": false,
 "note": "This is a level II role that requires a year in the same job or as a data engineer, which you do not have.",
 "quote": "one year of experience in the job offered, or as a Data Engineer, Data Miner, or a related occupation",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"bf6c035a2267:v2": {
-"project": {
-"pass": true,
-"note": "Much of the job is running monthly commission payouts, but it also has dashboards and reporting automation like your projects.",
-"quote": "Build dashboards and tools to improve visibility into attainment, quota coverage, and comp trends",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires one or more years in finance, sales operations or commissions roles, which is experience in this same kind of job.",
-"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
 "quote_ok": true
 },
 "sponsor": {
@@ -2127,32 +1971,6 @@
 "confirmed": false
 },
 "all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"b894e652f02d:v2": {
-"project": {
-"pass": true,
-"note": "Recurring reporting, dashboards and ad hoc analysis of HR data is the same kind of work as your reporting and dashboard projects.",
-"quote": "Deliver recurring workforce and recruiting reporting that supports Global HR teams and business leaders.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for one year that can be academic or internship experience, so your master's work counts.",
-"quote": "One (1) year of professional, internship, or academic experience in data analytics, human resources, talent acquisition, business analytics or another related field.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
@@ -2517,32 +2335,6 @@
 "confirmed": true
 },
 "all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"523472fed8b6:v2": {
-"project": {
-"pass": true,
-"note": "Running data pipelines for AI training and evaluation and tracking quality metrics is close to your eval and pipeline work, though it is operations-heavy.",
-"quote": "Use model and evaluation results to identify where the data is falling short and what to improve next.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for prior data operations experience and a track record of owning complex projects, so it does not read as entry level.",
-"quote": "A track record of owning complex projects from an unclear starting point through delivery.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
