@@ -1,6 +1,101 @@
 {
- "found": "2026-12-18",
+ "found": "2026-12-19",
  "jobs": [
+  {
+   "company": "Memorial Sloan Kettering Cancer Center",
+   "what_they_do": "Leading cancer hospital and research center in New York",
+   "title": "Business Analyst - Development",
+   "location": "New York, NY (hybrid; must live in the NYC metro area)",
+   "url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Business-Analyst---Development_105239",
+   "posted": "2026-12-18",
+   "years": "0 (posting says 0-2 years; internships and academic projects welcome)",
+   "pay": "From $92,700",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel (pivot tables, lookups); SQL or Tableau a plus",
+   "why_fit": "The posting calls it an opportunity for someone early in their career, asks for 0-2 years with academic projects welcome, and lists SQL and Tableau as a plus. You would use Excel to analyze and validate data and support reporting and system testing, and the hospital has 115 H-1B approvals on record.",
+   "caution": "More than half the job is training staff on business systems, writing user guides and answering their questions; the data analysis and reporting is the smaller part. You must live in the NYC metro area. The posting says it comes down on December 28, so apply soon. It does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Excel analyses and data checks for reporting, training sessions and user guides for business systems, and test results for system updates.",
+   "h1b_n": 115,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Excel data analysis and reporting, like the Retail Sales Dashboard; mostly user training and support"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0\u20132 years of experience' and 'someone early in their career'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "115 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Fortegra",
+   "what_they_do": "Specialty insurance company in Jacksonville that sells credit insurance and warranty products",
+   "title": "Junior Data Analyst",
+   "location": "Jacksonville, FL",
+   "url": "https://www.linkedin.com/jobs/view/4502565139",
+   "posted": "2026-12-18",
+   "years": "0 (posting says 0-2 years, including internships or academic projects)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel; Oracle and AS400 systems as data sources",
+   "why_fit": "It asks for 0-2 years of data analysis and counts internships and academic projects. You would prepare monthly and quarterly business review reports, analyze client profitability and recommend fixes, with guidance from senior analysts and training on the insurance side.",
+   "caution": "The tools are Excel and older systems (Oracle, AS400) plus Monday.com and HubSpot, not SQL, Python or Tableau, and part of the job is project coordination. No pay is listed. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Monthly, quarterly and annual business review reports, client profitability analyses and answers to data requests.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Reporting and profitability analysis of company data, like the Bank Financial Ratio project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0-2 years of experience in data analysis, including internships or relevant academic projects'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Endeavor Health",
+   "what_they_do": "Hospital system in the Chicago suburbs (formerly NorthShore and Edward-Elmhurst)",
+   "title": "Data Analytics Analyst 1",
+   "location": "Warrenville, Skokie or Arlington Heights, IL (hybrid)",
+   "url": "https://nshs.wd1.myworkdayjobs.com/ns-eeh/job/SRO-Corporate-Center-Warrenville-4201-Winfield-Road/Data-Analytics-Analyst-I_R51326",
+   "posted": "2026-12-16",
+   "years": "0 (level 1, described as beginner; no years asked)",
+   "pay": "$35.10 - $54.41 per hour",
+   "sponsorship": "unknown",
+   "coding": "SQL, Cognos, SSRS, Epic; Tableau or Power BI understanding",
+   "why_fit": "A level 1 analyst seat described as a beginner role working under senior analysts. It asks for a bachelor's in business or IT and developing SQL skills, with no years of experience, and the work is analyzing surgical cost and outcome data and helping build SQL reports.",
+   "caution": "The posting never uses the words entry level; it says beginner and asks for no years, so I counted it. It wants exposure to hospital data systems such as Epic, which you do not have, and you must earn an Epic certification within 6 months (the employer pays). The posting does not mention sponsorship and only 1 H-1B approval was found under the old NorthShore name.",
+   "verified": true,
+   "what_you_build": "Analyses of surgical quality, cost and outcomes data and reports built with SQL, Cognos, SSRS and Epic.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL analysis and reporting, like the Bank Financial Ratio project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'beginner subject matter expert' and asks for no years of experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 1 H-1B approval on record. Ask early"
+    }
+   }
+  },
   {
    "company": "Applied Materials",
    "what_they_do": "Largest maker of the equipment used to manufacture semiconductor chips",
