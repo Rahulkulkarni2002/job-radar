@@ -1,6 +1,38 @@
 {
- "found": "2026-12-18",
+ "found": "2026-12-19",
  "jobs": [
+  {
+   "company": "Anthropic",
+   "what_they_do": "AI company that makes the Claude models; the Applied AI team helps business customers build with Claude",
+   "title": "Associate Applied AI, Rotational Program",
+   "location": "San Francisco, CA (hybrid)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+   "posted": "2026-12-18",
+   "years": "0 (preferred range is 0-2 years)",
+   "pay": "$190,000",
+   "sponsorship": "says sponsors",
+   "coding": "strong Python (or TypeScript/JavaScript) required",
+   "why_fit": "A 6-month rotational program where you build agents, Skills, demos and evaluation frameworks with Claude's SDK and API for customers, which is the same kind of work as Omni and its faithfulness tests. The preferred experience range starts at 0 years and the posting says they do sponsor visas.",
+   "caution": "This needs much more coding than the light-code roles you asked for: the minimum qualifications are strong coding fundamentals, experience with APIs and SDKs, and building production-ready agents, while you have basic Python and built your projects with AI assistance. It is customer-facing and supports sales cycles, and it will be very competitive. Sponsorship is offered but the posting says not for every role and candidate. Apply by January 3, 2027.",
+   "verified": true,
+   "what_you_build": "Agents and Skills on Claude's SDK and API, code examples and demo environments, proof-of-concepts and evaluation frameworks for customers.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building and evaluating AI agents with an LLM API, like Omni; coding-heavy and customer-facing"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Associate rotational program; posting lists '0-2 years' of experience as preferred"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "Posting says 'We do sponsor visas!' (not guaranteed for every candidate)"
+    }
+   }
+  },
   {
    "company": "Avnet",
    "what_they_do": "Fortune 500 distributor of electronic components, based in Phoenix; the role is in Avnet Digital, its internal technology group",
