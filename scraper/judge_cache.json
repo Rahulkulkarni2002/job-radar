@@ -155,32 +155,6 @@
 "model": "claude",
 "v": "v2"
 },
-"aec3ab218644:v2": {
-"project": {
-"pass": true,
-"note": "You would build Tableau dashboards, SQL reports and datasets, which matches your dashboard and pipeline projects.",
-"quote": "Build and maintain dashboards and recurring reports using tools such as Tableau, SQL, and Excel.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "The minimum requirement is only a high school diploma, so the job does not require a degree, and it is also a time-limited hourly post.",
-"quote": "A high school diploma and experience in computer system development and modification.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "939c29e7cca7:v2": {
 "project": {
 "pass": true,
@@ -727,58 +701,6 @@
 "model": "claude",
 "v": "v2"
 },
-"d8b438b63491:v2": {
-"project": {
-"pass": true,
-"note": "You would write SQL, build dashboards and run operational analyses, which matches your projects.",
-"quote": "This role combines advanced SQL analysis, dashboard and data-product development, recurring reporting, data quality leadership, and operational deep dives.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 2 to 4 years of full-time analytics experience, which you do not have.",
-"quote": "2 to 4 years of relevant full-time experience in business intelligence, data analytics, operations analytics, or a related role",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so OPT works.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"0a41c5d1d9dc:v2": {
-"project": {
-"pass": true,
-"note": "You would build SQL data pipelines and connect LLMs to data with evaluation, which closely matches your pipeline and RAG projects.",
-"quote": "Prototype and develop AI-enabled analytical solutions that connect LLMs or agents to trusted operational data",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 3+ years of BI or analytics engineering experience.",
-"quote": "3+ years of experience in business intelligence, analytics engineering, or a related role building and maintaining data marts, pipelines, and analytical datasets.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so OPT works.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "e0af6a4ead18:v2": {
 "project": {
 "pass": true,
@@ -842,32 +764,6 @@
 "pass": false,
 "note": "It is a level II, intermediate role requiring 2–3 years of financial analysis experience.",
 "quote": "Years of experience required: 2–3 years of experience in financial systems, financial analysis, or related field",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so OPT works.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"f83bb3945001:v2": {
-"project": {
-"pass": false,
-"note": "The job is mostly troubleshooting the ads platform and triaging bugs for customers, with data analysis as a smaller part.",
-"quote": "Troubleshoot Snap’s web-based advertising platform and mobile app to reproduce and root-cause client-impacting issues and expedite bug fixes",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It lists 1+ years of work experience in digital advertising or operations as a minimum qualification.",
-"quote": "1+ years work experience in digital advertising, operations, or a related field",
 "quote_ok": true
 },
 "sponsor": {
@@ -1949,32 +1845,6 @@
 "model": "claude",
 "v": "v2"
 },
-"8375dd4c9ae2:v2": {
-"project": {
-"pass": true,
-"note": "Analysing production data and building ML applications and KPI dashboards is the same kind of work as your projects.",
-"quote": "Entwicklung automatisierter Datenanalysen und KPI-Dashboards",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for a completed degree and no years of experience, though it also wants very good German.",
-"quote": "Abgeschlossenes Studium in Data Science, Informatik, Automatisierungstechnik oder vergleichbarer Qualifikation",
-"quote_ok": true
-},
-"sponsor": {
-"pass": false,
-"note": "The job is in Meerane, Germany, and your OPT only covers work in the United States.",
-"quote": "Meerane, DE",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "f4084fa5f21f:v2": {
 "project": {
 "pass": true,
@@ -2168,58 +2038,6 @@
 "pass": false,
 "note": "It requires 2-3 years of accounting or FP&A experience at a financial firm, which you do not have.",
 "quote": "2–3 years of accounting, financial reporting or FP&A experience in a broker‑dealer, investment bank or asset management environment.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"db479ab9e725:v2": {
-"project": {
-"pass": true,
-"note": "Gathering data with SQL, building Excel and Tableau visuals and writing reports is the same kind of work as your projects.",
-"quote": "The Analyst I role supports the QDM department by gathering and analyzing data, preparing reports, and assisting with financial and business process analysis.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is an Analyst I role that asks for no years of experience and expects you to work with guidance.",
-"quote": "Working with guidance from experienced team members, this role turns defined business questions into clear findings and solves simple to moderately complex problems.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"8b1f292247c3:v2": {
-"project": {
-"pass": false,
-"note": "This is an engineering job building production AI services, APIs and pipelines with production support, which is more coding than the light-code work you want.",
-"quote": "helps turn ideas into production-ready AI solutions spanning feasibility, data engineering, model development, and integration",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is a level 1 role where coursework and project experience count, so your projects qualify.",
-"quote": "with some hands-on experience building AI, machine learning, data, or software solutions through coursework, internships, or early professional experience",
 "quote_ok": true
 },
 "sponsor": {
