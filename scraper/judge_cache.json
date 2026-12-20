@@ -2910,5 +2910,83 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"79d56ffb8d5d:v2": {
+"project": {
+"pass": true,
+"note": "You would build Tableau dashboards, run reports and ad hoc analyses and help build AI workflow agents, which matches your projects well.",
+"quote": "executing recurring reports on schedule; and conducting ad hoc data analyses",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for 0 to 2 years, and capstone projects and internships are strongly considered.",
+"quote": "0–2 years of experience in business analytics, operations analysis, dashboard development, or reporting",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"11663745fb7a:v2": {
+"project": {
+"pass": true,
+"note": "You would test and back-test financial models and do sensitivity analysis with SQL or Python, which is close to the model testing in your forecasting and trading projects, though it is finance-heavy.",
+"quote": "Perform independent benchmarking, back testing and other analysis for applicable models",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for 0 to 3 years, so you can apply as a new graduate, though it wants a graduate degree in a quantitative discipline.",
+"quote": "0-3 years of modeling or model validation working experience;",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"7dca91cf7384:v2": {
+"project": {
+"pass": true,
+"note": "You would extract, transform and validate data with SQL and Python and build automated reporting, like your data pipeline project.",
+"quote": "Transforming and validating the data",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The title says New Grad, and the posting lists skills rather than years of experience.",
+"quote": "Business and Process Analyst New Grad",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
