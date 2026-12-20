@@ -2859,32 +2859,6 @@
 "model": "claude",
 "v": "v2"
 },
-"8b1f292247c3:v2": {
-"project": {
-"pass": false,
-"note": "This is an engineering job building production AI services and pipelines, which is more coding than the light-code work you want.",
-"quote": "helps turn ideas into production-ready AI solutions spanning feasibility, data engineering, model development, and integration",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is a level 1 role where coursework, internships or early experience count, with no years asked.",
-"quote": "with some hands-on experience building AI, machine learning, data, or software solutions through coursework, internships, or early professional experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "b5a17fd8fbe9:v2": {
 "project": {
 "pass": true,
@@ -2907,32 +2881,6 @@
 "confirmed": true
 },
 "all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"0b001e910028:v2": {
-"project": {
-"pass": true,
-"note": "You would extract, transform and validate data with SQL and Python and build automated reporting, like your data pipeline project.",
-"quote": "Transforming and validating the data",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The title says New Grad, and the posting lists skills rather than years of experience.",
-"quote": "Business and Process Analyst New Grad",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
