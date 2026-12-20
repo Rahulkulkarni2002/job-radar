@@ -1,6 +1,100 @@
 {
- "found": "2026-12-19",
+ "found": "2026-12-20",
  "jobs": [
+  {
+   "company": "PopStroke Entertainment Group",
+   "what_they_do": "Chain of putting-course and restaurant venues (backed by Tiger Woods), headquartered in Jupiter, Florida",
+   "title": "Associate Business Analyst (Entry Level)",
+   "location": "Jupiter, FL (on site)",
+   "url": "https://www.linkedin.com/jobs/view/4486600221",
+   "posted": "2026-12-19",
+   "years": "0 (entry-level, 0-2 years; no prior full-time experience required)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel (formulas, pivot tables)",
+   "why_fit": "The posting says it is an entry-level role for 0-2 years and that no prior full-time experience is required, and it welcomes people who worked with financial data in coursework or a part-time job. You would prepare recurring sales and venue reports, budget-versus-actual analysis and pricing and promotion analysis, close to your Retail Sales Dashboard.",
+   "caution": "The only tool named is Excel, so it uses less SQL, Python and Tableau than you have. It is on site in Jupiter, Florida and no pay is listed. The posting does not mention sponsorship and no H-1B record was found for this company, so ask early.",
+   "verified": true,
+   "what_you_build": "Recurring sales, venue, membership and labor reports, monthly reporting packages, variance reports and pricing and promotion analyses.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Sales and venue reporting and analysis, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'entry-level role for candidates with 0\u20132 years of experience'; no prior full-time experience required"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Channel",
+   "what_they_do": "Minnesota lender that provides equipment finance and working capital funding to small businesses through finance companies",
+   "title": "Strategic Finance Analyst",
+   "location": "Minnetonka, MN (on site)",
+   "url": "https://www.linkedin.com/jobs/view/4489678372",
+   "posted": "2026-12-18",
+   "years": "0 (posting says 0-3 years)",
+   "pay": "$60,000 - $70,000 plus bonus",
+   "sponsorship": "unknown",
+   "coding": "Excel financial modeling; a BI dashboard tool",
+   "why_fit": "It asks for 0-3 years and the work is maintaining financial models, supporting budgets and forecasts, monthly reporting on KPI trends and building dashboards in a BI tool, which lines up with your forecasting capstone and Tableau work.",
+   "caution": "It wants a degree in finance, accounting, economics or a related field and describes the 0-3 years as financial services or lending experience, so your analytics degree is a stretch. You must be located in Minnesota and work from the Minnetonka office. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Financial models, budget and forecast scenarios, monthly KPI reports and BI dashboards for the executive team.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting, financial modeling and dashboards, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0\u20133 years of experience in financial services, equipment finance, lending, or a related industry'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Sonepar USA",
+   "what_they_do": "US arm of a large French electrical-products distributor; this is its shared-services group that supports acquisitions",
+   "title": "M&A Analyst",
+   "location": "North Charleston, SC",
+   "url": "https://www.linkedin.com/jobs/view/4502584204",
+   "posted": "2026-12-18",
+   "years": "0 (posting says 0-3 years)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel, PowerPoint",
+   "why_fit": "It asks for 0-3 years in an analytical business role, says prior M&A exposure is not required, and accepts a business degree. You would help with financial analysis and modeling of acquisition targets, similar in kind to your bank financial ratio project.",
+   "caution": "Much of the job is organizing the acquisition pipeline, due diligence files and presentation decks rather than data analysis, and the tools are Excel and PowerPoint, not SQL or Python. No pay is listed. The posting does not mention sponsorship and the company has only 2 H-1B approvals on record, so ask early.",
+   "verified": true,
+   "what_you_build": "Financial analyses and models of acquisition targets, due diligence trackers and presentation materials for decision-makers.",
+   "h1b_n": 2,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial analysis of company data, like the Bank Financial Ratio project; much process support"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0\u20133 years of relevant experience'; M&A exposure not required"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 2 H-1B approvals on record. Ask early"
+    }
+   }
+  },
   {
    "company": "Memorial Sloan Kettering Cancer Center",
    "what_they_do": "Leading cancer hospital and research center in New York",
