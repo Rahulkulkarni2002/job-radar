@@ -2651,58 +2651,6 @@
 "model": "claude",
 "v": "v2"
 },
-"f0dc78a46323:v2": {
-"project": {
-"pass": true,
-"note": "Most of the work is sentiment analysis, impact modelling and dashboards, which matches your projects, though you would also reply to customers on social media as overflow.",
-"quote": "Create and present a social media dashboard to communicate insights and recommendations to stakeholders and leadership.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 3+ years in social media management and customer experience, which you do not have.",
-"quote": "3+ years of experience in social media management, customer experience, and product insights.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"d7db0e134d84:v2": {
-"project": {
-"pass": true,
-"note": "You would analyse commercial data and build reports and dashboards for clients, which matches your reporting and dashboard work.",
-"quote": "Develop, prepare, and maintain accurate, timely, and meaningful reports and dashboards for management and strategic clients.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for a bachelor's degree and analytical ability with no years of experience, and SQL and dashboard experience are only preferred, so you could realistically be hired.",
-"quote": "Demonstrated ability to analyze data, identify trends, and translate findings into actionable recommendations.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The part of the posting we have says nothing about visas or citizenship, and the job is remote in the US, so nothing here blocks you on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "5934f17c6ca5:v2": {
 "project": {
 "pass": false,
@@ -2792,32 +2740,6 @@
 "pass": false,
 "note": "It lists one or more years of work experience in digital advertising or operations as a minimum qualification.",
 "quote": "1+ years work experience in digital advertising, operations, or a related field",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can apply on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"44a3e4179f54:v2": {
-"project": {
-"pass": false,
-"note": "The main job is calculating and processing monthly sales commissions, which is finance operations rather than the analysis or AI work in your projects.",
-"quote": "Own monthly commissions calculations and processing across our GTM org, ensuring 100% accuracy and timeliness",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires one or more years in finance, sales operations or commissions roles.",
-"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
 "quote_ok": true
 },
 "sponsor": {
