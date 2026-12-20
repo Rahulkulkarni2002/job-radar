@@ -1,6 +1,37 @@
 {
- "found": "2026-12-19",
+ "found": "2026-12-20",
  "jobs": [
+  {
+   "company": "Kin",
+   "what_they_do": "Chicago-based online home insurance company (remote-first) that sells directly to homeowners",
+   "title": "AI Analyst",
+   "location": "Remote (41 US states; California only for exempt roles)",
+   "url": "https://www.linkedin.com/jobs/view/4503943221",
+   "posted": "2026-12-18",
+   "years": "0 (posting says 0-2 years)",
+   "pay": "$70,000 - $80,000",
+   "sponsorship": "unknown",
+   "coding": "light (basic SQL; Looker or Databricks reporting)",
+   "why_fit": "You would look after the AI agents behind Kin's sales calls: run regular QA on them, build and deploy new agents, design A/B tests of models and prompts, and build dashboards that track agent health. That is the same kind of work as Omni and its evaluation tests, it asks for 0-2 years and basic SQL, and Databricks-style reporting is something you have used.",
+   "caution": "Over 200 people had applied when read, so apply quickly; applications close January 11, 2027. The posting says California is open only for exempt roles, so confirm you can work from San Diego or be ready to name another state. It does not mention sponsorship and no H-1B record was found for the company, so ask early. Part of the job is listening to call recordings and shadowing sales agents.",
+   "verified": true,
+   "what_you_build": "QA reviews and health dashboards for AI sales agents, new agents and configuration updates, and experiments comparing models, prompts and workflows.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "QA, evaluation, building and deploying AI agents, like Omni and its tests"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Open to 0-2 years in RevOps or analytics'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
   {
    "company": "Anthropic",
    "what_they_do": "AI company that makes the Claude models; the Applied AI team helps business customers build with Claude",
