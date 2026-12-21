@@ -2598,5 +2598,317 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"b9a9e094935f:v2": {
+"project": {
+"pass": true,
+"note": "You would analyse large data sets, build dashboards and reports and help with data pipelines, which matches your analytics projects, though Power BI is preferred.",
+"quote": "build dashboards and reporting as needed",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is an associate role that accepts internship or academic experience, so your master's projects count.",
+"quote": "Internship and/or academic experience involving analysis of large volumes of data, with hands-on experience using analytical tools.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"3ff2c623a5d7:v2": {
+"project": {
+"pass": true,
+"note": "You would build and maintain dashboards and reports and help with AI tool adoption, which is the same kind of work as your projects, though it leans on Power BI, which you lack.",
+"quote": "learns to build and maintain reports, dashboards, and data models",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The posting calls this an entry-level role and asks for no years of experience.",
+"quote": "The Business Intelligence Associate is an entry-level role focused on developing core business intelligence skills",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"24f053fb7a0f:v2": {
+"project": {
+"pass": true,
+"note": "Despite the marketing title, the daily work is market sizing, benchmarking, pricing analysis and product forecasting, which is close to your forecasting and analysis projects.",
+"quote": "Owns collection and use of market sizing and segmentation data in the BU strategy and marketing process.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "This is a new college grad role for master's graduates and asks for no years of experience.",
+"quote": "Employee Type: New College Grad",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"5f2e04ca33b5:v2": {
+"project": {
+"pass": true,
+"note": "You would analyse data and help build reports in SQL, which matches your analytics work.",
+"quote": "Assist in the design and development of reports using SQL, Cognos, SSRS and EPIC.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is a level 1 analyst role described as beginner level, with no years of experience required.",
+"quote": "This position will serve as a beginner subject matter expert on Endeavor’s data and reporting systems.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"79d56ffb8d5d:v2": {
+"project": {
+"pass": true,
+"note": "You would build Tableau dashboards, run reports and ad hoc analyses and help build AI workflow agents, which matches your projects well.",
+"quote": "executing recurring reports on schedule; and conducting ad hoc data analyses",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for 0 to 2 years, and capstone projects and internships are strongly considered.",
+"quote": "0–2 years of experience in business analytics, operations analysis, dashboard development, or reporting",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"bf6c035a2267:v2": {
+"project": {
+"pass": false,
+"note": "The core of the job is calculating and processing sales commissions each month, which is finance operations rather than analysis or AI tool work.",
+"quote": "Own monthly commissions calculations and processing across our GTM org",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 1+ years in finance, sales operations or commissions roles.",
+"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"db479ab9e725:v2": {
+"project": {
+"pass": true,
+"note": "Gathering data, building reports and visuals and analysing finances is the same kind of work as your projects.",
+"quote": "gathering and analyzing data, preparing reports, and assisting with financial and business process analysis",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is an Analyst I role that asks for no years of experience and expects you to work with guidance.",
+"quote": "Working with guidance from experienced team members, this role turns defined business questions into clear findings and solves simple to moderately complex problems.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"8b1f292247c3:v2": {
+"project": {
+"pass": false,
+"note": "This is an engineering job building production AI services and pipelines, which is more coding than the light-code work you want.",
+"quote": "helps turn ideas into production-ready AI solutions spanning feasibility, data engineering, model development, and integration",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is a level 1 role where coursework, internships or early experience count, with no years asked.",
+"quote": "with some hands-on experience building AI, machine learning, data, or software solutions through coursework, internships, or early professional experience",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"11663745fb7a:v2": {
+"project": {
+"pass": true,
+"note": "You would test and back-test financial models and do sensitivity analysis with SQL or Python, which is close to the model testing in your projects, though it is finance-heavy.",
+"quote": "Perform independent benchmarking, back testing and other analysis for applicable models",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for 0 to 3 years, so you can apply as a new graduate, though it wants a graduate degree in a quantitative discipline.",
+"quote": "0-3 years of modeling or model validation working experience;",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"b5a17fd8fbe9:v2": {
+"project": {
+"pass": true,
+"note": "You would do pricing and network analysis in spreadsheets and data tools, which is the same kind of analysis as your projects.",
+"quote": "providing contract (RFP) pricing and network analyses",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires a minimum of 2 years of related experience and is a level II role.",
+"quote": "Minimum 2 years of pricing, analytics, consulting, data science, business intelligence, Supply Chain or related experience",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"5276bae99cc5:v2": {
+"project": {
+"pass": true,
+"note": "You would extract, transform and validate data with SQL and Python and build automated reporting, like your data pipeline project.",
+"quote": "Transforming and validating the data",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The title says New Grad, and the posting lists skills rather than years of experience.",
+"quote": "Business and Process Analyst New Grad",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"57469dd88a7d:v2": {
+"project": {
+"pass": true,
+"note": "Building and evaluating LLM systems is close to your RAG and evals project, though this is applied-scientist work with deep learning tools you have not used.",
+"quote": "Design rigorous evaluation frameworks (offline + production) to assess model performance, clinical utility, and business impact",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It needs strong Python, PyTorch-level ML skills and experience with models in production, and pays $180K to $250K, so it is not an entry role.",
+"quote": "Experience developing and evaluating models in production environments",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
