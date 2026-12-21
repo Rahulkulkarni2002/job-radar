@@ -2546,5 +2546,317 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"b2767ee49cc4:v2": {
+"project": {
+"pass": true,
+"note": "Most of the job is auditing AI training data and building checks, scripts and dashboards around it, which is close to your evals and data-quality work, though the data is engineering (CAD/chip design) annotations.",
+"quote": "creating automated checks and verifiers to ensure all data created and received in our pipelines are high quality",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for no years of experience and reads junior, but it does want an industrial-engineering-related degree that you do not have.",
+"quote": "A degree in an industrial engineering-related discipline with a specialty covering at least one of the below subfields:",
+"quote_ok": true
+},
+"sponsor": {
+"pass": false,
+"note": "The job is listed in Paris, outside the United States, so you could not do it on OPT.",
+"quote": "Paris Remote",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"dbfab6bbf039:v2": {
+"project": {
+"pass": true,
+"note": "The work is forecasting, signal building, backtesting and data pipelines on account usage data, the same kind of work as your forecasting and pipeline projects.",
+"quote": "Account-level usage and revenue forecasts, with uncertainty we can trust.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It names no years but expects someone who has already shipped models and pipelines into daily use at work, which is not an entry-level ask.",
+"quote": "You've taken a model or analysis out of the notebook and into something people use every day, including the pipelines and services around it.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The location is just \"Remote\" with no country and the posting never limits or mentions the US or visas, so this is a judgement call that you could do it from the US; confirm before applying.",
+"quote": "We're a natively remote company.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"215df19a3ed5:v2": {
+"project": {
+"pass": true,
+"note": "The job is building reports, dashboards and validated datasets, which matches your Tableau and reporting work.",
+"quote": "Design, build and maintain interactive dashboards that give program leadership clear, current visibility into operations and performance.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires three or more years of BI experience and leads a small team of analysts.",
+"quote": "3+ years of experience developing reports and dashboards in a business intelligence tool such as Power BI or Tableau.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "It asks you to pass a US Government background investigation but does not state a citizenship or clearance requirement, so it is not a stated blocker; expect questions on a federal program.",
+"quote": "Ability to submit to and pass a U.S. Government (USG) background investigation.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"058d9fd718f8:v2": {
+"project": {
+"pass": true,
+"note": "The work is metrics, reports, dashboards and SQL/ETL, the same kind of work as your dashboard and pipeline projects.",
+"quote": "Own the design, development, and maintenance of ongoing metrics, reports, analyses, and dashboards to drive key business decisions.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires three or more years of SQL/ETL and visualization experience.",
+"quote": "3+ years of SQL, ETL or Oracle experience",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The job is in Seattle and the posting says nothing about citizenship, clearance or visas.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"72d491f4d9d3:v2": {
+"project": {
+"pass": true,
+"note": "The day-to-day is financial reporting, modelling and analysis in Excel and SQL, which is analyst work like yours, though the preferred background leans toward accounting.",
+"quote": "Build and maintain financial reports, models, and analyses that address complex business questions",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It is a level II role that requires three or more years of experience.",
+"quote": "3+ years of finance or a related analytical field experience",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The job is in Austin and the posting says nothing about citizenship, clearance or visas.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"15f3f6a81586:v2": {
+"project": {
+"pass": true,
+"note": "The work is data analysis, dashboards, data quality tooling and SQL/Python on Snowflake, which matches your projects.",
+"quote": "design and develop tools, techniques, metrics, and dashboards for insights and data visualization",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It is a Sr. title and lists several one-year experience requirements, even though a Master's degree can replace the two years of analytics experience.",
+"quote": "At least 1 year of experience querying, analyzing and working with data languages and platforms",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting itself says Capital One will consider sponsoring work authorization for this role.",
+"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e271dd908a6f:v2": {
+"project": {
+"pass": true,
+"note": "The job is daily data collection, analysis, pricing-model upkeep and quality control in Python/Excel, which is analytical work like yours, but it is specialised bond valuation with client contact.",
+"quote": "combine your knowledge of financial concepts with your programming skills to manage large volumes of data for developing and maintaining accurate pricing models",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is an Analyst-level role that asks for a degree and skills but no years of experience.",
+"quote": "As an Analyst or Associate in our PricingDirect Securities Valuation SPG team",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The job is in New York and the posting says nothing about citizenship, clearance or visas.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"6b0744b7fa51:v2": {
+"project": {
+"pass": true,
+"note": "The work is KPI reporting, Tableau dashboards, SQL, Pandas and A/B test analysis, the same kind of work as your projects.",
+"quote": "Build and maintain dashboards and visualizations that quantify product/program impact",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires a bachelor's degree plus three years of experience in the same kind of role.",
+"quote": "plus three (3) years of experience in the job offered or as Quant Analytics, Senior Analyst, Marketing specialist, or related occupation",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The job is in Wilmington, DE and the posting says nothing about citizenship, clearance or visas.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"35e137bcf87e:v2": {
+"project": {
+"pass": true,
+"note": "The job is recurring reports, scorecards, dashboards and performance analysis, which matches your reporting and dashboard work.",
+"quote": "Build, maintain, and refresh recurring reports, scorecards, and dashboards for Operations, Field Operations, and Brand Partner performance",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for one year of experience in a broad list of fields and says internship experience may count, so a new graduate with your background is realistic.",
+"quote": "1+ years of experience in analytics, operations, strategy, finance, business intelligence, restaurant analytics, retail analytics, or a related field; internship experience may be considered.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The job is in Dallas and the posting says nothing about citizenship, clearance or visas.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"44a3e4179f54:v2": {
+"project": {
+"pass": false,
+"note": "The core of the job is running monthly sales commission calculations and payouts, with dashboards only on the side, which is not the kind of work in your projects.",
+"quote": "Own monthly commissions calculations and processing across our GTM org",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires at least one year of prior experience in finance, sales operations or commissions roles.",
+"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The job is in San Francisco and the posting says nothing about citizenship, clearance or visas.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"89510dd8a779:v2": {
+"project": {
+"pass": true,
+"note": "The work is SQL, reporting, data hygiene and pipelines for an ads analytics team, which matches your projects.",
+"quote": "Write and troubleshoot SQL queries to pull, validate, and reconcile data across multiple sources",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "Although it calls itself an early-career role, it requires three or more years of analytical experience.",
+"quote": "3+ years of analytical experience, ideally in digital media or advertising",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The job is in New York and the part of the posting that was captured says nothing about citizenship, clearance or visas.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"c10087d7fd78:v2": {
+"project": {
+"pass": true,
+"note": "The job is extracting, transforming and validating data, building pipelines and automating regulatory reports in SQL and Python, which matches your pipeline project.",
+"quote": "Transforming and validating the data",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The title itself says it is a new grad role and no years of experience are required.",
+"quote": "Business and Process Analyst New Grad",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The job is in Chicago and the posting says nothing about citizenship, clearance or visas.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
