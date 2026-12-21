@@ -1,6 +1,100 @@
 {
- "found": "2026-12-20",
+ "found": "2026-12-21",
  "jobs": [
+  {
+   "company": "Gartner",
+   "what_they_do": "Research and advisory company; this team analyzes how clients use Gartner's research, events and analyst calls",
+   "title": "Associate Data Analyst",
+   "location": "Stamford, CT or Irving, TX (hybrid)",
+   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838",
+   "posted": "2026-12-20",
+   "years": "0 (asks for internship and/or academic experience only)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel, PowerPoint; SQL, Python or R; Power BI preferred",
+   "why_fit": "The only experience asked for is internship or academic work analyzing large data sets, and it wants intermediate SQL and Python. The work spans analytics, machine learning on real business questions such as client retention, dashboards, and helping run data pipelines, which covers your churn, segmentation and pipeline projects. Gartner has 30 H-1B approvals on record.",
+   "caution": "The posting never uses the words entry level; I counted it because it asks only for internship or academic experience. Power BI is preferred and you do not know it. You must live near Stamford or Irving. It says the role requires US work authorization and does not mention sponsorship. No pay is listed.",
+   "verified": true,
+   "what_you_build": "Analyses of client engagement and retention, machine learning features for content and demand, dashboards and reports, and help with data pipelines.",
+   "h1b_n": 30,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Analytics, ML, dashboards and pipelines, like the Customer Churn and Snowflake to Databricks projects"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for 'Internship and/or academic experience' only"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "30 H-1B approvals on record; posting only says US work authorization is required"
+    }
+   }
+  },
+  {
+   "company": "Edelman",
+   "what_they_do": "Global public relations and communications firm",
+   "title": "Finance Analyst - Commercial Finance",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/4488768167",
+   "posted": "2026-12-21",
+   "years": "0 (about 1-2 years preferred; recent graduates encouraged)",
+   "pay": "$50,000 - $67,000",
+   "sponsorship": "unknown",
+   "coding": "Excel (pivot tables, basic formulas)",
+   "why_fit": "It is described as a role for someone early in their finance career and says recent graduates are encouraged to apply. The work is client billing, monthly revenue tracking, budget monitoring and reporting, which is very close to your two years of invoicing and receivables.",
+   "caution": "It asks for a bachelor's degree in finance or accounting, so check that your undergraduate degree qualifies. The posting says about 1-2 years of experience while encouraging recent graduates. It is Excel finance operations with little analysis, SQL or Python, and the pay is low for Chicago. It does not mention sponsorship and no H-1B record was found for this Edelman, so ask early.",
+   "verified": true,
+   "what_you_build": "Monthly revenue tracking and reports, project budget and expense monitoring, client billing and financial queries.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial reporting and revenue tracking, like the Bank Financial Ratio project; mostly billing operations"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'recent graduates are encouraged to apply' (about 1-2 years otherwise)"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Sunoco LP",
+   "what_they_do": "Large US fuel distributor (owner of Parkland's fuel business); this is its fuel supply team",
+   "title": "Analyst - Supply",
+   "location": "Newtown Square, PA",
+   "url": "https://www.linkedin.com/jobs/view/4502998782",
+   "posted": "2026-12-18",
+   "years": "0 (Associate Analyst level: 0-2 years)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Advanced Excel; Power BI, Salesforce or similar systems preferred",
+   "why_fit": "The posting can be filled at three levels and the Associate Analyst level asks for a bachelor's degree and 0-2 years. The work is analyzing supply contracts and pricing, building profitability models, and maintaining reports and dashboards, with a business or finance degree accepted.",
+   "caution": "The same posting also hires at 2-5 and 5-8 year levels, so you would be competing with experienced people. Fuel or supply-chain industry experience and tools you do not know (Power BI, Salesforce, RightAngle) are on the preferred list. No pay is listed. It does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Volume, pricing and supplier performance analyses, profitability models, and reports and dashboards for the supply team.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Pricing and spend analysis, reporting and dashboards, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says the Associate Analyst level requires '0-2 years of relevant job experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
   {
    "company": "PopStroke Entertainment Group",
    "what_they_do": "Chain of putting-course and restaurant venues (backed by Tiger Woods), headquartered in Jupiter, Florida",
