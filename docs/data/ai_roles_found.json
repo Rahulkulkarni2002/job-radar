@@ -1,6 +1,69 @@
 {
- "found": "2026-12-20",
+ "found": "2026-12-22",
  "jobs": [
+  {
+   "company": "Stoneridge",
+   "what_they_do": "Michigan maker of electronics and control systems for trucks and other commercial vehicles",
+   "title": "Junior AI Specialist",
+   "location": "Detroit metropolitan area, MI",
+   "url": "https://www.linkedin.com/jobs/view/4488879993",
+   "posted": "2026-12-22",
+   "years": "0 (entry-level; posting says 0-3 years)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "none",
+   "why_fit": "The posting calls it an entry-level position and asks for 0-3 years and a degree in business, data analytics or similar. You would help staff use Microsoft Copilot, build and test prompt libraries, find places where AI can automate repetitive work, help run pilots and report on adoption, with no programming required.",
+   "caution": "Much of the job is training and supporting employees on Copilot rather than building agents; Copilot Studio and Power Automate are only on the preferred list. No pay is listed and 181 people had applied when read. The posting does not mention sponsorship and the company has only 2 H-1B approvals on record, so ask early.",
+   "verified": true,
+   "what_you_build": "Prompt libraries for business functions, Copilot training sessions and user guides, AI pilot write-ups, and adoption dashboards and reports.",
+   "h1b_n": 2,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building and testing prompts and piloting AI use cases; mostly Copilot training and adoption support"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'This is an entry-level position' and '0-3 years of experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 2 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Valerie Health",
+   "what_they_do": "San Francisco startup ($39M raised) whose AI handles front-office work such as referrals and patient messages for independent medical practices",
+   "title": "AI Operations Specialist",
+   "location": "San Francisco, CA (in office)",
+   "url": "https://www.linkedin.com/jobs/view/4465839573",
+   "posted": "2026-12-22",
+   "years": "0 (early-career candidates encouraged; no years asked)",
+   "pay": "$70,000 - $90,000",
+   "sponsorship": "unknown",
+   "coding": "none",
+   "why_fit": "The posting says early-career candidates are encouraged and that prior startup, operations or healthcare experience is not required. You would be the operations owner for a set of medical practices on Valerie's AI platform: checking that their AI workflows run accurately, catching edge cases, supporting rollouts of new product lines and finding ways to cut manual work.",
+   "caution": "This is operating and quality-checking an AI platform, including processing and verifying patient data by hand, not building agents; the building happens in the company's separate Agent Operations role, which asks for more experience. Over 200 people had applied when read and the pay is modest for San Francisco. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Reliable day-to-day runs of AI workflows for assigned practices, quality checks and issue reports, rollout support and process improvements.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Running, checking and rolling out AI workflows for customers; mostly operations, little building"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Early-career candidates are encouraged to apply' and asks for no years"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
   {
    "company": "Kin",
    "what_they_do": "Chicago-based online home insurance company (remote-first) that sells directly to homeowners",
