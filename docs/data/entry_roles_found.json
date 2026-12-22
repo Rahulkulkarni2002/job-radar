@@ -1,6 +1,292 @@
 {
- "found": "2026-12-21",
+ "found": "2026-12-22",
  "jobs": [
+  {
+   "company": "Rivian",
+   "what_they_do": "Electric vehicle maker; this role supports finance for its electric delivery van program",
+   "title": "Early Career - Finance Associate, EDV Program",
+   "location": "Irvine, CA",
+   "url": "https://www.linkedin.com/jobs/view/4415980300",
+   "posted": "2026-12-21",
+   "years": "0 (early-career role, 0-2 years; internships count)",
+   "pay": "$85,000 - $95,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel financial models; simple dashboards",
+   "why_fit": "The posting calls it an early-career role for someone with 0-2 years, counts internships, and accepts a quantitative degree. You would update forecast and budget models for the delivery van program and maintain P&L views and dashboards tying volume, price and unit cost to profitability. It is in Southern California and Rivian has 155 H-1B approvals on record.",
+   "caution": "It wants strong fundamentals in finance or engineering, so your analytics degree needs to be pitched toward the forecasting capstone. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Program forecast and budget models, P&L views and dashboards linking unit economics to profitability.",
+   "h1b_n": 155,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and dashboards, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'early\u2011career role' and '0\u20132 years of experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "155 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Delta Air Lines",
+   "what_they_do": "Major US airline; this team works in the operations center that manages about 5,000 flights a day",
+   "title": "Operations Strategy Analyst",
+   "location": "Atlanta, GA",
+   "url": "https://www.linkedin.com/jobs/view/4495977652",
+   "posted": "2026-12-22",
+   "years": "0 (posting says 0-2 years)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "SQL, Tableau or similar (SAS, R, Power BI also listed)",
+   "why_fit": "It asks for 0-2 years and a business or quantitative degree, and lists SQL and Tableau among the tools it wants familiarity with. The work is analyzing operational performance trends and root causes and presenting findings. Delta has 52 H-1B approvals on record.",
+   "caution": "It prefers previous strategy, consulting or performance analytics experience, and a good share of the work is building decks and working with operations teams. No pay is listed. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Analyses of flight operations performance and root causes, and decks that explain findings and options.",
+   "h1b_n": 52,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Operational data analysis with SQL and Tableau, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0-2 years of experience in strategy or process improvement'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "52 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Kyocera Venture Fund",
+   "what_they_do": "Corporate venture capital arm of Kyocera, investing in early-stage deep tech companies such as semiconductors",
+   "title": "Analyst / Junior Associate",
+   "location": "San Diego, CA (on site)",
+   "url": "https://www.linkedin.com/jobs/view/4504410102",
+   "posted": "2026-12-22",
+   "years": "0 (0-2 years; recent graduates encouraged)",
+   "pay": "$85,000 - $100,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Financial models; programming, AI tools, data analytics or workflow automation",
+   "why_fit": "It is in San Diego, says recent graduates are encouraged, and accepts a data science or finance degree. Half the role is investment research and financial models; the other half is building internal AI tools and automated workflows for research and deal screening, which matches your project work, and the semiconductor focus fits your Qualcomm capstone.",
+   "caution": "Venture capital analyst seats are few and competitive, and due diligence and investment memos are new to you. The posting does not mention sponsorship and Kyocera's US entities have only a few H-1B approvals on record, so ask early.",
+   "verified": true,
+   "what_you_build": "Market and company research, financial models and investment memos, plus internal AI tools and automated workflows.",
+   "h1b_n": 2,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial analysis of companies plus AI tools, like the Bank Financial Ratio project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0\u20132 years' and 'Recent graduates are encouraged to apply'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 2 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Omnicom Group (Ptarmigan Media)",
+   "what_they_do": "Media agency within Omnicom that runs advertising for financial services clients",
+   "title": "Digital Analytics Associate",
+   "location": "New York, NY (3 days in office)",
+   "url": "https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Associate--Analytics_R20776",
+   "posted": "2026-12-21",
+   "years": "0 (junior role for early-career professionals; no years asked)",
+   "pay": "$50,000 - $55,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel; Tableau, Looker Studio or Power BI a plus",
+   "why_fit": "The posting calls it a junior role for early-career professionals and lists a data analytics degree. You would help build and update dashboards, prepare campaign performance reports and check data for accuracy, with Tableau listed as a plus.",
+   "caution": "The pay is low for New York. The data is advertising campaign data, a field you have not worked in. The posting does not mention sponsorship and the company has only 3 H-1B approvals on record, so ask early.",
+   "verified": true,
+   "what_you_build": "Campaign dashboards, performance reports and data visualizations, and data accuracy checks.",
+   "h1b_n": 3,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Dashboards and reporting, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'junior role' for 'early-career professionals'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 3 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Energy Transfer",
+   "what_they_do": "Large US pipeline and energy infrastructure company",
+   "title": "Associate Financial Analyst / Financial Analyst",
+   "location": "Dallas, TX",
+   "url": "https://www.linkedin.com/jobs/view/4504372849",
+   "posted": "2026-12-19",
+   "years": "0 (Associate Analyst level: 0-2 years)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel; Cognos TM1, Power BI, Alteryx, SAP preferred",
+   "why_fit": "The Associate Analyst level asks for 0-2 years and a business degree. The work is variance analysis, financial dashboards and KPI reports, and long-range forecasting models.",
+   "caution": "The same posting also hires at 2-5 and 5-8 year levels, so you compete with experienced people. The preferred tools (Power BI, SAP, Cognos) are ones you do not know. No pay is listed. The posting does not mention sponsorship and only 1 H-1B approval was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Variance analyses, financial dashboards and KPI reports, and long-range planning models.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting models and dashboards, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Associate Analyst - 0-2 years'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 1 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Anduril Industries",
+   "what_they_do": "Defense technology company based in Costa Mesa",
+   "title": "Financial Analyst, Corporate Finance",
+   "location": "Costa Mesa, CA",
+   "url": "https://www.linkedin.com/jobs/view/4505102605",
+   "posted": "2026-12-21",
+   "years": "0 (0-2 years, including internships)",
+   "pay": "$75,000 - $90,000",
+   "sponsorship": "unknown",
+   "coding": "Excel; Oracle, NetSuite, Anaplan or Foundry preferred",
+   "why_fit": "It asks for 0-2 years including internships. You would support monthly forecasting and variance analysis for the real estate and facilities budget and build cost reporting for leaders. It is in Southern California.",
+   "caution": "Anduril is a defense company, and many of its roles are limited to US persons under export rules; this posting only says you must be authorized to work in the US, so confirm before investing time. It asks for a finance, accounting or economics degree and includes month-end close work. No H-1B record was found.",
+   "verified": true,
+   "what_you_build": "Monthly forecasts and variance explanations, cost reporting for functional leaders, and planning support.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and variance analysis, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0-2 years of experience ... including internships'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting only says 'Must be authorized to work in the United States'; no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "AT&T Performing Arts Center",
+   "what_they_do": "Nonprofit that runs performance venues in downtown Dallas",
+   "title": "Junior Financial Planning & Analysis (FP&A) Analyst",
+   "location": "Dallas, TX",
+   "url": "https://www.linkedin.com/jobs/view/4503121473",
+   "posted": "2026-12-21",
+   "years": "0 (0-2 years; internships count)",
+   "pay": "$60,000 - $70,000",
+   "sponsorship": "unknown",
+   "coding": "Excel; accounting systems (Sage Intacct a plus)",
+   "why_fit": "A junior analyst reporting to the CFO that asks for 0-2 years with internships counted. You would help with monthly results and reforecasts, the multi-year budget and cash-flow forecast model, and reporting tools for each show.",
+   "caution": "It is a small nonprofit, so sponsorship later is uncertain: the posting does not mention it and no H-1B record was found. It asks for a finance, accounting or business degree and uses little SQL or Python.",
+   "verified": true,
+   "what_you_build": "Monthly performance reports and reforecasts, cash-flow forecast model updates, and board reporting packages.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and financial reporting, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0\u20132 years of experience ... relevant internships count'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Medpace",
+   "what_they_do": "Cincinnati company that runs clinical trials for drug and device makers",
+   "title": "Junior Clinical Data Analyst",
+   "location": "Cincinnati, OH (office based)",
+   "url": "https://www.linkedin.com/jobs/view/4504400651",
+   "posted": "2026-12-22",
+   "years": "0 (posting says 0-3 years)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "SQL; Power BI and DAX preferred",
+   "why_fit": "A second junior analytics opening at Medpace (the Junior BI Analyst is already on your list). It asks for 0-3 years, a business degree, and experience in or a desire to learn SQL and data modeling, building dashboards for clinical operations.",
+   "caution": "The 0-3 years is described as analytics within a clinical or healthcare setting, which you do not have, and the dashboard tool is Power BI, listed as preferred. No pay is listed. Medpace has only 6 H-1B approvals on record.",
+   "verified": true,
+   "what_you_build": "Dashboards and reports for clinical operations and study management, with SQL and data-model work behind them.",
+   "h1b_n": 6,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL and dashboards, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0-3 years of experience in business intelligence or analytics'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 6 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Federal Express Corporation",
+   "what_they_do": "FedEx's US delivery operations",
+   "title": "Operations Analyst I-IV",
+   "location": "Pittsburgh, PA (hybrid; must live within 50 miles)",
+   "url": "https://www.linkedin.com/jobs/view/4504860210",
+   "posted": "2026-12-21",
+   "years": "0 (posting says no experience required)",
+   "pay": "$3,861 - $8,678 per month",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Working knowledge of programming and systems",
+   "why_fit": "The posting says no experience is required and asks for a business or logistics degree. The work is cost and performance analysis, budget preparation, capacity analysis and report preparation for operations.",
+   "caution": "The posting covers four levels (I to IV), so pay and duties depend on where you are placed, and part of the job is supporting dock and delivery operations and documenting field processes. The H-1B record under this exact name is small (7); other FedEx units file far more. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Cost and performance analyses, terminal capacity studies, budget inputs and operations reports.",
+   "h1b_n": 7,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Cost analysis and reporting, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Minimum Experience: No experience required.'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 7 H-1B approvals on record. Ask early"
+    }
+   }
+  },
   {
    "company": "Gartner",
    "what_they_do": "Research and advisory company; this team analyzes how clients use Gartner's research, events and analyst calls",
