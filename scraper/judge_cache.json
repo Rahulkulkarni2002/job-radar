@@ -935,32 +935,6 @@
 "model": "claude",
 "v": "v2"
 },
-"3012dee4d0f8:v2": {
-"project": {
-"pass": true,
-"note": "This is commercial finance reporting, forecasting and BI analysis, which is close to your reporting and forecasting projects.",
-"quote": "Manage daily, weekly, monthly, and quarterly commercial performance reporting.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires a finance or accounting degree plus 3+ years of financial experience, which is above entry level.",
-"quote": "3+ years of financial and/or accounting experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "fa734db82d17:v2": {
 "project": {
 "pass": true,
@@ -1945,32 +1919,6 @@
 "confirmed": true
 },
 "all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"d423d1a42826:v2": {
-"project": {
-"pass": true,
-"note": "It mixes Excel data analysis and reporting with user training and application support, so only part of it matches your project work.",
-"quote": "Utilize Microsoft Excel to organize, analyze, and validate data, identify discrepancies, and support reporting and data management activities.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for 0–2 years and welcomes internships and academic projects, so you can realistically apply.",
-"quote": "0–2 years of experience in business analysis, data analysis, operations, application support, training, or a related area.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visa sponsorship, and the job is in the US.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
