@@ -2209,32 +2209,6 @@
 "model": "claude",
 "v": "v2"
 },
-"3c38bbd4832a:v2": {
-"project": {
-"pass": true,
-"note": "You would analyse data and build dashboards and reports, which matches your projects, though the dashboards are in Power BI rather than Tableau.",
-"quote": "Develop and enhance Power BI dashboards, reports, metrics, key performance indicators, and other analytical and decision-support solutions.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The posting says outright that you do not need previous experience as a data analyst.",
-"quote": "Previous experience in a formal Data Analyst role is not required.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "5934f17c6ca5:v2": {
 "project": {
 "pass": false,
@@ -2385,58 +2359,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"b5a17fd8fbe9:v2": {
-"project": {
-"pass": true,
-"note": "You would do pricing and network analysis in spreadsheets and data tools, which is the same kind of analysis as your projects.",
-"quote": "providing contract (RFP) pricing and network analyses",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires a minimum of 2 years of related experience and is a level II role.",
-"quote": "Minimum 2 years of pricing, analytics, consulting, data science, business intelligence, Supply Chain or related experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"57469dd88a7d:v2": {
-"project": {
-"pass": true,
-"note": "Building and evaluating LLM systems is close to your RAG and evals project, though this is applied-scientist work with deep learning tools you have not used.",
-"quote": "Design rigorous evaluation frameworks (offline + production) to assess model performance, clinical utility, and business impact",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It needs strong Python, PyTorch-level ML skills and experience with models in production, and pays $180K to $250K, so it is not an entry role.",
-"quote": "Experience developing and evaluating models in production environments",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
 },
 "all_pass": false,
 "needs_review": [],
@@ -2595,32 +2517,6 @@
 "confirmed": true
 },
 "all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"6b0744b7fa51:v2": {
-"project": {
-"pass": true,
-"note": "The work is KPI reporting, Tableau dashboards, SQL, Pandas and A/B test analysis, the same kind of work as your projects.",
-"quote": "Build and maintain dashboards and visualizations that quantify product/program impact",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires a bachelor's degree plus three years of experience in the same kind of role.",
-"quote": "plus three (3) years of experience in the job offered or as Quant Analytics, Senior Analyst, Marketing specialist, or related occupation",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The job is in Wilmington, DE and the posting says nothing about citizenship, clearance or visas.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
