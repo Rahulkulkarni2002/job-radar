@@ -1741,32 +1741,6 @@
 "model": "claude",
 "v": "v2"
 },
-"c13c92ec1734:v2": {
-"project": {
-"pass": true,
-"note": "Building SQL pipelines into Snowflake with data quality tests is very close to your Snowflake to Databricks pipeline project.",
-"quote": "Build and maintain ETL/ELT pipelines in dbt and Airflow that load source system data into Snowflake with tested, reliable, and timely delivery.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 1+ years in a data or analytics engineering role building production pipelines, which you do not have.",
-"quote": "1+ years of experience in data engineering, analytics engineering, or a similar role building and maintaining production data pipelines.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "cb6013299543:v2": {
 "project": {
 "pass": true,
@@ -2287,32 +2261,6 @@
 "model": "claude",
 "v": "v2"
 },
-"e271dd908a6f:v2": {
-"project": {
-"pass": true,
-"note": "The job is daily data collection, analysis, pricing-model upkeep and quality control in Python/Excel, which is analytical work like yours, but it is specialised bond valuation with client contact.",
-"quote": "combine your knowledge of financial concepts with your programming skills to manage large volumes of data for developing and maintaining accurate pricing models",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is an Analyst-level role that asks for a degree and skills but no years of experience.",
-"quote": "As an Analyst or Associate in our PricingDirect Securities Valuation SPG team",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The job is in New York and the posting says nothing about citizenship, clearance or visas.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "35e137bcf87e:v2": {
 "project": {
 "pass": true,
@@ -2703,58 +2651,6 @@
 "model": "claude",
 "v": "v2"
 },
-"4a3f2e11e5f0:v2": {
-"project": {
-"pass": false,
-"note": "Despite the analyst title this is hardware and systems architecture research on memory, storage and accelerators, not the analytics or AI-tool work you have done.",
-"quote": "HW/SW co-design experience with proven expertise with GPUs, DPUs, FPGAs, or custom hardware accelerators",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The title says early career and no years are asked for, although it expects a Master's or PhD with hardware expertise.",
-"quote": "Accelerated Computing Solutions Analyst – Early Career",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "It does not require citizenship, but it says non-citizens and non-residents may go through an export licence review before employment.",
-"quote": "all applicants may be subject to an export license review process prior to employment.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"5823f2a4da82:v2": {
-"project": {
-"pass": true,
-"note": "The work is campaign data preparation, dashboards, QA and reporting, the same kind of work as your Tableau dashboard and analysis projects.",
-"quote": "Build and maintain dashboards and recurring reports using tools such as Datorama, Tableau, or Power BI.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for no years of experience and treats internship, coursework or project experience as a bonus, so it reads as an entry-level role.",
-"quote": "Internship, coursework, or project experience in digital marketing, media, advertising, analytics, statistics, or a related field is a bonus.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "9bd8a73be0f6:v2": {
 "project": {
 "pass": true,
@@ -3011,58 +2907,6 @@
 "confirmed": true
 },
 "all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"24f053fb7a0f:v2": {
-"project": {
-"pass": true,
-"note": "Despite the marketing title, the daily work is market sizing, benchmarking, pricing analysis and product forecasting, which is close to your forecasting and analysis projects.",
-"quote": "Owns collection and use of market sizing and segmentation data in the BU strategy and marketing process.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "This is a new college grad role for master's graduates and asks for no years of experience.",
-"quote": "Employee Type: New College Grad",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"5f2e04ca33b5:v2": {
-"project": {
-"pass": true,
-"note": "You would analyse data and help build reports in SQL, which matches your analytics work.",
-"quote": "Assist in the design and development of reports using SQL, Cognos, SSRS and EPIC.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is a level 1 analyst role described as beginner level, with no years of experience required.",
-"quote": "This position will serve as a beginner subject matter expert on Endeavor’s data and reporting systems.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
