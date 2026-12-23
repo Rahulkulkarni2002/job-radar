@@ -1,6 +1,132 @@
 {
- "found": "2026-12-22",
+ "found": "2026-12-23",
  "jobs": [
+  {
+   "company": "RCP Advisors",
+   "what_they_do": "Chicago private equity firm that invests in smaller buyout funds",
+   "title": "Analyst",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/4504486441",
+   "posted": "2026-12-22",
+   "years": "0 (posting says 0-2 years; internship preferred)",
+   "pay": "$60,000 - $90,000",
+   "sponsorship": "unknown",
+   "coding": "Tableau, Excel, PowerPoint; Salesforce preferred; AI tools",
+   "why_fit": "It asks for a business or finance degree and 0-2 years, names Tableau as the preferred visualization tool, and includes checking the output of AI agents. You would build quantitative analyses of fund managers and research outputs in Tableau and Excel for the investment committee.",
+   "caution": "Private equity due diligence is new to you, and Salesforce (which you do not know) is the preferred database, though not required. The pay range is wide. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Quantitative and qualitative analyses of fund managers, Tableau and Excel research outputs, and clean fund and deal data.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial analysis and Tableau reporting, like the Bank Financial Ratio project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0\u20132 years of professional experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Eversource Energy",
+   "what_they_do": "New England electric and gas utility",
+   "title": "Associate Analyst, Load Settlement",
+   "location": "Berlin, CT",
+   "url": "https://www.linkedin.com/jobs/view/4504650365",
+   "posted": "2026-12-23",
+   "years": "0 (entry-level; posting says 0-3 years)",
+   "pay": "$72,680 - $80,760",
+   "sponsorship": "says no sponsorship",
+   "coding": "Excel; SQL, Databricks or Power BI",
+   "why_fit": "The posting calls it an entry-level role, asks for zero to three years and a business, statistics or other data-intensive degree, and names SQL and Databricks, both of which you have used. You would run and check the daily, monthly and annual electricity load reports sent to the regional grid operator and regulators.",
+   "caution": "The posting says Eversource will not offer immigration sponsorship and will not consider applicants who need sponsorship to start; you can start on OPT, but you would need another route to an H-1B later, so raise it early. The work is deadline-driven regulatory reporting, and every employee gets an emergency storm assignment that can fall outside normal hours.",
+   "verified": true,
+   "what_you_build": "Daily, monthly, quarterly and annual load reports, data checks and reconciliations, and documentation for the settlement system.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Recurring data reporting with SQL and Databricks, like the Snowflake to Databricks pipeline"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'This entry-level role' and 'Zero (0) to Three (3)' years"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'will not offer immigration-related sponsorship for this position'. No citizenship requirement"
+    }
+   }
+  },
+  {
+   "company": "Oldcastle Infrastructure",
+   "what_they_do": "Maker of precast concrete and water infrastructure products, part of building-materials group CRH",
+   "title": "Financial Analyst",
+   "location": "Atlanta, GA (hybrid)",
+   "url": "https://www.linkedin.com/jobs/view/4503511855",
+   "posted": "2026-12-22",
+   "years": "0 (posting says 0+ years)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel financial modeling; Oracle EPM preferred; Tableau or Power BI a plus",
+   "why_fit": "It asks for a business, finance or accounting degree and 0+ years, and lists Tableau as a plus. You would build the monthly performance book, support the budget and forecast, and do financial analysis and modeling to spot trends.",
+   "caution": "It expects some exposure to financial modeling, budgeting and forecasting, and the planning tools it prefers (Oracle EPM, HFM, SAP) are ones you have not used. No pay is listed. The posting does not mention sponsorship and only 1 H-1B approval was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Monthly performance reports, budget and forecast inputs, capital spending analysis and ad hoc financial models.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and financial analysis, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0+ years of financial management and analytical experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 1 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Cable One (Sparklight)",
+   "what_they_do": "Cable and internet provider serving smaller US cities, headquartered in Phoenix",
+   "title": "Financial Analyst I",
+   "location": "Phoenix, AZ",
+   "url": "https://www.linkedin.com/jobs/view/4489643665",
+   "posted": "2026-12-23",
+   "years": "0 (open to recent college graduates)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Not specified (financial analysis and reporting)",
+   "why_fit": "The posting says it is open to recent college graduates and requires only a four-year degree. You would track operating trends and variances, prepare routine financial and market reports, and help build the 3-year operating and 5-year capital forecasts and ROI models.",
+   "caution": "An accounting or finance degree is preferred. No pay or tools are listed. The posting does not mention sponsorship and the company has only 2 H-1B approvals on record, so ask early.",
+   "verified": true,
+   "what_you_build": "Variance and trend analyses, routine financial and market-share reports, forecast inputs and ROI model reviews.",
+   "h1b_n": 2,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and variance reporting, like the Qualcomm capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Open to recent college graduates'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 2 H-1B approvals on record. Ask early"
+    }
+   }
+  },
   {
    "company": "Rivian",
    "what_they_do": "Electric vehicle maker; this role supports finance for its electric delivery van program",
