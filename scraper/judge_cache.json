@@ -2209,32 +2209,6 @@
 "model": "claude",
 "v": "v2"
 },
-"72d491f4d9d3:v2": {
-"project": {
-"pass": true,
-"note": "The day-to-day is financial reporting, modelling and analysis in Excel and SQL, which is analyst work like yours, though the preferred background leans toward accounting.",
-"quote": "Build and maintain financial reports, models, and analyses that address complex business questions",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It is a level II role that requires three or more years of experience.",
-"quote": "3+ years of finance or a related analytical field experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The job is in Austin and the posting says nothing about citizenship, clearance or visas.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "15f3f6a81586:v2": {
 "project": {
 "pass": true,
@@ -2911,32 +2885,6 @@
 "model": "claude",
 "v": "v2"
 },
-"44a3e4179f54:v2": {
-"project": {
-"pass": false,
-"note": "The core of the job is calculating and processing sales commissions each month, which is finance operations rather than analysis or AI tool work.",
-"quote": "Own monthly commissions calculations and processing across our GTM org",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 1+ years in finance, sales operations or commissions roles.",
-"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "c4b05f19c31c:v2": {
 "project": {
 "pass": false,
@@ -3119,32 +3067,6 @@
 "model": "claude",
 "v": "v2"
 },
-"c020d2efa1e4:v2": {
-"project": {
-"pass": true,
-"note": "You would write SQL, build Looker or Tableau dashboards and custom reports, which matches your SQL pipeline and Tableau projects.",
-"quote": "Write intermediate-to-advanced SQL queries using joins, common table expressions (CTEs), subqueries, window functions, and aggregations to combine and analyze data from multiple sources.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for 2+ years in data analysis or reporting, although it also accepts equivalent applied experience through internships, research or substantial analytical projects, so your projects might count.",
-"quote": "2+ years of experience in data analysis, business intelligence, or reporting, or equivalent applied experience demonstrated through internships, research, or substantial analytical projects.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting does not mention visas, citizenship or clearance, and the job is in the US, so nothing blocks you on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "e05f52de713e:v2": {
 "project": {
 "pass": true,
@@ -3167,32 +3089,6 @@
 "confirmed": false
 },
 "all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"79d56ffb8d5d:v2": {
-"project": {
-"pass": true,
-"note": "You would build Tableau dashboards, run reports and ad hoc analyses and help build AI workflow agents, which matches your projects well.",
-"quote": "executing recurring reports on schedule; and conducting ad hoc data analyses",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for 0 to 2 years, and capstone projects and internships are strongly considered.",
-"quote": "0–2 years of experience in business analytics, operations analysis, dashboard development, or reporting",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
