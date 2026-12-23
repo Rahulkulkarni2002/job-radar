@@ -311,32 +311,6 @@
 "model": "claude",
 "v": "v2"
 },
-"d6cd01f023c9:v2": {
-"project": {
-"pass": false,
-"note": "The job is mainly setting up and maintaining delivery-date tables in a logistics system, not analysis or AI tool building.",
-"quote": "responsible for maintaining the configuration tables that drive delivery-date determination",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 3 or more years of supply chain experience and 3 or more years of SAP experience.",
-"quote": "3+ years of direct experience in a supply chain function",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "9bd0a5aa02d5:v2": {
 "project": {
 "pass": true,
@@ -1481,32 +1455,6 @@
 "model": "claude",
 "v": "v2"
 },
-"c5c2d25040e1:v2": {
-"project": {
-"pass": true,
-"note": "The work is supply chain data analysis, SQL extraction and dashboards, which is the same kind of work as your projects.",
-"quote": "Design, build, and maintain standardized reports and interactive dashboards",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for five or more years of hands-on data analysis, far more than you have.",
-"quote": "5+ years of hands-on data analysis experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "acb80f1beb41:v2": {
 "project": {
 "pass": true,
@@ -2105,58 +2053,6 @@
 "model": "claude",
 "v": "v2"
 },
-"98729ae58d03:v2": {
-"project": {
-"pass": true,
-"note": "The work is SQL data models, pipelines with quality tests and dashboards, which matches your pipeline and dashboard projects.",
-"quote": "Own and improve data pipelines, ingestion workflows, and data quality testing.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for an existing background as a data or analytics engineer and does not say entry level, so you would likely be screened out.",
-"quote": "We’re looking for an Analytics Engineer with a background in Data Engineering or Analytics Engineering",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas or citizenship and the job is in Boston, so nothing here blocks you on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"859690c27173:v2": {
-"project": {
-"pass": false,
-"note": "The job centres on accounting close, GAAP and internal controls rather than the analytics or AI work in your projects.",
-"quote": "Oversee the monthly close process working closely with finance team to ensure the validity of the financials and report results to senior management.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires three years of experience in the job or in finance, which you do not have.",
-"quote": "three years of experience in the job offered, finance or a related analytical field",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "5934f17c6ca5:v2": {
 "project": {
 "pass": false,
@@ -2220,32 +2116,6 @@
 "pass": false,
 "note": "It is a level II role requiring three or more years of BI or analytics engineering experience.",
 "quote": "3+ years of experience in business intelligence, analytics engineering, or a related role building and maintaining data marts, pipelines, and analytical datasets.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can apply on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"f83bb3945001:v2": {
-"project": {
-"pass": false,
-"note": "Most of the job is troubleshooting and triaging customer issues on the ads platform, with data analysis only a smaller part.",
-"quote": "triage, investigate, and resolve technical issues preventing",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It lists one or more years of work experience in digital advertising or operations as a minimum qualification.",
-"quote": "1+ years work experience in digital advertising, operations, or a related field",
 "quote_ok": true
 },
 "sponsor": {
@@ -2703,84 +2573,6 @@
 "model": "claude",
 "v": "v2"
 },
-"bf6c035a2267:v2": {
-"project": {
-"pass": false,
-"note": "The core of the job is calculating and processing sales commissions each month, which is finance operations rather than analysis or AI tool work.",
-"quote": "Own monthly commissions calculations and processing across our GTM org",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 1+ years in finance, sales operations or commissions roles.",
-"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"db479ab9e725:v2": {
-"project": {
-"pass": true,
-"note": "Gathering data, building reports and visuals and analysing finances is the same kind of work as your projects.",
-"quote": "gathering and analyzing data, preparing reports, and assisting with financial and business process analysis",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is an Analyst I role that asks for no years of experience and expects you to work with guidance.",
-"quote": "Working with guidance from experienced team members, this role turns defined business questions into clear findings and solves simple to moderately complex problems.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"8b1f292247c3:v2": {
-"project": {
-"pass": false,
-"note": "This is an engineering job building production AI services and pipelines, which is more coding than the light-code work you want.",
-"quote": "helps turn ideas into production-ready AI solutions spanning feasibility, data engineering, model development, and integration",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is a level 1 role where coursework, internships or early experience count, with no years asked.",
-"quote": "with some hands-on experience building AI, machine learning, data, or software solutions through coursework, internships, or early professional experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "2aceb2c3ccf4:v2": {
 "project": {
 "pass": true,
@@ -2885,32 +2677,6 @@
 "model": "claude",
 "v": "v2"
 },
-"0ff98e4c16a3:v2": {
-"project": {
-"pass": true,
-"note": "You would build RAG systems, text-to-SQL tools and prompts, which is very close to your RAG agent project, though it is an engineering title that expects Python and a computer science or related degree.",
-"quote": "Create RAG (Retrieval-Augmented Generation) systems that combine AI with knowledge bases",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is an associate role open to final-year students, and coursework or personal projects count as experience.",
-"quote": "Hands-on prompt engineering experience, whether through coursework, personal projects, or internships",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "b5a17fd8fbe9:v2": {
 "project": {
 "pass": true,
@@ -2931,32 +2697,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"57469dd88a7d:v2": {
-"project": {
-"pass": true,
-"note": "Building and evaluating LLM systems is close to your RAG and evals project, though this is applied-scientist work with deep learning tools you have not used.",
-"quote": "Design rigorous evaluation frameworks (offline + production) to assess model performance, clinical utility, and business impact",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It needs strong Python, PyTorch-level ML skills and experience with models in production, and pays $180K to $250K, so it is not an entry role.",
-"quote": "Experience developing and evaluating models in production environments",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
 },
 "all_pass": false,
 "needs_review": [],
