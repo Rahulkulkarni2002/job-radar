@@ -2936,5 +2936,265 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"c4b05f19c31c:v2": {
+"project": {
+"pass": false,
+"note": "Most of this job is running operations, hiring coordination, budgets and meeting cadence rather than the data analysis or AI tool work you have done.",
+"quote": "run the team’s operating cadence, including meeting agendas, decision logs and action tracking",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It asks for 2–4 years in business operations or similar and calls itself mid-level, which you do not have.",
+"quote": "2–4 years in a business operations, chief of staff, project management, strategy or consulting role",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting does not mention visas, citizenship or clearance, and the job is in the US, so nothing blocks you on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"00b9cb24b639:v2": {
+"project": {
+"pass": true,
+"note": "You would build data pipelines, analyses and dashboards in Python and SQL, which matches your projects.",
+"quote": "you will build the data pipelines, analyses and dashboards that researchers, portfolio managers and leadership rely on",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 2–4 years in a data role within quantitative finance, which you do not have.",
+"quote": "2–4 years of experience in a data-focused role within quantitative finance",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting does not mention visas, citizenship or clearance, and it can be based in New York, so nothing blocks you on OPT.",
+"quote": "The role is based in New York or London",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"d9bb2189f346:v2": {
+"project": {
+"pass": true,
+"note": "The work is variance analysis, forecasting models, dashboards and data set manipulation, which is the same kind of analysis and reporting as your projects.",
+"quote": "Perform monthly and quarterly financial analyses comparing cost center actuals against budget and forecast baselines.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires at least one year of financial analysis or FP&A experience, and you have no full-time experience in that kind of role.",
+"quote": "1–3+ years of relevant experience in financial analysis, FP&A, or cost operations.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting does not mention visas, citizenship or clearance, and the job is in the US, so nothing blocks you on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"d1b79a8bafe6:v2": {
+"project": {
+"pass": true,
+"note": "You would automate checks in SQL and Python, own dashboards and data quality reporting, and build reusable tools and AI workflows, which matches your pipeline and AI projects.",
+"quote": "Automate recurring manual checks and processes using SQL and Python.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It names no years but expects prior experience designing data pipelines and maintaining tools for others, and never says entry level, so it does not read junior.",
+"quote": "Experience with system design for data pipelines and internal applications",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting does not mention visas, citizenship or clearance, and the listed locations are in the US, so nothing blocks you on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"8e0410421e38:v2": {
+"project": {
+"pass": true,
+"note": "The work is experiment analysis, causal inference and metrics in Python and SQL, which is data analysis like your projects, though heavier on econometrics.",
+"quote": "Design and analyze online experiments, including long-running holdouts, communicate results and drive launch decisions.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 4+ years of professional experience for someone with a Master's, which you do not have.",
+"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting does not mention visas, citizenship or clearance, and the job is in the US, so nothing blocks you on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"8d23b522fe26:v2": {
+"project": {
+"pass": true,
+"note": "You would build dashboards and recurring reports and do ad-hoc analysis and revenue forecasting, which matches your dashboard and forecasting projects.",
+"quote": "Develop, maintain and automate dashboards and recurring reports tracking core Revenue Cycle KPI’s.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 1-3 years of relevant experience, and you have no full-time experience as a data analyst.",
+"quote": "1-3 years of relevant experience, required.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting does not mention visas, citizenship or clearance, and the job is in the US, so nothing blocks you on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"3ad996e70c3a:v2": {
+"project": {
+"pass": true,
+"note": "The job is web analytics reporting, performance analysis and self-serve dashboards, which is the same kind of work as your dashboard and analysis projects.",
+"quote": "Track the golden equation metrics (visits, conversion, AOV, AUR, and units-per-transaction) against plan, forecast, and last year, and explain what moved and why.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It names no years but says prior investment banking or consulting experience is required, which you do not have, and it never says entry level.",
+"quote": "Prior experience in investment banking or consulting required.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting does not mention visas, citizenship or clearance, and the job is in the US, so nothing blocks you on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"c020d2efa1e4:v2": {
+"project": {
+"pass": true,
+"note": "You would write SQL, build Looker or Tableau dashboards and custom reports, which matches your SQL pipeline and Tableau projects.",
+"quote": "Write intermediate-to-advanced SQL queries using joins, common table expressions (CTEs), subqueries, window functions, and aggregations to combine and analyze data from multiple sources.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It asks for 2+ years in data analysis or reporting, although it also accepts equivalent applied experience through internships, research or substantial analytical projects, so your projects might count.",
+"quote": "2+ years of experience in data analysis, business intelligence, or reporting, or equivalent applied experience demonstrated through internships, research, or substantial analytical projects.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting does not mention visas, citizenship or clearance, and the job is in the US, so nothing blocks you on OPT.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e05f52de713e:v2": {
+"project": {
+"pass": true,
+"note": "You would build dashboards and write SQL for school districts, which matches your dashboard and SQL projects.",
+"quote": "Design and develop customized metrics and dashboards.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It asks for 4 or more years as a data analyst or similar.",
+"quote": "+4 years of experience as a data analyst, data engineer, or similar role.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"79d56ffb8d5d:v2": {
+"project": {
+"pass": true,
+"note": "You would build Tableau dashboards, run reports and ad hoc analyses and help build AI workflow agents, which matches your projects well.",
+"quote": "executing recurring reports on schedule; and conducting ad hoc data analyses",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for 0 to 2 years, and capstone projects and internships are strongly considered.",
+"quote": "0–2 years of experience in business analytics, operations analysis, dashboard development, or reporting",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
