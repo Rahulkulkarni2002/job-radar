@@ -2157,32 +2157,6 @@
 "model": "claude",
 "v": "v2"
 },
-"699431881e33:v2": {
-"project": {
-"pass": true,
-"note": "You would build monitoring tools, predictive models, data reports and performance metrics, which matches your analytics projects.",
-"quote": "develop predictive modeling, statistical analyses, data reports and performance metrics",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires three or more years of pharmacy benefit manager experience, which you do not have.",
-"quote": "Must have 3+ years",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can apply on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "b2767ee49cc4:v2": {
 "project": {
 "pass": true,
@@ -2469,32 +2443,6 @@
 "model": "claude",
 "v": "v2"
 },
-"325bdcb2fedf:v2": {
-"project": {
-"pass": true,
-"note": "Despite the computer-vision title, the listed duties are analytics, KPIs, reports and statistical analyses for clinical trials, which is the same kind of work as your analysis projects.",
-"quote": "Identify business needs and support the creation of standard KPIs, reports, and statistical analyses",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "With a master's degree you would need two or more years of related experience, and the role also mentors junior staff.",
-"quote": "4+ years (BS), 2+ years (MS) or 0+ years (PhD) of related experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "3383636aad76:v2": {
 "project": {
 "pass": true,
@@ -2636,32 +2584,6 @@
 "pass": false,
 "note": "It requires three years of relevant experience and is a level II role.",
 "quote": "Three (3) years of relevant work experience in business analysis, operations, process improvement, reporting, workforce planning, project support, or related analytical functions.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"e05f52de713e:v2": {
-"project": {
-"pass": true,
-"note": "You would build dashboards and write SQL for school districts, which matches your dashboard and SQL projects.",
-"quote": "Design and develop customized metrics and dashboards.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for 4 or more years as a data analyst or similar.",
-"quote": "+4 years of experience as a data analyst, data engineer, or similar role.",
 "quote_ok": true
 },
 "sponsor": {
