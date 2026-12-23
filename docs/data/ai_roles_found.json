@@ -1,6 +1,99 @@
 {
- "found": "2026-12-22",
+ "found": "2026-12-23",
  "jobs": [
+  {
+   "company": "The Baldwin Group",
+   "what_they_do": "Large insurance brokerage headquartered in Tampa",
+   "title": "Associate AI Administrator",
+   "location": "Tampa, FL",
+   "url": "https://www.linkedin.com/jobs/view/4505464677",
+   "posted": "2026-12-22",
+   "years": "0 (posting says 0-2+ years; academic and personal AI projects count)",
+   "pay": "",
+   "sponsorship": "says no sponsorship",
+   "coding": "light (prompts, low-code or scripting; Python preferred)",
+   "why_fit": "You would run the company's AI tools (Copilot, ChatGPT Enterprise, Claude): configure settings and access, test connectors to business systems, evaluate use-case requests, and design, prototype and test prompts, skills, workflows and automations. It asks for 0-2+ years and says internships, academic projects and personal AI projects count, with a business degree accepted, so Omni is directly relevant.",
+   "caution": "The posting says you must be authorized to work without employer sponsorship now or in the future, so you could work there on OPT but would need another route to an H-1B later; raise it early. A good part of the job is platform administration, licensing and governance paperwork rather than building. No pay is listed and no H-1B record was found for the company.",
+   "verified": true,
+   "what_you_build": "Configured AI platforms and access groups, tested connectors, prompt libraries, skills and workflow automations, usage reports and training sessions.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Configuring AI platforms and building and testing prompts, skills and automations, like Omni"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0-2+ years'; internships, academic and personal AI projects count"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'without the need for employer sponsorship now or in the future'. No citizenship requirement"
+    }
+   }
+  },
+  {
+   "company": "Moder",
+   "what_they_do": "Digital services company for mortgage, insurance and financial firms that deploys Palantir's data and AI platform for clients",
+   "title": "Deployment Associate, Fast Forward Program",
+   "location": "Philadelphia area, PA (hybrid, 3 days in office)",
+   "url": "https://www.linkedin.com/jobs/view/4454306754",
+   "posted": "2026-12-23",
+   "years": "0 (program for recent graduates)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Python and SQL required (you write Python independently)",
+   "why_fit": "A structured program for recent graduates, undergraduate or graduate. You would build data pipelines and workflow automations in Palantir Foundry, set up AI workflows with Palantir AIP, and train the client teams who use them. It lists retrieval-augmented generation and agentic systems as preferred exposure, which is exactly what Omni is.",
+   "caution": "This needs more coding than the light-code roles you asked for: the title says a computer science background is required, and it expects you to write Python on your own, while your Python is basic. Check that Business Analytics counts as a 'related technical field'. Over 200 people had applied when read. It involves client travel, and no pay is listed. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Data pipelines, ontology structures and workflow automations in Palantir Foundry, AI workflows in AIP, and a capstone client workflow.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building pipelines and AI workflows on Palantir and rolling them out to clients; Python-heavy"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'launch pad for recent graduates'; requires a recent graduate"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Parkway Family Auto Group",
+   "what_they_do": "Group of car dealerships in the Houston area",
+   "title": "AI Project Coordinator - Entry Level",
+   "location": "Tomball, TX (on site)",
+   "url": "https://www.linkedin.com/jobs/view/4505925327",
+   "posted": "2026-12-23",
+   "years": "0 (entry-level; recent graduates encouraged)",
+   "pay": "$35,000 - $45,000",
+   "sponsorship": "unknown",
+   "coding": "light (ChatGPT and AI platforms; programming knowledge a plus)",
+   "why_fit": "The posting says it is entry-level, that you do not need years of experience, and that personal and academic projects are valued, and it lists a business analytics degree. You would work with the executives to build and test internal applications, dashboards and automated workflows using ChatGPT and other AI tools, which is hands-on building.",
+   "caution": "The pay is very low ($35,000 to $45,000), which also makes a later H-1B hard because the salary may not meet the required wage. A small dealership group is unlikely to have sponsored before; the posting does not mention it and no H-1B record was found. It is on site in Tomball, Texas, and you would be the only AI person there.",
+   "verified": true,
+   "what_you_build": "Internal applications, dashboards and automated workflows built with AI tools, plus software integrations and project documentation.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building and testing internal apps, dashboards and automations with AI tools"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'entry-level opportunity'; recent college graduates encouraged"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
   {
    "company": "Stoneridge",
    "what_they_do": "Michigan maker of electronics and control systems for trucks and other commercial vehicles",
