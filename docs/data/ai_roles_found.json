@@ -1,6 +1,69 @@
 {
- "found": "2026-12-23",
+ "found": "2026-12-24",
  "jobs": [
+  {
+   "company": "Cleveland Construction, Inc.",
+   "what_they_do": "Commercial general contractor based near Cleveland, Ohio",
+   "title": "Construction Technology Analyst",
+   "location": "Mentor, OH (with jobsite visits)",
+   "url": "https://www.linkedin.com/jobs/view/4505977022",
+   "posted": "2026-12-23",
+   "years": "0 (entry-level; ideal first role for a recent graduate)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "none to light (Copilot Studio, Claude, ChatGPT, Power Automate; low-code)",
+   "why_fit": "The posting calls it an entry-level role and an ideal first job for a recent graduate, and lists Business Analytics among the accepted degrees. You would build AI assistants and agents for construction paperwork (searching specs, checking submittals, comparing bids, reviewing pay applications), write and test the prompts and reference documents behind them, and build low-code automations. That is the same kind of work as Omni: agents grounded in a company's own documents, with testing.",
+   "caution": "Confirm this is a paid full-time job before applying: LinkedIn lists the employment type as 'Volunteer' and shows no pay, although the text reads like a normal hire. It also includes building project dashboards in Power BI, which you do not know, plus user training and first-line tool support. The posting does not mention sponsorship and no H-1B approvals were found for the company, so ask early.",
+   "verified": true,
+   "what_you_build": "AI assistants and agents for project paperwork, prompt and reference libraries, low-code apps and automations, training guides, and project health dashboards.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building and testing AI agents grounded in company documents, like Omni"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'entry-level' and 'ideal first role for a recent graduate'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "FullStack Labs",
+   "what_they_do": "Software and AI consultancy that places its own teams inside client companies",
+   "title": "Junior Forward Deployed AI - Business Consultant",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/4497861459",
+   "posted": "2026-12-24",
+   "years": "0 (about 1-2 years, flexible; internships and strong project work count)",
+   "pay": "",
+   "sponsorship": "says no sponsorship",
+   "coding": "none to light (builds with Claude; basic Python a plus)",
+   "why_fit": "A junior consultant who embeds with client teams, maps their workflows, and prototypes agents, automations and simple apps with tools like Claude, without needing to be a software engineer. It asks for a business or related bachelor's and says internships, capstone and strong project work count toward the experience, and it wants people who have already built agents and measured their results, which is what Omni and its tests show.",
+   "caution": "The posting says FullStack cannot sponsor or take over sponsorship of an employment visa, so you could work there on OPT but would need another route to an H-1B later; raise it early. It asks for about 1-2 years (flexible), is client-facing consulting with executives, mentions n8n as a tool to be familiar with, and expects an AI or business-analysis certificate or completing the company's own certification. No pay is listed.",
+   "verified": true,
+   "what_you_build": "Workflow maps and specifications, prototype agents, automations and simple apps built with AI tools, and adoption and quality tracking after launch.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Prototyping agents and automations with Claude for client workflows, like Omni; consulting-heavy"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Junior role: 'About 1–2 years ... (flexible; internships ... and strong project work count)'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'unable to sponsor or take over sponsorship of an employment visa'. No citizenship requirement"
+    }
+   }
+  },
   {
    "company": "The Baldwin Group",
    "what_they_do": "Large insurance brokerage headquartered in Tampa",
