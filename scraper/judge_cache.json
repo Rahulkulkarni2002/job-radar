@@ -233,32 +233,6 @@
 "model": "claude",
 "v": "v2"
 },
-"f6167e9e3843:v2": {
-"project": {
-"pass": true,
-"note": "You would build dashboards and reports and use forecasting and segmentation models, which matches your projects closely.",
-"quote": "Apply predictive modeling, segmentation, forecasting, and multivariate analysis techniques to solve business challenges",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for a bachelor's degree and working knowledge of the tools, with no years of experience required.",
-"quote": "Working knowledge of tools such as SQL, Python, R, SAS, or SPSS required.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "It does not ask for citizenship or a clearance, but you may need a casino employee licence, so ask whether your visa status allows that.",
-"quote": "Ability to obtain/maintain any necessary licenses and/or certifications.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "0104585271e5:v2": {
 "project": {
 "pass": true,
@@ -1239,32 +1213,6 @@
 "note": "The job is based in Bulgaria or Hungary, and your OPT only lets you work in the United States.",
 "quote": "Remote - Bulgaria; Remote - Hungary",
 "quote_ok": true,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"8e16f3282a1b:v2": {
-"project": {
-"pass": true,
-"note": "Building data pipelines and evaluation frameworks for AI agents is close to your RAG evals work, though the video and audio modelling goes beyond it.",
-"quote": "Create evaluation frameworks and metrics to measure model and agent performance against human judgment.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires at least three years as a data scientist, which you do not have.",
-"quote": "At least 3 years of industry experience as a Data Scientist or ML Scientist.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
-"quote": "",
-"quote_ok": null,
 "no_sponsorship": false,
 "confirmed": false
 },
@@ -2703,32 +2651,6 @@
 "model": "claude",
 "v": "v2"
 },
-"8e0410421e38:v2": {
-"project": {
-"pass": true,
-"note": "The work is experiment analysis, causal inference and metrics in Python and SQL, which is data analysis like your projects, though heavier on econometrics.",
-"quote": "Design and analyze online experiments, including long-running holdouts, communicate results and drive launch decisions.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 4+ years of professional experience for someone with a Master's, which you do not have.",
-"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting does not mention visas, citizenship or clearance, and the job is in the US, so nothing blocks you on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "8d23b522fe26:v2": {
 "project": {
 "pass": true,
@@ -2853,58 +2775,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"79d56ffb8d5d:v2": {
-"project": {
-"pass": true,
-"note": "You would build Tableau dashboards, run reports and ad hoc analyses and help build AI workflow agents, which matches your projects well.",
-"quote": "executing recurring reports on schedule; and conducting ad hoc data analyses",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for 0 to 2 years, and capstone projects and internships are strongly considered.",
-"quote": "0–2 years of experience in business analytics, operations analysis, dashboard development, or reporting",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"64816e341611:v2": {
-"project": {
-"pass": false,
-"note": "The core of the job is calculating and processing sales commissions each month, which is finance operations rather than analysis or AI tool work.",
-"quote": "Own monthly commissions calculations and processing across our GTM org",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 1+ years in finance, sales operations or commissions roles.",
-"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
 },
 "all_pass": false,
 "needs_review": [],
