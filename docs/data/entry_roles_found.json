@@ -1,6 +1,134 @@
 {
- "found": "2026-12-23",
+ "found": "2026-12-24",
  "jobs": [
+  {
+   "company": "TikTok",
+   "what_they_do": "Short-video platform; this team runs warehouses and delivery for TikTok Shop",
+   "title": "Data Analyst Graduate (Supply Chain and Logistics - Fulfillment Centers Operations) - 2027 Start",
+   "location": "Fontana, CA",
+   "url": "https://www.linkedin.com/jobs/view/4504696804",
+   "posted": "2026-12-23",
+   "years": "0 (graduate role for people completing or who recently completed a degree)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "SQL, Python, BI tools",
+   "why_fit": "A graduate role with a 2027 start that asks for a recently completed degree in business or a related field and strong SQL and Python with BI tool experience, all of which you have. You would build monitoring and quality frameworks for fulfillment centers, do root cause analysis and produce daily and weekly reporting. It is in Southern California and TikTok has 148 H-1B approvals on record.",
+   "caution": "The minimum qualification names a bachelor's degree, so check that a master's graduate is eligible for this graduate intake. E-commerce fulfillment or warehouse experience is preferred and you do not have it. No pay is listed, and you must state your graduation date and availability. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Hourly monitoring of warehouse performance, quality tracking and root cause analyses, and daily and weekly operations reports.",
+   "h1b_n": 148,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL and Python analysis with dashboards and reporting, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting is a graduate role for those 'completing or have recently completed' a degree"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "148 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "University of North Carolina at Chapel Hill",
+   "what_they_do": "Public university; this role supports a statewide health workforce data initiative",
+   "title": "Data Analyst",
+   "location": "Chapel Hill, NC",
+   "url": "https://www.linkedin.com/jobs/view/4504958173",
+   "posted": "2026-12-23",
+   "years": "0 (master's or bachelor's and 0-2 years; education counts)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Python, R, Stata or SAS; Tableau",
+   "why_fit": "A full-time permanent staff role asking for a master's or bachelor's and 0-2 years, with education counted toward experience. It accepts Python as the analysis tool and wants comfort with Tableau, and the work is cleaning, merging and analyzing data and building visualizations. Universities are exempt from the H-1B lottery, and UNC has 36 approvals on record.",
+   "caution": "It asks for expert-level skill in the analysis software, and the preferred list includes building websites in JavaScript, which you do not know. No pay is listed. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Cleaned and merged health workforce datasets, analyses and Tableau visualizations for partner organizations.",
+   "h1b_n": 36,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Data cleaning, analysis and Tableau visuals, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Master\u2019s or Bachelors and 0-2 years\u2019 experience'; education counts"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "36 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Security Benefit",
+   "what_they_do": "Kansas retirement and annuity company",
+   "title": "Associate Business Data Analyst",
+   "location": "Topeka, KS (hybrid; remote possible)",
+   "url": "https://www.linkedin.com/jobs/view/4497856215",
+   "posted": "2026-12-24",
+   "years": "0 (0-2 years; internship or coursework accepted)",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "SQL, Snowflake; Power BI or Tableau preferred",
+   "why_fit": "It asks for 0-2 years and says an internship or coursework in data analytics is accepted, lists a data analytics degree, and names SQL and Snowflake, which you used in your pipeline project. You would prepare data from the cloud warehouse and help produce standard reports and dashboards under senior analysts.",
+   "caution": "It is a supporting role (assembling inputs, taking notes at requirements meetings), so expect limited ownership at first. No pay is listed. The posting does not mention sponsorship and the company has only 5 H-1B approvals on record, so ask early.",
+   "verified": true,
+   "what_you_build": "Extracted and prepared data sets, standard reports and dashboards, and meeting and requirements documentation.",
+   "h1b_n": 5,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL and Snowflake data preparation and reporting, like the Snowflake to Databricks pipeline"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says '0\u20132 years ...; internship or coursework in data analytics accepted'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; only 5 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "CDK Global",
+   "what_they_do": "Software provider for car dealerships, based near Chicago",
+   "title": "Pricing Data Analyst",
+   "location": "Hoffman Estates, IL",
+   "url": "https://www.linkedin.com/jobs/view/4489104229",
+   "posted": "2026-12-23",
+   "years": "0 (recent graduates encouraged; academic or project experience accepted)",
+   "pay": "$75,000 - $80,000",
+   "sponsorship": "says no sponsorship",
+   "coding": "Advanced Excel, PowerPoint",
+   "why_fit": "The posting says recent graduates with rigorous academic or project experience are encouraged to apply and that prior pricing experience is not required, and it lists a data analytics degree. You would analyze customer, product and usage data, build pricing and profitability models and produce forecasting analyses.",
+   "caution": "The posting says you must be able to work without current or future visa sponsorship, so you could work there on OPT but would need another route to an H-1B later; raise it early. The tools are Excel and PowerPoint rather than SQL or Python, and dealership-software experience is preferred.",
+   "verified": true,
+   "what_you_build": "Pricing, discounting and profitability models in Excel, usage and win/loss analyses, and pricing recommendations.",
+   "h1b_n": 11,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Pricing and forecasting analysis of customer data, like the Customer Segmentation project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Recent graduates ... are encouraged to apply'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'without the need for current or future employment-based visa sponsorship'. No citizenship requirement"
+    }
+   }
+  },
   {
    "company": "RCP Advisors",
    "what_they_do": "Chicago private equity firm that invests in smaller buyout funds",
