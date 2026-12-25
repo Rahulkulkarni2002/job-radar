@@ -493,32 +493,6 @@
 "model": "claude",
 "v": "v2"
 },
-"4d16c6c9a7b3:v2": {
-"project": {
-"pass": true,
-"note": "You would do SQL analysis, modelling and dashboards and help shape AI assistant tools, which matches your projects.",
-"quote": "Build custom analytical tools and dashboards to move beyond basic monitoring",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It is a senior role that requires at least 2 years of professional analysis experience.",
-"quote": "At least 2 years of professional experience performing analysis",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says the company will consider sponsoring a work visa for this job.",
-"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "23285d9bfa4d:v2": {
 "project": {
 "pass": true,
@@ -1455,84 +1429,6 @@
 "model": "claude",
 "v": "v2"
 },
-"725263d5e75b:v2": {
-"project": {
-"pass": true,
-"note": "Forecasting models, variance analysis and recurring reporting are close to your forecasting and reporting work, though it is finance-flavoured.",
-"quote": "Develop and maintain operating expense and headcount forecasting models using standard financial modeling techniques.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires one year of experience in this same finance analyst job or a related one, which you do not have.",
-"quote": "plus one year (1) of experience in job offered or related occupation",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"9c030e20ac09:v2": {
-"project": {
-"pass": true,
-"note": "Building evals and SQL-monitored enforcement workflows for an LLM is close to your eval work, though much of the day is reviewing harmful content.",
-"quote": "Develop and maintain evals that measure model performance on these policy areas, surface regressions, and inform policy and model improvements",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It needs deep weapons expertise and prior policy enforcement experience, so it is not an entry-level role for you.",
-"quote": "Have deep, applied expertise in weapons systems and can translate complex technical evidence to make enforcement decisions",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says Anthropic sponsors visas, though not for every role and candidate.",
-"quote": "Visa sponsorship: We do sponsor visas!",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"e875f327a3f1:v2": {
-"project": {
-"pass": true,
-"note": "Building datasets, dashboards and AI agents and analysing funnels is the same kind of work as your projects.",
-"quote": "You will build trusted, reusable datasets, dashboards, and AI agents that teams rely on to monitor marketing and growth metrics",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It expects you to have already worked as a data scientist with marketing teams, which you have not.",
-"quote": "You've spent meaningful time as data scientist partnering with Marketing and Growth teams.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "2121d7f14c12:v2": {
 "project": {
 "pass": true,
@@ -1544,84 +1440,6 @@
 "pass": false,
 "note": "The posting calls this a mid-to-senior role and expects energy market expertise you do not have.",
 "quote": "This is a mid-to-senior role that combines quantitative analysis, software engineering, and energy market expertise.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"196d46f6f07d:v2": {
-"project": {
-"pass": true,
-"note": "Dashboards, dbt data models, AI agents and product deep dives match your analytics and AI projects well.",
-"quote": "building and maintaining dashboards, AI agents, self-serve skills, and reference docs that teams use to answer their own questions",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 2+ years of full-time experience in a data role, which you do not have.",
-"quote": "2+ years of full-time experience in a data-driven role where you've balanced the needs of multiple stakeholders",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting does not rule out or promise sponsorship; it only invites you to ask about immigration.",
-"quote": "If you have questions about immigration, reach out to us at recruiting@ello.com.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"0ea61b3dfb85:v2": {
-"project": {
-"pass": true,
-"note": "Building SQL queries, analysing trends and building statistical and ML models matches your projects.",
-"quote": "Acquire data by building the necessary SQL / ETL queries.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It is a level II role that requires a master's plus one year of experience as a data scientist.",
-"quote": "one year of experience in the job offered or a related occupation",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"001378892c5f:v2": {
-"project": {
-"pass": false,
-"note": "This is mainly month-end accounting work such as journal entries, accruals and reconciliations, not analytics or AI work.",
-"quote": "Own the full month‑end compensation accounting process, including journal entries, accrual maintenance, corridor/scenario analysis and true‑ups.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 2-3 years of accounting or FP&A experience at a financial firm, which you do not have.",
-"quote": "2–3 years of accounting, financial reporting or FP&A experience in a broker‑dealer, investment bank or asset management environment.",
 "quote_ok": true
 },
 "sponsor": {
@@ -2667,32 +2485,6 @@
 "sponsor": {
 "pass": true,
 "note": "The posting does not mention visas, citizenship or clearance, and the job is in the US, so nothing blocks you on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"e05f52de713e:v2": {
-"project": {
-"pass": true,
-"note": "You would build dashboards and write SQL for school districts, which matches your dashboard and SQL projects.",
-"quote": "Design and develop customized metrics and dashboards.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for 4 or more years as a data analyst or similar.",
-"quote": "+4 years of experience as a data analyst, data engineer, or similar role.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
 "quote": "",
 "quote_ok": null,
 "no_sponsorship": false,
