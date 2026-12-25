@@ -1,6 +1,70 @@
 {
- "found": "2026-12-24",
+ "found": "2026-12-25",
  "jobs": [
+  {
+   "company": "GlobalFoundries",
+   "what_they_do": "Semiconductor manufacturer; this role is in its supply chain transformation group",
+   "title": "Analyst, Data Systems and Automation (2027 New College Graduate)",
+   "location": "Austin, TX (on site)",
+   "url": "https://www.linkedin.com/jobs/view/4505226267",
+   "posted": "2026-12-24",
+   "years": "0 (new college graduate role; internships and academic projects count)",
+   "pay": "$57,800 - $97,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "light (Copilot Studio, Power Platform, Power Automate; low-code)",
+   "why_fit": "A new-college-graduate role where you design, build, test and deploy AI agents, MCP servers, connectors and automated workflows with Microsoft Copilot Studio and Power Automate, then run demos, training and adoption. It lists Business Analytics among the accepted degrees and says internships and academic projects count toward its one to two years, so Omni is directly relevant. It is a chip company, like your Qualcomm capstone, with 33 H-1B approvals on record.",
+   "caution": "The wording is 'graduating with a Bachelor's degree', so confirm that a master's graduate finishing in December 2026 is eligible for this intake. It asks for one to two years of relevant experience, counting internships and projects. The tools are Microsoft's (Copilot Studio, Power Platform) plus links to SAP and Power BI, which you have not used. Chip makers sometimes limit roles under export rules; the posting does not say, and it does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "AI agents, MCP servers and connectors, automated workflows, requirements and test plans, and training and adoption sessions.",
+   "h1b_n": 33,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building, testing and deploying AI agents and automations, like Omni"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Title says '2027 New College Graduate'; internships and academic projects count as experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "33 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Celonis",
+   "what_they_do": "Process-mining software company whose platform maps how work flows through a business so AI can act on it",
+   "title": "Associate AI Solution Consultant (Orbit Program)",
+   "location": "Raleigh-Durham area, NC (hybrid)",
+   "url": "https://www.linkedin.com/jobs/view/4497341975",
+   "posted": "2026-12-25",
+   "years": "0 (extensive internship experience or 0-1 years)",
+   "pay": "",
+   "sponsorship": "says no sponsorship",
+   "coding": "light (SQL and Celonis's own query language)",
+   "why_fit": "A 12-month graduate program starting February 2027, right after your OPT begins. It asks for a business or data analytics degree, internship experience or 0-1 years, and hands-on SQL or Tableau. You would prototype AI solutions for customers, including LLM-based ones, and build data models and analyses in SQL on the Celonis platform.",
+   "caution": "The posting says visa sponsorship is not offered, so you could work there on OPT but would need another route to an H-1B later; raise it early. This is a pre-sales role: you support the sales team with demos, proof-of-concept projects and value presentations to senior executives, and learn objection handling and value selling, so it is less building than your projects. A GPA of 3.6 or higher is listed as a bonus. No pay is listed.",
+   "verified": true,
+   "what_you_build": "Prototype AI and analytics solutions on the Celonis platform, SQL data models, proof-of-concept projects and customer demos.",
+   "h1b_n": 4,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Prototyping AI and LLM solutions for customers in SQL; mostly pre-sales demos and presentations"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Extensive internship experience or 0-1 years of full-time work experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'Visa sponsorship is not offered for this role.' No citizenship requirement"
+    }
+   }
+  },
   {
    "company": "Cleveland Construction, Inc.",
    "what_they_do": "Commercial general contractor based near Cleveland, Ohio",
