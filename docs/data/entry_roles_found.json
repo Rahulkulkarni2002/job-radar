@@ -1,6 +1,165 @@
 {
- "found": "2026-12-24",
+ "found": "2026-12-25",
  "jobs": [
+  {
+   "company": "Voya Investment Management",
+   "what_they_do": "Asset manager that runs fixed income, equity and other portfolios for institutions and retirement plans",
+   "title": "IM Entry Level Analyst Program: Associate Analyst, Investment Analytics, Fixed Income",
+   "location": "Atlanta, GA",
+   "url": "https://www.linkedin.com/jobs/view/4498274191",
+   "posted": "2026-12-25",
+   "years": "0 (entry-level analyst program starting July 2027)",
+   "pay": "$75,000-$90,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Advanced Excel required; SQL, Python, AI tools and/or Power BI preferred",
+   "why_fit": "An entry-level analyst program that asks for a December 2026 or spring/summer 2027 graduation, which matches your timing. You would look after daily investment analytics data, chase down data quality problems and produce recurring and ad hoc reports, which is the same kind of work as your SQL reporting and financial analysis projects. SQL and Python are listed as preferred skills and you have both.",
+   "caution": "The posting asks for people graduating with an undergraduate (bachelor's) degree, so confirm that a master's graduate is eligible before spending time on it. The program starts in July 2027, about six months after your OPT begins. It is fixed income investment data, which you have not worked with, and it is in the Atlanta office about 3 days a week. The posting does not mention sponsorship; Voya Services has 15 H-1B approvals on record but Voya Investment Management itself has only 1.",
+   "verified": true,
+   "what_you_build": "Daily fixed income analytics reports, root cause checks on data quality issues, and answers to data requests from traders and portfolio managers.",
+   "h1b_n": 15,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Recurring and ad hoc analytics reporting with data quality checks, like the Bank Financial Ratio Analysis"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says it is part of the 'Entry Level Analyst Program' for entry-level employees"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "Voya Services has 15 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Dauch (American Axle & Manufacturing)",
+   "what_they_do": "Detroit auto supplier that makes driveline and metal-formed parts for carmakers",
+   "title": "Financial Analyst",
+   "location": "Detroit, MI",
+   "url": "https://www.linkedin.com/jobs/view/4497309674",
+   "posted": "2026-12-25",
+   "years": "0-3+",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel (VBA, Power Query) and Python or R are preferred, not required",
+   "why_fit": "The posting asks for 0-3+ years and accepts a degree in quantitative analytics or data science. You would help build budgets and forecasts for direct material spend, track supplier financial health and report purchasing performance against budget, which is close to your Qualcomm spend forecasting capstone and your bank financial ratio project. Python is a listed plus, and they want someone who replaces manual steps with automated ones.",
+   "caution": "This is a corporate finance seat, so expect Sarbanes-Oxley testing, purchase order price updates and discounted cash flow comparisons alongside the analysis. No pay is listed and it is at the Detroit headquarters. The posting does not mention sponsorship; American Axle has 14 H-1B approvals on record.",
+   "verified": true,
+   "what_you_build": "Material budget and forecast inputs, supplier financial risk assessments, and a scorecard of purchasing performance against budget.",
+   "h1b_n": 14,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Budget and forecast work on material spend plus supplier financial analysis, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0-3+ years of relevant professional experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "American Axle & Manufacturing has 14 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Westlake Financial (Westlake Capital Finance)",
+   "what_they_do": "Auto finance company; this team makes commercial real estate loans, mostly to car dealerships",
+   "title": "Commercial Real Estate Analyst",
+   "location": "Los Angeles, CA",
+   "url": "https://www.linkedin.com/jobs/view/4504938444",
+   "posted": "2026-12-24",
+   "years": "0-2",
+   "pay": "$65,000-$75,000 plus bonus",
+   "sponsorship": "not stated",
+   "coding": "Excel, Word, PowerPoint",
+   "why_fit": "The posting asks for zero to two years of experience and a finance, economics or business degree. You would analyze borrower financial statements and calculate credit ratios such as debt service coverage and loan-to-value, which is the same kind of work as your Bank Financial Ratio Analysis on SEC filings. It is in Los Angeles and your receivables background is relevant to the lending side.",
+   "caution": "This is credit underwriting, not data analysis: no SQL or Python, and a lot of reading appraisals, title reports and loan documents. It is fully on-site. Commercial real estate or lending internship experience is preferred and you do not have it. The posting does not mention sponsorship and only 5 H-1B approvals are on record for Westlake, so ask early.",
+   "verified": true,
+   "what_you_build": "Financial statement spreads, credit ratio calculations and credit memos for commercial real estate loans.",
+   "h1b_n": 5,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial statement and ratio analysis of companies, like the Bank Financial Ratio Analysis"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for 'Zero to two years of professional experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and only 5 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Express (PHOENIX Retail)",
+   "what_they_do": "Clothing retailer that runs the Express and Bonobos brands, with over 400 stores",
+   "title": "Financial Analyst I",
+   "location": "Columbus, OH",
+   "url": "https://www.linkedin.com/jobs/view/4496977585",
+   "posted": "2026-12-24",
+   "years": "0-2",
+   "pay": "",
+   "sponsorship": "says no sponsorship",
+   "coding": "Advanced Excel",
+   "why_fit": "The posting asks for 0-2 years of financial analysis experience. You would prepare business reporting, run profitability and expense analysis, and help build forecasts and budgets, including statistically based analysis of how initiatives affect sales and profit. That is the same kind of work as your Qualcomm spend forecasting capstone and your retail sales dashboard.",
+   "caution": "The posting says PHOENIX does not sponsor applicants for work visas for this position, so you could work here on OPT but should not count on an H-1B later. The required degree is finance, accounting, mathematics or economics, so check that business analytics is accepted. No pay is listed and it is at the Columbus headquarters.",
+   "verified": true,
+   "what_you_build": "Business and profitability reports, expense analyses, and inputs to monthly forecasts, budgets and long-range plans.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasts, budgets and profitability reporting for a retailer, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0-2 years of financial analysis experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'PHOENIX does not sponsor applicants for work visas (e.g., H-1B or TN status) for this position'"
+    }
+   }
+  },
+  {
+   "company": "Warner Music Group",
+   "what_they_do": "Major record company; this team prepares profit-share and distribution statements for artists and labels",
+   "title": "Financial Analyst",
+   "location": "New York, NY (team is remote)",
+   "url": "https://www.linkedin.com/jobs/view/4496763591",
+   "posted": "2026-12-23",
+   "years": "0-2 (internships count)",
+   "pay": "$26.00-$28.00 per hour",
+   "sponsorship": "not stated",
+   "coding": "Advanced Excel with large data sets; SAP familiarity is a plus, not required",
+   "why_fit": "The posting asks for 0-2 years including internships and says you do not need music industry experience. You would prepare and reconcile profit-share statements, investigate variances and pull and transform large sets of transaction data, which is close to your two years of invoicing and receivables work and your financial analysis project. The team is fully remote.",
+   "caution": "This is closer to accounting than analytics: general ledger reconciliation, payments coding and statement preparation, with an accounting or finance degree preferred. Pay is hourly at $26 to $28, which is about $54,000 to $58,000 a year. SAP familiarity is listed as a plus and you do not have it. The posting does not mention sponsorship and only 1 H-1B approval is on record, so ask early.",
+   "verified": true,
+   "what_you_build": "Artist and label profit-share statements, reconciliations, variance explanations and operational reports from transaction data.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial analysis and reconciliation of large transaction data, like the Bank Financial Ratio Analysis"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0-2 years in finance, accounting, or audit (including relevant internships)'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and only 1 H-1B approval on record. Ask early"
+    }
+   }
+  },
   {
    "company": "TikTok",
    "what_they_do": "Short-video platform; this team runs warehouses and delivery for TikTok Shop",
