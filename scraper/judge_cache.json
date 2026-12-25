@@ -2546,5 +2546,239 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"8e0410421e38:v2": {
+"project": {
+"pass": true,
+"note": "You would analyse experiments and build retention metrics with SQL and Python, which is close to your churn and analytics projects, though it is econometrics-heavy.",
+"quote": "Develop metrics and leading indicators that connect membership to rider retention and lifetime value.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 4 or more years of professional experience with a master's degree.",
+"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"c5caaaa36382:v2": {
+"project": {
+"pass": false,
+"note": "Despite the analyst title, this is hardware and system architecture work for chips, which is not analysis or AI tool building.",
+"quote": "multi-tier memory and storage solution architectures designed to meet the rapidly scaling memory and storage demands of XPU",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The title says early career and no years are asked, though it wants a PhD or master's in computer or electrical engineering.",
+"quote": "Accelerated Computing Solutions Analyst – Early Career",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "It does not require citizenship, but you must be eligible to access export-controlled information, and non-citizens may need an export licence review before starting.",
+"quote": "applicants must be eligible to access export-controlled information as defined under applicable law",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"4ecbf87f29aa:v2": {
+"project": {
+"pass": true,
+"note": "You would build dashboards and campaign performance reports, which is the same kind of work as your Tableau dashboard project.",
+"quote": "Assist in building, maintaining, and updating dashboards to support business and campaign reporting",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The posting calls it a junior role for early-career professionals and asks for no years.",
+"quote": "The Digital Analytics Associate is a junior role ideal for someone passionate about data",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"b9a9e094935f:v2": {
+"project": {
+"pass": true,
+"note": "You would analyse large data sets, build dashboards and reports and help with data pipelines, which matches your analytics projects, though Power BI is preferred.",
+"quote": "build dashboards and reporting as needed",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is an associate role that accepts internship or academic experience, so your master's projects count.",
+"quote": "Internship and/or academic experience involving analysis of large volumes of data, with hands-on experience using analytical tools.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"3ff2c623a5d7:v2": {
+"project": {
+"pass": true,
+"note": "You would build and maintain dashboards and reports and help with AI tool adoption, which is the same kind of work as your projects, though it leans on Power BI, which you lack.",
+"quote": "learns to build and maintain reports, dashboards, and data models",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The posting calls this an entry-level role and asks for no years of experience.",
+"quote": "The Business Intelligence Associate is an entry-level role focused on developing core business intelligence skills",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"24f053fb7a0f:v2": {
+"project": {
+"pass": true,
+"note": "Despite the marketing title, the daily work is market sizing, benchmarking, pricing analysis and product forecasting, which is close to your forecasting and analysis projects.",
+"quote": "Owns collection and use of market sizing and segmentation data in the BU strategy and marketing process.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "This is a new college grad role for master's graduates and asks for no years of experience.",
+"quote": "Employee Type: New College Grad",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"5f2e04ca33b5:v2": {
+"project": {
+"pass": true,
+"note": "You would analyse data and help build reports in SQL, which matches your analytics work.",
+"quote": "Assist in the design and development of reports using SQL, Cognos, SSRS and EPIC.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is a level 1 analyst role described as beginner level, with no years of experience required.",
+"quote": "This position will serve as a beginner subject matter expert on Endeavor’s data and reporting systems.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"79d56ffb8d5d:v2": {
+"project": {
+"pass": true,
+"note": "You would build Tableau dashboards, run reports and ad hoc analyses and help build AI workflow agents, which matches your projects well.",
+"quote": "executing recurring reports on schedule; and conducting ad hoc data analyses",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for 0 to 2 years, and capstone projects and internships are strongly considered.",
+"quote": "0–2 years of experience in business analytics, operations analysis, dashboard development, or reporting",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"64816e341611:v2": {
+"project": {
+"pass": false,
+"note": "The core of the job is calculating and processing sales commissions each month, which is finance operations rather than analysis or AI tool work.",
+"quote": "Own monthly commissions calculations and processing across our GTM org",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 1+ years in finance, sales operations or commissions roles.",
+"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
