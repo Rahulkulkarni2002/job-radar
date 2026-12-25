@@ -2546,5 +2546,109 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"4e4cd0633571:v2": {
+"project": {
+"pass": false,
+"note": "This is machine learning research on video and audio signals with PyTorch, which is deep learning work you have not done.",
+"quote": "Develop models that interpret non-verbal signals such as attention, emotion, and engagement, and quantify uncertainty.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires at least 3 years of industry experience, so it is not open to a new graduate.",
+"quote": "At least 3 years of industry experience as a Data Scientist or ML Scientist.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"2943ec3719d1:v2": {
+"project": {
+"pass": true,
+"note": "Retention and lifetime value analysis is the same kind of work as your churn prediction and segmentation projects.",
+"quote": "Develop metrics and leading indicators that connect membership to rider retention and lifetime value.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 4+ years of experience for a master's graduate, so it is not entry level.",
+"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"bf6c035a2267:v2": {
+"project": {
+"pass": false,
+"note": "The work is calculating and processing sales commissions, which is not the kind of analysis your projects show.",
+"quote": "Own monthly commissions calculations and processing across our GTM org",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 1+ years of experience in a similar role, so it is not open to someone with none.",
+"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"89510dd8a779:v2": {
+"project": {
+"pass": true,
+"note": "Writing SQL to pull and reconcile data for reporting is the same kind of work as your SQL dashboard project.",
+"quote": "Write and troubleshoot SQL queries to pull, validate, and reconcile data across multiple sources",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 3+ years of analytical experience, so it is not entry level.",
+"quote": "3+ years of analytical experience, ideally in digital media or advertising",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
