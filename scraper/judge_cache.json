@@ -1559,32 +1559,6 @@
 "model": "claude",
 "v": "v2"
 },
-"8375dd4c9ae2:v2": {
-"project": {
-"pass": true,
-"note": "You would analyze production data, build machine learning applications and KPI dashboards, which matches your projects.",
-"quote": "Entwicklung automatisierter Datenanalysen und KPI-Dashboards",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It expects you to run smart manufacturing projects on your own and to have very good German, and it does not say it is entry level.",
-"quote": "Eigenständige Umsetzung von Smart Manufacturing-Projekten in Zusammenarbeit mit Produktion, Industrial Engineering und IT",
-"quote_ok": true
-},
-"sponsor": {
-"pass": false,
-"note": "The job is in Meerane, Germany, and OPT only lets you work in the United States.",
-"quote": "Meerane, DE",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "b2767ee49cc4:v2": {
 "project": {
 "pass": true,
