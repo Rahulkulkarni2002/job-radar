@@ -2390,5 +2390,291 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"8e0410421e38:v2": {
+"project": {
+"pass": true,
+"note": "Retention and lifetime value analysis is the same kind of work as your churn prediction and segmentation projects.",
+"quote": "Develop metrics and leading indicators that connect membership to rider retention and lifetime value.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 4+ years of experience for a master's graduate, so it is not entry level.",
+"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"4a3f2e11e5f0:v2": {
+"project": {
+"pass": false,
+"note": "This is hardware and system architecture research for AI data centers, not the analysis or AI tool building your projects show.",
+"quote": "Lead system architectural design and implement proof-of-concept solutions for diverse workloads",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The title says early career, so it is open to new graduates.",
+"quote": "Accelerated Computing Solutions Analyst – Early Career",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting only says you may go through an export license review, which is not a citizenship requirement.",
+"quote": "applicants must be eligible to access export-controlled information as defined under applicable law",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"4ecbf87f29aa:v2": {
+"project": {
+"pass": true,
+"note": "Building and maintaining dashboards for reporting matches your Tableau sales dashboard project.",
+"quote": "Assist in building, maintaining, and updating dashboards to support business and campaign reporting",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The posting calls it a junior role, so it is open to someone starting out.",
+"quote": "The Digital Analytics Associate is a junior role ideal for someone passionate about data",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e05f52de713e:v2": {
+"project": {
+"pass": true,
+"note": "The work is data analysis, which is the same kind of work as your SQL projects.",
+"quote": "",
+"quote_ok": null
+},
+"entry": {
+"pass": false,
+"note": "It requires 4+ years of experience, so it is not entry level.",
+"quote": "+4 years of experience as a data analyst, data engineer, or similar role.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"15f3f6a81586:v2": {
+"project": {
+"pass": true,
+"note": "Building dashboards, metrics and data quality tools in SQL and Python is the same kind of work as your dashboard and pipeline projects.",
+"quote": "design and develop tools, techniques, metrics, and dashboards for insights and data visualization",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "The title is Sr. Data Analyst and it asks for at least 1 year of hands-on data experience, although a master's degree replaces the 2 years of analytics experience.",
+"quote": "At least 1 year of experience querying, analyzing and working with data languages and platforms",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says Capital One will consider sponsoring a work visa for this position.",
+"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"b9a9e094935f:v2": {
+"project": {
+"pass": true,
+"note": "Building dashboards and reporting on large data matches your SQL and Tableau projects.",
+"quote": "build dashboards and reporting as needed",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It accepts internship or academic experience, so it is open to new graduates.",
+"quote": "Internship and/or academic experience involving analysis of large volumes of data, with hands-on experience using analytical tools.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting only asks for US work authorization, which OPT gives you.",
+"quote": "This role requires U.S. work authorization.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"3ff2c623a5d7:v2": {
+"project": {
+"pass": true,
+"note": "Building reports, dashboards and data models is the same kind of work as your dashboard project.",
+"quote": "learns to build and maintain reports, dashboards, and data models",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The posting says it is an entry-level role.",
+"quote": "The Business Intelligence Associate is an entry-level role focused on developing core business intelligence skills",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"5f2e04ca33b5:v2": {
+"project": {
+"pass": true,
+"note": "Developing reports in SQL is the same kind of work as your SQL analysis projects.",
+"quote": "Assist in the design and development of reports using SQL, Cognos, SSRS and EPIC.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The posting describes a beginner-level analyst position.",
+"quote": "This position will serve as a beginner subject matter expert on Endeavor’s data and reporting systems.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"79d56ffb8d5d:v2": {
+"project": {
+"pass": true,
+"note": "Recurring reporting and ad hoc analysis is the same kind of work as your SQL and dashboard projects.",
+"quote": "executing recurring reports on schedule; and conducting ad hoc data analyses",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for 0-2 years, so it is open to new graduates.",
+"quote": "0–2 years of experience in business analytics, operations analysis, dashboard development, or reporting",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"ee7a6c242a98:v2": {
+"project": {
+"pass": true,
+"note": "Financial reporting and forecasting is the same kind of work as your spend forecasting and financial ratio projects.",
+"quote": "Prepares, interprets and analyses financial data, business metrics, and ad-hoc reports for global management.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It is a Financial Analyst II role that requires 2 years of experience, so it is not entry level.",
+"quote": "2 years of financial relevant experience.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"64816e341611:v2": {
+"project": {
+"pass": false,
+"note": "The work is calculating and processing sales commissions, which is not the kind of analysis your projects show.",
+"quote": "Own monthly commissions calculations and processing across our GTM org",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 1+ years of experience in a similar role, so it is not open to someone with none.",
+"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
