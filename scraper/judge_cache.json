@@ -1377,58 +1377,6 @@
 "model": "claude",
 "v": "v2"
 },
-"acb80f1beb41:v2": {
-"project": {
-"pass": true,
-"note": "The work is revenue reporting and variance analysis, which is analysis and reporting, though it leans on accounting accruals more than your projects do.",
-"quote": "Perform monthly variance analysis comparing budgeted, forecasted, and actual results, identifying key drivers and trends",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires three or more years working with revenue recognition and accruals, which you do not have.",
-"quote": "3+ years of relevant work experience with revenue recognition and accruals.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"f4084fa5f21f:v2": {
-"project": {
-"pass": true,
-"note": "Pulling and analysing claims data and building reports matches your data analysis projects.",
-"quote": "Analyzes claims and other data sources to identify early signs of trends or other issues related to medical care costs.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires at least 2 years of health care analytics experience, which you do not have.",
-"quote": "At least 2 years of health care analytics and/or medical economics experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "2121d7f14c12:v2": {
 "project": {
 "pass": true,
@@ -1555,32 +1503,6 @@
 "confirmed": true
 },
 "all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"b894e652f02d:v2": {
-"project": {
-"pass": true,
-"note": "The work is HR reporting, dashboards and data analysis, the same kind of work as your Tableau and analytics projects.",
-"quote": "Deliver recurring workforce and recruiting reporting that supports Global HR teams and business leaders.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for one year that can be internship or academic experience, so your master's work counts.",
-"quote": "One (1) year of professional, internship, or academic experience in data analytics, human resources, talent acquisition, business analytics or another related field.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visa sponsorship, and the job is in the US.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
@@ -2567,58 +2489,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"2943ec3719d1:v2": {
-"project": {
-"pass": true,
-"note": "Retention and lifetime value analysis is the same kind of work as your churn prediction and segmentation projects.",
-"quote": "Develop metrics and leading indicators that connect membership to rider retention and lifetime value.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 4+ years of experience for a master's graduate, so it is not entry level.",
-"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"bf6c035a2267:v2": {
-"project": {
-"pass": false,
-"note": "The work is calculating and processing sales commissions, which is not the kind of analysis your projects show.",
-"quote": "Own monthly commissions calculations and processing across our GTM org",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 1+ years of experience in a similar role, so it is not open to someone with none.",
-"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
 },
 "all_pass": false,
 "needs_review": [],
