@@ -1481,32 +1481,6 @@
 "model": "claude",
 "v": "v2"
 },
-"5934f17c6ca5:v2": {
-"project": {
-"pass": false,
-"note": "The core of this job is recruiting and closing candidate placements, with AI agent review on the side, which is not the kind of work in your projects.",
-"quote": "Guide candidates through final stages and help close successful placements.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires at least two years of recruiting or talent operations experience, which you do not have.",
-"quote": "At least 2 years of experience in talent operations, recruiting, or sourcing at early-stage technology startups.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says visa sponsorship is available and the job is in San Francisco.",
-"quote": "Health insurance and visa sponsorship are available.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "d8b438b63491:v2": {
 "project": {
 "pass": true,
@@ -2417,58 +2391,6 @@
 "model": "claude",
 "v": "v2"
 },
-"4a3f2e11e5f0:v2": {
-"project": {
-"pass": false,
-"note": "This is hardware and system architecture research for AI data centers, not the analysis or AI tool building your projects show.",
-"quote": "Lead system architectural design and implement proof-of-concept solutions for diverse workloads",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The title says early career, so it is open to new graduates.",
-"quote": "Accelerated Computing Solutions Analyst – Early Career",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting only says you may go through an export license review, which is not a citizenship requirement.",
-"quote": "applicants must be eligible to access export-controlled information as defined under applicable law",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"4ecbf87f29aa:v2": {
-"project": {
-"pass": true,
-"note": "Building and maintaining dashboards for reporting matches your Tableau sales dashboard project.",
-"quote": "Assist in building, maintaining, and updating dashboards to support business and campaign reporting",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The posting calls it a junior role, so it is open to someone starting out.",
-"quote": "The Digital Analytics Associate is a junior role ideal for someone passionate about data",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "e05f52de713e:v2": {
 "project": {
 "pass": true,
@@ -2517,110 +2439,6 @@
 "confirmed": true
 },
 "all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"b9a9e094935f:v2": {
-"project": {
-"pass": true,
-"note": "Building dashboards and reporting on large data matches your SQL and Tableau projects.",
-"quote": "build dashboards and reporting as needed",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It accepts internship or academic experience, so it is open to new graduates.",
-"quote": "Internship and/or academic experience involving analysis of large volumes of data, with hands-on experience using analytical tools.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting only asks for US work authorization, which OPT gives you.",
-"quote": "This role requires U.S. work authorization.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"3ff2c623a5d7:v2": {
-"project": {
-"pass": true,
-"note": "Building reports, dashboards and data models is the same kind of work as your dashboard project.",
-"quote": "learns to build and maintain reports, dashboards, and data models",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The posting says it is an entry-level role.",
-"quote": "The Business Intelligence Associate is an entry-level role focused on developing core business intelligence skills",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"5f2e04ca33b5:v2": {
-"project": {
-"pass": true,
-"note": "Developing reports in SQL is the same kind of work as your SQL analysis projects.",
-"quote": "Assist in the design and development of reports using SQL, Cognos, SSRS and EPIC.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The posting describes a beginner-level analyst position.",
-"quote": "This position will serve as a beginner subject matter expert on Endeavor’s data and reporting systems.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"79d56ffb8d5d:v2": {
-"project": {
-"pass": true,
-"note": "Recurring reporting and ad hoc analysis is the same kind of work as your SQL and dashboard projects.",
-"quote": "executing recurring reports on schedule; and conducting ad hoc data analyses",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for 0-2 years, so it is open to new graduates.",
-"quote": "0–2 years of experience in business analytics, operations analysis, dashboard development, or reporting",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
