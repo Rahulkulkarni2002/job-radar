@@ -2391,32 +2391,6 @@
 "model": "claude",
 "v": "v2"
 },
-"e05f52de713e:v2": {
-"project": {
-"pass": true,
-"note": "The work is data analysis, which is the same kind of work as your SQL projects.",
-"quote": "",
-"quote_ok": null
-},
-"entry": {
-"pass": false,
-"note": "It requires 4+ years of experience, so it is not entry level.",
-"quote": "+4 years of experience as a data analyst, data engineer, or similar role.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "15f3f6a81586:v2": {
 "project": {
 "pass": true,
