@@ -1,6 +1,133 @@
 {
- "found": "2026-12-25",
+ "found": "2026-12-26",
  "jobs": [
+  {
+   "company": "Affirm",
+   "what_they_do": "Buy-now-pay-later lender that lets shoppers pay for purchases over time",
+   "title": "Analyst, Early Career (Full Stack)",
+   "location": "San Francisco, CA or New York, NY (hybrid, 3 days a week)",
+   "url": "https://www.linkedin.com/jobs/view/4481199551",
+   "posted": "2026-12-25",
+   "years": "0 (early career program)",
+   "pay": "$115,000",
+   "sponsorship": "says no sponsorship",
+   "coding": "SQL, Python",
+   "why_fit": "An early career analyst program in Risk & Analytics for people finishing a bachelor's degree or higher by August 2027, which covers your December 2026 master's. You would write SQL and Python to build reporting, track portfolio and user behavior metrics and support risk and growth decisions, which is the same kind of work as your churn prediction and segmentation projects. They also want you to use AI tools such as Claude Code in daily work, which you already do.",
+   "caution": "The posting says visa sponsorship is not available for this position, so you could work here on OPT but should not count on an H-1B later, even though Affirm has 40 approvals on record. It says 'currently pursuing' a degree, so confirm a December 2026 graduate is still eligible. You do not pick your team; placement could be fraud, card, servicing or international. Consumer lending knowledge is valued and you do not have it.",
+   "verified": true,
+   "what_you_build": "SQL and Python reporting, portfolio health monitoring and analyses that guide approval, fraud or growth strategy.",
+   "h1b_n": 40,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL and Python analysis of customer behavior and risk, like the Customer Churn Prediction project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting is for 'Early Career Analyst roles' in Affirm's Early Career Program"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'visa sponsorship is not available for this position'"
+    }
+   }
+  },
+  {
+   "company": "Tektronix",
+   "what_they_do": "Maker of oscilloscopes and other electronic test and measurement equipment",
+   "title": "FP&A Analyst",
+   "location": "Beaverton, OR",
+   "url": "https://www.linkedin.com/jobs/view/4489628471",
+   "posted": "2026-12-24",
+   "years": "0 (prior experience preferred but not required)",
+   "pay": "$48,800-$90,600",
+   "sponsorship": "unknown",
+   "coding": "Excel and financial modeling; Power BI or Power Query is a plus",
+   "why_fit": "The posting says prior finance experience is preferred but not required and that internship or academic experience will be considered. You would support forecasting, planning and monthly reporting, explain variances and build financial models, which is the same kind of work as your Qualcomm spend forecasting capstone. A business or quantitative degree is accepted.",
+   "caution": "This is a finance seat with monthly close support, and knowledge of financial statements and GAAP is preferred. The pay range is wide and starts at $48,800, so ask where a new graduate lands. The posting does not mention sponsorship and only 2 H-1B approvals are on record for Tektronix, so ask early.",
+   "verified": true,
+   "what_you_build": "Forecasts, variance analyses, recurring financial reports and models for business cases.",
+   "h1b_n": 2,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting, planning and variance reporting, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says prior experience 'is preferred, but not required' and internship or academic experience counts"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and only 2 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "ICU Medical",
+   "what_they_do": "Medical device company that makes IV pumps, IV sets and infusion software for hospitals",
+   "title": "Analyst, Finance Development Program Rotation",
+   "location": "Lake Forest, IL or Dublin, OH (hybrid)",
+   "url": "https://www.linkedin.com/jobs/view/4489912227",
+   "posted": "2026-12-25",
+   "years": "0 (rotational program for recent graduates)",
+   "pay": "$58,000-$72,000",
+   "sponsorship": "unknown",
+   "coding": "Excel; interest in data, visualization, automation and AI tools",
+   "why_fit": "A 24-month rotational program the posting says is designed for recent college graduates, and a data analytics degree is one of the accepted fields. In each rotation you would build or improve financial analyses, dashboards, models, automation or AI-enabled solutions, which matches your dashboard and forecasting projects and your AI project work. Academic project experience is listed as acceptable.",
+   "caution": "You rotate across finance teams, so some rotations will be day-to-day finance operations and not analytics. You must meet the program's location, travel or relocation requirements, and it mentions a possible international rotation that depends on immigration eligibility. The posting does not mention sponsorship and ICU Medical has 9 H-1B approvals on record, just under the 10 needed to count as confirmed, so ask early.",
+   "verified": true,
+   "what_you_build": "Financial analyses, dashboards, models and automation or AI-enabled process improvements, handed over to each host team.",
+   "h1b_n": 9,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building financial analyses, dashboards and models, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says the program 'is designed for recent college graduates'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; 9 H-1B approvals on record, under the 10 needed. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Star Mountain Capital",
+   "what_they_do": "Private investment firm that lends to and invests in small and mid-sized US businesses",
+   "title": "Analyst, Business Operations & Intelligence",
+   "location": "Tampa, FL",
+   "url": "https://www.linkedin.com/jobs/view/4471917629",
+   "posted": "2026-12-25",
+   "years": "1-3 or internships; recent graduates encouraged",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "SQL required; Python a strong plus; Excel; Power BI or similar is a plus",
+   "why_fit": "The posting asks for a data analytics background with SQL and says recent graduates with strong technical data credentials are encouraged to apply. You would keep the firm's CRM and ERP data accurate, produce weekly reports and KPI dashboards, and automate recurring workflows with the firm's Claude tooling. That lines up with your SQL projects and your AI agent work, and your invoicing background helps with the invoice trackers.",
+   "caution": "The main duty is hands-on data upkeep in the CRM: creating, updating and de-duplicating records, so expect more data maintenance than analysis. The listed range is 1-3 years, with recent graduates as the exception. LinkedIn tags it Mid-Senior, no pay is listed, and it is in Tampa. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Clean CRM and ERP records, weekly pipeline reports and KPI dashboards, and automated data workflows using AI tools.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL data work with recurring reports and KPI dashboards, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'recent graduates with strong technical data credentials encouraged to apply'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
   {
    "company": "Voya Investment Management",
    "what_they_do": "Asset manager that runs fixed income, equity and other portfolios for institutions and retirement plans",
