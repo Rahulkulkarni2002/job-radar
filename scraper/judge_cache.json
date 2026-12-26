@@ -2494,5 +2494,31 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"f38b18799653:v2": {
+"project": {
+"pass": false,
+"note": "The work is curating and scheduling streaming content and promoting shows, which is content programming and marketing, not the data analysis your projects show.",
+"quote": "Build 24/7 schedules for owned-and-operated FAST Channels",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It asks for experience leading programming at a streaming service plus a year of SQL, Python or Looker, so it is not open to someone with no experience.",
+"quote": "Experience leading streaming service (AVOD/SVOD/FAST) with a focus on programming, merchandising, editorial, content strategy, and/or scheduling",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
