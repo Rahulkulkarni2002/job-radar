@@ -2261,32 +2261,6 @@
 "model": "claude",
 "v": "v2"
 },
-"8e0410421e38:v2": {
-"project": {
-"pass": true,
-"note": "Retention and lifetime value analysis is the same kind of work as your churn prediction and segmentation projects.",
-"quote": "Develop metrics and leading indicators that connect membership to rider retention and lifetime value.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 4+ years of experience for a master's graduate, so it is not entry level.",
-"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "15f3f6a81586:v2": {
 "project": {
 "pass": true,
