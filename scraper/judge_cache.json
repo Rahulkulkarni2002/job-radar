@@ -2338,31 +2338,5 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
-},
-"c020d2efa1e4:v2": {
-"project": {
-"pass": true,
-"note": "SQL analysis with Tableau dashboards and reporting is the same kind of work as your Retail Sales Dashboard and SQL projects.",
-"quote": "uses SQL, dashboards, and custom reporting to help Oscar understand performance, competitive dynamics, and affordability opportunities",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for 2+ years, although it says internships, research or substantial analytical projects can count instead, so it may still be worth a try.",
-"quote": "2+ years of experience in data analysis, business intelligence, or reporting",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
 }
 }
