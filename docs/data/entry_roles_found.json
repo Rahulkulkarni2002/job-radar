@@ -1,6 +1,132 @@
 {
- "found": "2026-12-26",
+ "found": "2026-12-27",
  "jobs": [
+  {
+   "company": "Morgan Stanley",
+   "what_they_do": "Global bank and wealth manager; this group advises institutions such as retirement plans on their investments",
+   "title": "Wealth Management - Fiduciary Consulting Group (FCG), Performance Analyst - Analyst / Associate",
+   "location": "Greenwood Village, CO",
+   "url": "https://www.linkedin.com/jobs/view/4489528743",
+   "posted": "2026-12-26",
+   "years": "0-5 (posting says entry level)",
+   "pay": "$57,000-$110,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel, PowerPoint; Bloomberg, eVestment or Morningstar Direct preferred",
+   "why_fit": "The posting calls this a full-time entry level Performance Analyst role, asks for 0-5 years and says candidates from any educational background are encouraged to apply. You would produce client investment performance reports, reconcile data with outside parties and benchmark fees and expenses, which is the same kind of reporting and financial analysis as your bank financial ratio project. Morgan Stanley has well over 200 H-1B approvals on record.",
+   "caution": "The work is investment performance reporting in Excel and PowerPoint, with no SQL or Python mentioned, and it is client-facing. They want a cover letter explaining your interest in investment consulting, and they expect progress toward the CFA. The role starts immediately, so check they will wait for your OPT start on Jan 28 2027. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Client investment performance reports, data reconciliations, fee and expense benchmarks, and asset class research.",
+   "h1b_n": 245,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Recurring performance reporting and financial benchmarking, like the Bank Financial Ratio Analysis"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'full-time entry level Performance Analyst' and '0-5 years'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "Morgan Stanley Services has 245 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Omnicom Precision Marketing (MRM)",
+   "what_they_do": "Marketing agency in the Omnicom group that runs customer relationship and digital campaigns for brands",
+   "title": "Data Analyst",
+   "location": "Salt Lake City, UT",
+   "url": "https://www.linkedin.com/jobs/view/4446411707",
+   "posted": "2026-12-27",
+   "years": "0-3",
+   "pay": "$66,300-$75,000",
+   "sponsorship": "unknown",
+   "coding": "Basic SQL and Python, Excel, Tableau or a similar tool, Google Analytics",
+   "why_fit": "The posting asks for 0-3 years and says you do not have to be an expert, only have a basic understanding and a willingness to learn. It wants basic SQL, basic Python, Excel and a visualization tool such as Tableau, all of which you have. You would run routine reporting, answer ad hoc analytics questions, build dashboards and help automate reports, which matches your Retail Sales Dashboard project.",
+   "caution": "It asks for knowledge of Google Tag Manager or Google Analytics, which you have not used, and the subject is marketing campaign and website performance. Omnicom requires at least three days a week in the office. The posting does not mention sponsorship and only a handful of H-1B approvals are on record for Omnicom agencies, so ask early.",
+   "verified": true,
+   "what_you_build": "Bi-weekly and quarterly campaign reports, Tableau dashboards, website analytics reports and automated reporting.",
+   "h1b_n": 2,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Routine reporting and custom Tableau dashboards with SQL, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0-3 years\u2019 professional experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and only 2 H-1B approvals on record for MRM. Ask early"
+    }
+   }
+  },
+  {
+   "company": "GFL Environmental",
+   "what_they_do": "Waste management and environmental services company operating in Canada and 18 US states",
+   "title": "Business Financial Analyst",
+   "location": "Traverse City or Grand Rapids, MI",
+   "url": "https://www.linkedin.com/jobs/view/4482412334",
+   "posted": "2026-12-26",
+   "years": "Entry-level to mid-level",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel and Google suite",
+   "why_fit": "The posting lists experience as entry-level to mid-level and accepts a business or related degree. You would analyze financial statements and budget variances, forecast performance and look for cost savings and revenue opportunities, which is the same kind of work as your Qualcomm spend forecasting capstone and your financial ratio project. Your two years of invoicing and receivables work is relevant background.",
+   "caution": "No pay is listed and the job is in northern Michigan. The posting is short and does not name any tools beyond Excel and Google suite, so expect spreadsheet work. It does not mention sponsorship and no H-1B record was found for GFL, so ask early.",
+   "verified": true,
+   "what_you_build": "Financial reports, budget variance analyses, forecasts and cost and revenue analyses for the Michigan service areas.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting, budgeting and variance analysis, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Experience: Entry-level to mid-level'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "SitusAMC",
+   "what_they_do": "Services firm that underwrites and reviews commercial real estate loans on behalf of lenders and investors",
+   "title": "Analyst",
+   "location": "Houston, TX",
+   "url": "https://www.linkedin.com/jobs/view/4400122524",
+   "posted": "2026-12-27",
+   "years": "0-2",
+   "pay": "$55,000-$65,000",
+   "sponsorship": "unknown",
+   "coding": "Excel and cash flow modeling; Argus preferred",
+   "why_fit": "The posting describes an entry level professional with 0-2 years of experience and prefers finance or business degrees. You would review and analyze property operating statements, rent rolls and tenant financial trends for loan underwriting, which is the same kind of work as your Bank Financial Ratio Analysis on company filings.",
+   "caution": "This is commercial real estate underwriting, not data analysis: no SQL or Python, a lot of reading leases and third-party reports, writing credit memo sections and phoning brokers for market data. Prior underwriting experience is strongly preferred and it expects an understanding of property types that you do not have. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Financial reviews of property statements and rent rolls, market research summaries and write-ups for credit memos.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial statement analysis for lending decisions, like the Bank Financial Ratio Analysis"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Entry level professional with 0-2 years' of experience"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
   {
    "company": "Affirm",
    "what_they_do": "Buy-now-pay-later lender that lets shoppers pay for purchases over time",
