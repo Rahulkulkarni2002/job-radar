@@ -2312,5 +2312,83 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"2943ec3719d1:v2": {
+"project": {
+"pass": true,
+"note": "Retention and lifetime value analysis is the same kind of work as your churn prediction and segmentation projects.",
+"quote": "Develop metrics and leading indicators that connect membership to rider retention and lifetime value.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 4+ years of experience for a master's graduate, so it is not entry level.",
+"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e05f52de713e:v2": {
+"project": {
+"pass": true,
+"note": "The work is data analysis, which is the same kind of work as your SQL projects.",
+"quote": "",
+"quote_ok": null
+},
+"entry": {
+"pass": false,
+"note": "It requires 4+ years of experience, so it is not entry level.",
+"quote": "+4 years of experience as a data analyst, data engineer, or similar role.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"c020d2efa1e4:v2": {
+"project": {
+"pass": true,
+"note": "SQL analysis with Tableau dashboards and reporting is the same kind of work as your Retail Sales Dashboard and SQL projects.",
+"quote": "uses SQL, dashboards, and custom reporting to help Oscar understand performance, competitive dynamics, and affordability opportunities",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It asks for 2+ years, although it says internships, research or substantial analytical projects can count instead, so it may still be worth a try.",
+"quote": "2+ years of experience in data analysis, business intelligence, or reporting",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
