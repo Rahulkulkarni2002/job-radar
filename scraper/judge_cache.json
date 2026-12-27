@@ -1091,58 +1091,6 @@
 "model": "claude",
 "v": "v2"
 },
-"71932c5f251c:v2": {
-"project": {
-"pass": true,
-"note": "You would set up, run and check AI workflows and maintain trackers and dashboards, which matches your AI evals and reporting projects.",
-"quote": "Run Claude-assisted workflows for hold reconciliation, first drafts, quality checks, and status reporting, and validate the output with sampling, test sets, and spot checks",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for typically 2-4 years of professional experience, so it is not entry level, although your two years as a business support analyst is the kind of experience it names.",
-"quote": "Typically 2-4 years of professional experience in an operations, administrative, data, analyst, or technical support role",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says the company sponsors visas, though not for every role and candidate, and the job is in the US.",
-"quote": "Visa sponsorship: We do sponsor visas!",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"6ed7ef8c677f:v2": {
-"project": {
-"pass": false,
-"note": "This is mainly technology and security risk controls work, with SQL reporting only as a supporting part, so it is not the kind of work in your projects.",
-"quote": "Advise stakeholders on defining risk-mitigating technology and security controls, guiding owners from control design through monitoring.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 3+ years in technology controls or security engineering, which you do not have.",
-"quote": "3+ years in Technology Controls, Security Engineering, or equivalent roles",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "df4ec29bc635:v2": {
 "project": {
 "pass": true,
@@ -1293,58 +1241,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"18e326be3344:v2": {
-"project": {
-"pass": true,
-"note": "The work mixes campaign data analysis with building and testing AI-assisted tools, and someone else owns the commercial deal.",
-"quote": "Test prototypes and AI-assisted workflows with sellers and BPO on live accounts.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It names no years but expects you to have already advised advertisers on campaigns, so it does not read as a junior role.",
-"quote": "advised advertisers directly on campaign performance",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"67d7909590ed:v2": {
-"project": {
-"pass": true,
-"note": "The work is SQL and AI-assisted analysis on Databricks with dashboards and evaluation test cases, which matches your projects well.",
-"quote": "analyze customer engagement programs using Databricks Genie, Claude, SQL, and qualitative research",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires at least two years of analysis experience, which you do not have.",
-"quote": "2-4+ years of experience in data, sales, financial, or marketing analysis",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The job is remote in the US and the posting says nothing about visas or citizenship, so you can work there on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
 },
 "all_pass": false,
 "needs_review": [],
@@ -2428,58 +2324,6 @@
 "pass": false,
 "note": "It is a Financial Analyst II role that requires 2 years of experience, so it is not entry level.",
 "quote": "2 years of financial relevant experience.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"64816e341611:v2": {
-"project": {
-"pass": false,
-"note": "The work is calculating and processing sales commissions, which is not the kind of analysis your projects show.",
-"quote": "Own monthly commissions calculations and processing across our GTM org",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 1+ years of experience in a similar role, so it is not open to someone with none.",
-"quote": "1+ years of experience in finance, sales operations, or commissions-related roles",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"f38b18799653:v2": {
-"project": {
-"pass": false,
-"note": "The work is curating and scheduling streaming content and promoting shows, which is content programming and marketing, not the data analysis your projects show.",
-"quote": "Build 24/7 schedules for owned-and-operated FAST Channels",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for experience leading programming at a streaming service plus a year of SQL, Python or Looker, so it is not open to someone with no experience.",
-"quote": "Experience leading streaming service (AVOD/SVOD/FAST) with a focus on programming, merchandising, editorial, content strategy, and/or scheduling",
 "quote_ok": true
 },
 "sponsor": {
