@@ -597,32 +597,6 @@
 "model": "claude",
 "v": "v2"
 },
-"e0af6a4ead18:v2": {
-"project": {
-"pass": true,
-"note": "You would do SQL and Python reporting, forecasting models and dashboards, which matches your projects.",
-"quote": "Develop and maintain automated reporting and analytical workflows using SQL, Python, and other analytical tools.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 1–2 years of analytics experience plus PBM or healthcare industry experience, which you do not have.",
-"quote": "1–2 years of experience in data analytics, business intelligence, finance analytics, or a related field.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so OPT works.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "c0bfc42b091c:v2": {
 "project": {
 "pass": true,
@@ -1949,58 +1923,6 @@
 "model": "claude",
 "v": "v2"
 },
-"c4b05f19c31c:v2": {
-"project": {
-"pass": false,
-"note": "Most of this job is running operations, hiring coordination, budgets and meeting cadence rather than the data analysis or AI tool work you have done.",
-"quote": "run the team’s operating cadence, including meeting agendas, decision logs and action tracking",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for 2–4 years in business operations or similar and calls itself mid-level, which you do not have.",
-"quote": "2–4 years in a business operations, chief of staff, project management, strategy or consulting role",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting does not mention visas, citizenship or clearance, and the job is in the US, so nothing blocks you on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"00b9cb24b639:v2": {
-"project": {
-"pass": true,
-"note": "You would build data pipelines, analyses and dashboards in Python and SQL, which matches your projects.",
-"quote": "you will build the data pipelines, analyses and dashboards that researchers, portfolio managers and leadership rely on",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 2–4 years in a data role within quantitative finance, which you do not have.",
-"quote": "2–4 years of experience in a data-focused role within quantitative finance",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting does not mention visas, citizenship or clearance, and it can be based in New York, so nothing blocks you on OPT.",
-"quote": "The role is based in New York or London",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "d9bb2189f346:v2": {
 "project": {
 "pass": true,
@@ -2229,32 +2151,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"d3afe241bfd6:v2": {
-"project": {
-"pass": false,
-"note": "You would review AI agent outputs, but the job is mainly recruiting and closing placements, which is not the kind of work your projects show.",
-"quote": "Manage high-stakes candidate conversations, including objections, compensation discussions, and offer negotiations.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires at least 2 years of recruiting experience, so it is not entry level.",
-"quote": "At least 2 years of experience in talent operations, recruiting, or sourcing at early-stage technology startups.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says visa sponsorship is available.",
-"quote": "Health insurance and visa sponsorship are available.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
 },
 "all_pass": false,
 "needs_review": [],
