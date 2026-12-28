@@ -2182,5 +2182,135 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"f9101f33a37f:v2": {
+"project": {
+"pass": true,
+"note": "Cleaning and analyzing claims data in SQL and Python is the same kind of work as your SQL and pandas projects, though it also asks for R, which you do not know.",
+"quote": "Create custom code in SQL, R, and Python for improved or entirely new functionality in support of ad hoc requests",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for only 3+ months of data analysis experience, so it is open to a new graduate.",
+"quote": "3+ months of proven experience in data analysis, such as financial analysis, actuarial services, accounting, pricing & underwriting",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e6cec3944969:v2": {
+"project": {
+"pass": false,
+"note": "The work is manually auditing airline crew pay against union contract rules, which is not the kind of analysis your projects show.",
+"quote": "These exports are used to conduct manual audits that help identify discrepancies caused by both system automation and manual process errors across departments.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires at least 2 years of crew pay or 4 years of auditing experience, so it is not entry level.",
+"quote": "Minimum two (2) years of experience working in Crew Scheduling, Crew Pay, or other Crew related field",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says visa sponsorship is not available, which does not block you on OPT but means no H-1B later.",
+"quote": "Visa Sponsorship Available",
+"quote_ok": true,
+"no_sponsorship": true,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"fd93bee65ab6:v2": {
+"project": {
+"pass": true,
+"note": "Financial reporting, variance analysis and dashboards are the same kind of work as your forecasting and dashboard projects.",
+"quote": "Produces and distributes daily, weekly, and monthly productivity and financial reports, including variance analyses to support decision-making.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It is a Financial Analyst II role that requires 2-4 years of experience, so it is not entry level.",
+"quote": "2-4 years experience as an accountant, or similar role required",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"4e41442271f7:v2": {
+"project": {
+"pass": true,
+"note": "Analyzing customer activity and revenue trends is the same kind of work as your churn and segmentation projects.",
+"quote": "analyzing player activity, revenue trends, and key performance indicators to identify opportunities to optimize gaming operations",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It is a senior analyst role that asks for 2+ years of professional work, so it is not entry level.",
+"quote": "Senior Data Analyst, Gaming Analytics - Corporate (Las Vegas)",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"c020d2efa1e4:v2": {
+"project": {
+"pass": true,
+"note": "SQL analysis with Tableau dashboards and reporting is the same kind of work as your Retail Sales Dashboard and SQL projects.",
+"quote": "uses SQL, dashboards, and custom reporting to help Oscar understand performance, competitive dynamics, and affordability opportunities",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It asks for 2+ years, although it says internships, research or substantial analytical projects can count instead, so it may still be worth a try.",
+"quote": "2+ years of experience in data analysis, business intelligence, or reporting",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
