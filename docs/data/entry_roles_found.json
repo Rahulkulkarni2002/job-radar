@@ -1,6 +1,101 @@
 {
- "found": "2026-12-27",
+ "found": "2026-12-28",
  "jobs": [
+  {
+   "company": "GM Financial",
+   "what_they_do": "General Motors' finance arm, which funds car loans and leases for buyers and dealers",
+   "title": "Risk Analyst - Portfolio Forecasting",
+   "location": "Fort Worth, TX",
+   "url": "https://www.linkedin.com/jobs/view/4489044480",
+   "posted": "2026-12-26",
+   "years": "0-2",
+   "pay": "",
+   "sponsorship": "says no sponsorship",
+   "coding": "Advanced Excel; SQL or SAS for data mining; AI tools such as Microsoft Copilot",
+   "why_fit": "The posting asks for 0-2 years of experience and prefers a master's degree in business analytics, which is your degree. You would help build and maintain loan portfolio forecasting models and report on delinquency and loss trends, which is the same kind of work as your Qualcomm spend forecasting capstone. It wants coding in SAS or SQL, and you have SQL.",
+   "caution": "The posting says GM Financial cannot consider candidates who require visa sponsorship for this position, so you could work here on OPT but should not count on an H-1B later, even though the company has 45 approvals on record. Much of the modeling is in complex Excel workbooks, SAS is named first as the preferred coding tool, and consumer lending experience is preferred. No pay is listed.",
+   "verified": true,
+   "what_you_build": "Portfolio forecasting models and reports on delinquency, loss and other drivers of loan portfolio performance.",
+   "h1b_n": 45,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building and maintaining forecasting models, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0\u20132 years of experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'unable to consider candidates who require visa sponsorship for this position'"
+    }
+   }
+  },
+  {
+   "company": "Involved Media (AMS)",
+   "what_they_do": "Media agency that plans and buys advertising for brands and measures how campaigns perform",
+   "title": "Data Science Associate",
+   "location": "New York, NY (hybrid)",
+   "url": "https://www.linkedin.com/jobs/view/4481933503",
+   "posted": "2026-12-28",
+   "years": "0-2 (internships and thesis work count)",
+   "pay": "$70,000-$80,000",
+   "sponsorship": "says no sponsorship",
+   "coding": "SQL and Python or R; Power BI is used for reporting",
+   "why_fit": "The posting calls this an entry-level role, asks for 0-2 years and counts internships and thesis work, with a master's degree preferred. You would build forecasting and predictive models for client results, automate recurring reports and help build a queryable results database, which matches your forecasting capstone, churn model and pipeline project. It asks for SQL and Python, and it values using AI tools to automate analysis.",
+   "caution": "The posting says they are unable to sponsor an employment visa at this time, so you could work here on OPT but should not count on an H-1B later. Reporting is built in Power BI, which you do not know; Power BI experience is listed as nice to have, not required. The degree list names statistics, data science and similar fields, so check that business analytics is accepted. Media experience is not required.",
+   "verified": true,
+   "what_you_build": "Forecasting and predictive models for campaign results, automated recurring reports and a structured database of campaign results.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting and predictive modeling in SQL and Python, like the Qualcomm capstone and churn model"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'entry-level role' and '0\u20132 years of work experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'unable to sponsor or take over sponsorship of an employment Visa at this time'"
+    }
+   }
+  },
+  {
+   "company": "Essity",
+   "what_they_do": "Hygiene and health products maker whose brands include Tork and TENA",
+   "title": "Customer Logistics Analyst",
+   "location": "Philadelphia, PA (hybrid)",
+   "url": "https://www.linkedin.com/jobs/view/4490577475",
+   "posted": "2026-12-27",
+   "years": "Up to 3",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Advanced Excel; Tableau or Power BI preferred; SAP is an advantage",
+   "why_fit": "The posting asks for up to three years of experience in logistics or a data-focused analytical role and accepts a business or analytics degree. It describes an analytical job, not transactional logistics: you would analyze order, transport and inventory data and build customer scorecards, dashboards and KPI reports. That matches your Retail Sales Dashboard project, and Tableau is one of the preferred tools.",
+   "caution": "It is supply chain analysis and you have no logistics background. Reviewing logistics-partner invoices and customer chargebacks is part of the job, and up to 15% travel is expected. No pay is listed. SAP is named as an advantage and you do not know it. The posting does not mention sponsorship and only 1 H-1B approval is on record for Essity, so ask early.",
+   "verified": true,
+   "what_you_build": "Customer scorecards, dashboards and KPI reports, plus analyses of ordering patterns, delivery performance and chargebacks.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Dashboards, KPI reports and analysis of order and delivery data, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for 'up to three years of relevant experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and only 1 H-1B approval on record. Ask early"
+    }
+   }
+  },
   {
    "company": "Morgan Stanley",
    "what_they_do": "Global bank and wealth manager; this group advises institutions such as retirement plans on their investments",
