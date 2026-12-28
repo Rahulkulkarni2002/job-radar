@@ -2260,57 +2260,5 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
-},
-"2943ec3719d1:v2": {
-"project": {
-"pass": true,
-"note": "Retention and lifetime value analysis is the same kind of work as your churn prediction and segmentation projects.",
-"quote": "Develop metrics and leading indicators that connect membership to rider retention and lifetime value.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 4+ years of experience for a master's graduate, so it is not entry level.",
-"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"5f2e04ca33b5:v2": {
-"project": {
-"pass": true,
-"note": "Developing reports in SQL is the same kind of work as your SQL analysis projects.",
-"quote": "Assist in the design and development of reports using SQL, Cognos, SSRS and EPIC.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The posting describes a beginner-level analyst position.",
-"quote": "This position will serve as a beginner subject matter expert on Endeavor’s data and reporting systems.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
 }
 }
