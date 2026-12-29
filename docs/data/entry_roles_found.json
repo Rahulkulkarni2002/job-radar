@@ -1,6 +1,195 @@
 {
- "found": "2026-12-28",
+ "found": "2026-12-29",
  "jobs": [
+  {
+   "company": "Intermountain Health",
+   "what_they_do": "Nonprofit hospital and clinic system based in Utah",
+   "title": "Financial Analyst",
+   "location": "Murray, UT (hybrid, 4 days in office)",
+   "url": "https://www.linkedin.com/jobs/view/4505030001",
+   "posted": "2026-12-28",
+   "years": "0 (entry level, no professional experience required)",
+   "pay": "$31.01-$48.84 per hour",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Spreadsheets and databases",
+   "why_fit": "The Financial Analyst I level is described as an entry level role with no professional work experience required, and a business-related degree is accepted. You would support budgeting, forecasting and variance reporting and help build reports and dashboards, which is the same kind of work as your Qualcomm spend forecasting capstone and Retail Sales Dashboard. Intermountain has 11 H-1B approvals on record.",
+   "caution": "They are hiring at more than one level from this posting, so make clear you are applying at Financial Analyst I. Pay is quoted hourly. The posting names no specific tools beyond spreadsheets and databases, and an accounting or finance degree is preferred. It requires four days a week in the office. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Budget and variance reports, ad hoc financial analyses, and reports and dashboards on clinical and operational performance.",
+   "h1b_n": 11,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Budgeting, forecasting and variance reporting with dashboards, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'This is an entry level role with no professional work experience required'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "Intermountain (IHC Health Services) has 11 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Wilson Daniels",
+   "what_they_do": "Family-owned importer and marketer of fine wines",
+   "title": "Business Intelligence Analyst",
+   "location": "New York City area",
+   "url": "https://www.linkedin.com/jobs/view/4496658550",
+   "posted": "2026-12-28",
+   "years": "0-2",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Power BI and SQL daily; Tableau accepted as BI experience; Python a plus",
+   "why_fit": "The posting asks for 0-2 years of experience and puts willingness to learn first in its skills list. You would build and maintain dashboards and SQL-based reports on sales, finance and operations, which is the same kind of work as your Retail Sales Dashboard. The BI tool requirement accepts Tableau or an equivalent, and SQL and Python are listed as pluses.",
+   "caution": "The dashboards here are built in Power BI and the posting says you would work in Power BI and SQL daily. You do not know Power BI, so you would be applying on your Tableau experience and learning it on the job. The degree asked for is computer science or information systems or a related field. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Dashboards and SQL reports on sales, accounting and operations, plus data support and fixes for other departments.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Dashboards and SQL reports on sales performance, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0 - 2 years of experience in database management or data science'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Sunoco LP",
+   "what_they_do": "Fuel distributor and pipeline and terminal operator",
+   "title": "Associate Analyst - Risk Reporting",
+   "location": "Newtown Square, PA",
+   "url": "https://www.linkedin.com/jobs/view/4505594558",
+   "posted": "2026-12-28",
+   "years": "0-2",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel (pivot tables, lookups), PowerPoint",
+   "why_fit": "The posting asks for 0-2 years and a business, finance or accounting degree. You would prepare daily mark-to-market reports, reconcile trading positions across systems, build models to forecast financial results and develop automated reporting tools. That is the same kind of work as your Qualcomm forecasting capstone, and reconciling financial data is close to your receivables experience.",
+   "caution": "This is a trading risk desk, so expect daily deadlines and a lot of reconciliation; you have no energy trading background. Only Excel and PowerPoint are named, and no pay is listed. The same job is also posted under the name Parkland Corporation. The posting does not mention sponsorship and no H-1B record was found for Sunoco, so ask early.",
+   "verified": true,
+   "what_you_build": "Daily mark-to-market and position reports, reconciliations, forecasting models and automated reporting tools for the trading desk.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Forecasting models and recurring financial reporting, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0-2 years of relevant job experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "AprilAire",
+   "what_they_do": "Maker of home humidifiers, air purifiers and other indoor air quality products",
+   "title": "Financial Analyst",
+   "location": "Madison, WI (hybrid)",
+   "url": "https://www.linkedin.com/jobs/view/4506853202",
+   "posted": "2026-12-28",
+   "years": "0 (entry-level)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Financial systems and reporting tools; Power BI and AS/400 learned on the job",
+   "why_fit": "The posting calls this an entry-level role and asks only for a bachelor's degree in business or a related field. You would analyze pricing, margins and sales performance, support forecasting and automate reporting, which is the same kind of work as your Retail Sales Dashboard and forecasting capstone. It wants someone interested in automation and comfortable with large data sets.",
+   "caution": "Reporting here uses Power BI, which you do not know; the posting lists it as something to develop proficiency in, not a requirement. The role supports the sales team on pricing quotes and deals, and includes month-end close work. No pay is listed. The posting does not mention sponsorship and only 1 H-1B approval is on record, so ask early.",
+   "verified": true,
+   "what_you_build": "Pricing and margin analyses, sales performance reports, forecasts and automated reporting for the sales team.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Pricing, margin and sales performance reporting with automation, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'This entry-level role focuses on improving data accuracy, automating reporting'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and only 1 H-1B approval on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Hologic",
+   "what_they_do": "Medical technology company focused on women's health, including mammography and diagnostic tests",
+   "title": "Financial Operations Analyst",
+   "location": "Newark, DE (3 days a week on site)",
+   "url": "https://www.linkedin.com/jobs/view/4479670696",
+   "posted": "2026-12-29",
+   "years": "0-2 (internships count)",
+   "pay": "$53,800-$84,300",
+   "sponsorship": "unknown",
+   "coding": "Excel (pivot tables, lookups, modeling); SAP or Oracle and Power BI are pluses",
+   "why_fit": "The posting asks for zero to two years of experience and counts internships, with a business degree accepted. You would prepare cost and variance reports, help build budgets and forecasts for operations spend and track capital projects against budget, which is the same kind of work as your Qualcomm spend forecasting capstone. It also asks for ideas to automate reporting.",
+   "caution": "This is cost accounting as much as analysis: journal entries, accruals, account reconciliations, inventory counts and SOX controls are part of the job. SAP and Power BI are listed as preferred or a plus and you know neither. The posting does not mention sponsorship and only 3 H-1B approvals are on record for Hologic, so ask early.",
+   "verified": true,
+   "what_you_build": "Cost and variance reports, operations budgets and forecasts, capital spend tracking and monthly management reporting packages.",
+   "h1b_n": 3,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Budgets, forecasts and variance reports on operations spend, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for 'Zero to two years of relevant experience' and counts internships"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and only 3 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "City of Fort Worth",
+   "what_they_do": "City government; this job is in the Water department's business operations team",
+   "title": "Management Analyst I",
+   "location": "Fort Worth, TX",
+   "url": "https://www.linkedin.com/jobs/view/4503556181",
+   "posted": "2026-12-28",
+   "years": "0 (no previous experience required)",
+   "pay": "$54,879-$71,343",
+   "sponsorship": "unknown",
+   "coding": "Not named; data gathering, trend analysis and report automation",
+   "why_fit": "The posting describes an entry-level position and says no previous experience is required with a business administration or related degree. You would gather and validate data from city systems, find performance trends and automate recurring reports for a process improvement team, which is the same kind of work as your dashboard and SQL reporting projects.",
+   "caution": "City governments rarely sponsor H-1B visas and no record was found for Fort Worth, so treat this as an OPT-only job unless they tell you otherwise. The posting names no tools, some evening and weekend work is required, and part of the job is answering complaints and mapping processes. Applications close on January 5, 2027.",
+   "verified": true,
+   "what_you_build": "Validated data sets, trend analyses, automated recurring reports and presentations for the Water department's leadership.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Data validation, trend analysis and automated reporting, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'entry-level position' and 'no previous experience required'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
   {
    "company": "GM Financial",
    "what_they_do": "General Motors' finance arm, which funds car loans and leases for buyers and dealers",
