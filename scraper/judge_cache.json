@@ -2208,5 +2208,109 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"6ac1015c9880:v2": {
+"project": {
+"pass": true,
+"note": "Forecasting, dashboards and funnel analysis are the same kind of work as your forecasting and dashboard projects.",
+"quote": "Analyze funnel conversion, sales cycle length and rep productivity by segment, and turn what you find into clear recommendations.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It asks for 4+ years of experience, so it is not entry level.",
+"quote": "Have 4+ years in Sales Ops, RevOps, BizOps, Strategy or Analytics, ideally at a high-growth B2B SaaS company",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"406c54bf9faa:v2": {
+"project": {
+"pass": true,
+"note": "Financial analysis, forecasting and modeling are the same kind of work as your spend forecasting and financial ratio projects.",
+"quote": "Perform analysis of datasets to extract relevant information, identify trends, and generate actionable insights for the business.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 4 years of FP&A experience, so it is not entry level.",
+"quote": "4 years of experience in financial planning and analysis (FP&A), consulting, or a related function.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"8e0410421e38:v2": {
+"project": {
+"pass": true,
+"note": "Retention and lifetime value analysis is the same kind of work as your churn prediction and segmentation projects.",
+"quote": "Develop metrics and leading indicators that connect membership to rider retention and lifetime value.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 4+ years of experience for a master's graduate, so it is not entry level.",
+"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"a42a15d415b3:v2": {
+"project": {
+"pass": true,
+"note": "Variance analysis, budgeting and forecasting are the same kind of work as your spend forecasting project.",
+"quote": "Experience in month-end reporting, variance analysis, budgeting and forecasting, with strong Excel and financial modelling skills",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires previous finance experience in a manufacturing or engineering setting, so it is not open to someone with none.",
+"quote": "Previous finance experience within a manufacturing, engineering or operational environment",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
