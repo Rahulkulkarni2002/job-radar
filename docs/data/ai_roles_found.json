@@ -1,6 +1,37 @@
 {
- "found": "2026-12-25",
+ "found": "2026-12-29",
  "jobs": [
+  {
+   "company": "Eight Sleep",
+   "what_they_do": "Maker of the Pod, a smart mattress cover that tracks sleep and controls bed temperature",
+   "title": "Business Operations Associate (NY or SF)",
+   "location": "New York, NY or San Francisco, CA",
+   "url": "https://jobs.ashbyhq.com/eightsleep/2f5a8b12-155a-4208-9787-051782b8c79c",
+   "posted": "2026-12-28",
+   "years": "0-3",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel or Google Sheets modeling; daily use of AI tools",
+   "why_fit": "The posting says the role is for operators with 0-3 years of experience and that they care about what you have built, not where you have worked. One of the listed duties is to build and improve the trackers, dashboards, automations and AI workflows the company runs on, and they want someone who has built a tool other people still use and who uses AI daily. Your Omni agent and TradyMe are that kind of proof, and side projects are named as acceptable.",
+   "caution": "This is a general business operations job, so the AI workflow building sits alongside data analysis, financial models and project ownership; it is not a pure AI role. The posting says the team often works 60+ hours a week. It is an always-open posting that they hire from only when a need comes up, so you may not hear back. No pay is listed. It is a second Eight Sleep posting, separate from the New Grad role already on this list. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Trackers, dashboards, automations and AI workflows for the company, plus the analysis and models behind key decisions.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Duties include building 'automations, and AI workflows the company runs on'; mixed with analysis and project work"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'This role is for operators with 0-3 years of experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
   {
    "company": "GlobalFoundries",
    "what_they_do": "Semiconductor manufacturer; this role is in its supply chain transformation group",
