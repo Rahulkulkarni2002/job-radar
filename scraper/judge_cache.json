@@ -2079,32 +2079,6 @@
 "model": "claude",
 "v": "v2"
 },
-"e05f52de713e:v2": {
-"project": {
-"pass": true,
-"note": "The work is data analysis, which is the same kind of work as your SQL projects.",
-"quote": "",
-"quote_ok": null
-},
-"entry": {
-"pass": false,
-"note": "It requires 4+ years of experience, so it is not entry level.",
-"quote": "+4 years of experience as a data analyst, data engineer, or similar role.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "f9101f33a37f:v2": {
 "project": {
 "pass": true,
@@ -2150,32 +2124,6 @@
 "quote": "Visa Sponsorship Available",
 "quote_ok": true,
 "no_sponsorship": true,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"fd93bee65ab6:v2": {
-"project": {
-"pass": true,
-"note": "Financial reporting, variance analysis and dashboards are the same kind of work as your forecasting and dashboard projects.",
-"quote": "Produces and distributes daily, weekly, and monthly productivity and financial reports, including variance analyses to support decision-making.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It is a Financial Analyst II role that requires 2-4 years of experience, so it is not entry level.",
-"quote": "2-4 years experience as an accountant, or similar role required",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
 "confirmed": false
 },
 "all_pass": false,
