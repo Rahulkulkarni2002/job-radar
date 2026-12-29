@@ -935,32 +935,6 @@
 "model": "claude",
 "v": "v2"
 },
-"fad8aac37f7c:v2": {
-"project": {
-"pass": true,
-"note": "Much of the work is sales performance analysis, reporting and forecasting, which is similar to your analysis projects, though it also involves sales strategy and customer contact.",
-"quote": "Identify where and how we win by analyzing customer conversations, win/loss trends, competitive insights, and sales performance",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It is described as a Senior Associate role needing 1-3 years in consulting, banking or a startup strategy role, which you do not have.",
-"quote": "1-3 years of experience in top-tier consulting, investment banking, or a high-growth startup in a strategic role",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "df4ec29bc635:v2": {
 "project": {
 "pass": true,
@@ -2027,32 +2001,6 @@
 "model": "claude",
 "v": "v2"
 },
-"a42a15d415b3:v2": {
-"project": {
-"pass": true,
-"note": "You would do monthly reporting, forecasting and financial models, which is the same kind of analysis as your forecasting project, though it leans toward accounting.",
-"quote": "Analyze monthly and year-to-date results against budget/forecast.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires previous finance experience in a manufacturing or engineering setting and progress toward a CPA or CMA, and never says entry level.",
-"quote": "Previous finance experience within a manufacturing, engineering or operational environment, with an understanding of manufacturing costs and performance.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "4e4cd0633571:v2": {
 "project": {
 "pass": false,
@@ -2157,32 +2105,6 @@
 "model": "claude",
 "v": "v2"
 },
-"8e0410421e38:v2": {
-"project": {
-"pass": true,
-"note": "Retention and lifetime value analysis is the same kind of work as your churn prediction and segmentation projects.",
-"quote": "Develop metrics and leading indicators that connect membership to rider retention and lifetime value.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 4+ years of experience for a master's graduate, so it is not entry level.",
-"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "f9101f33a37f:v2": {
 "project": {
 "pass": true,
@@ -2272,32 +2194,6 @@
 "pass": false,
 "note": "It is a senior analyst role that asks for 2+ years of professional work, so it is not entry level.",
 "quote": "Senior Data Analyst, Gaming Analytics - Corporate (Las Vegas)",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"c020d2efa1e4:v2": {
-"project": {
-"pass": true,
-"note": "SQL analysis with Tableau dashboards and reporting is the same kind of work as your Retail Sales Dashboard and SQL projects.",
-"quote": "uses SQL, dashboards, and custom reporting to help Oscar understand performance, competitive dynamics, and affordability opportunities",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for 2+ years, although it says internships, research or substantial analytical projects can count instead, so it may still be worth a try.",
-"quote": "2+ years of experience in data analysis, business intelligence, or reporting",
 "quote_ok": true
 },
 "sponsor": {
