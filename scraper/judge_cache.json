@@ -1974,5 +1974,135 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"fd4c52871163:v2": {
+"project": {
+"pass": true,
+"note": "Business intelligence reporting with SQL and Tableau as pluses is the same kind of work as your dashboard project, alongside some systems setup.",
+"quote": "Provide data-driven insights by leveraging business intelligence tools to support decision-making processes across multiple departments.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It is a graduate program for people finishing a bachelor's or master's in Winter 2026 or Spring 2027, which matches you.",
+"quote": "Graduates in Winter 2026 or Spring 2027 with a Bachelor’s or Master’s degree",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"8db1fb96e182:v2": {
+"project": {
+"pass": true,
+"note": "Deep-dive analysis of claims and product data is the same kind of work as your analysis and modeling projects.",
+"quote": "Lead causal inference and deep-dive analyses across healthcare claims, EHR, and product data to surface insights that drive measurable impact.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 2+ years of healthcare data science experience, so it is not entry level.",
+"quote": "2+ years of hands-on data science experience in healthcare",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"5d5a0d46d780:v2": {
+"project": {
+"pass": true,
+"note": "Building dashboards and predictive models on transaction data is the same kind of work as your dashboard and churn projects.",
+"quote": "Design, build, and maintain dashboards and automated reporting frameworks to monitor fraud rates, false positive rates, portfolio health metrics, and operational performance indicators.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires one year of experience in the same kind of role even with a master's degree, so it is not open to someone with none.",
+"quote": "one (1) year of experience in job offered or in a related role",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"8e0410421e38:v2": {
+"project": {
+"pass": true,
+"note": "Retention and lifetime value analysis is the same kind of work as your churn prediction and segmentation projects.",
+"quote": "Develop metrics and leading indicators that connect membership to rider retention and lifetime value.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 4+ years of experience for a master's graduate, so it is not entry level.",
+"quote": "2+ years of professional experience for PhDs, or 4+ years for Master's, in a data science or applied economics role",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e05f52de713e:v2": {
+"project": {
+"pass": true,
+"note": "The work is data analysis, which is the same kind of work as your SQL projects.",
+"quote": "",
+"quote_ok": null
+},
+"entry": {
+"pass": false,
+"note": "It requires 4+ years of experience, so it is not entry level.",
+"quote": "+4 years of experience as a data analyst, data engineer, or similar role.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
