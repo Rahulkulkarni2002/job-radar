@@ -1,6 +1,37 @@
 {
- "found": "2026-12-29",
+ "found": "2026-12-30",
  "jobs": [
+  {
+   "company": "Bealls",
+   "what_they_do": "Family-owned off-price clothing and home goods retailer with more than 650 stores in 23 states",
+   "title": "AI Specialist (On Site)",
+   "location": "Bradenton, FL (on site)",
+   "url": "https://www.linkedin.com/jobs/view/4507308391",
+   "posted": "2026-12-29",
+   "years": "0 (early-career, recent graduates encouraged)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Working knowledge of Python and SQL; Git; prompt writing and evaluation",
+   "why_fit": "The posting describes an early-career position that is ideal for a recent graduate, and an analytics degree is on its list. You would help build, test and roll out AI solutions, automations, prompts and workflows, and evaluate AI outputs for accuracy, which is what you did on Omni with its faithfulness and correctness tests. Exposure to RAG and agent frameworks through projects is a listed preference, and it accepts Python and SQL shown through coursework or personal projects.",
+   "caution": "The job is fully on site in the Bradenton area of Florida and no pay is listed. It uses Git and code reviews, so there is real hands-on coding, though at a foundational level. Microsoft tools such as Copilot, Azure AI and Power BI are listed as preferred, and you do not know Power BI. The posting does not mention sponsorship and no H-1B record was found for Bealls, so ask early.",
+   "verified": true,
+   "what_you_build": "AI-enabled tools, automations, prompts and workflows for store, merchandising and finance teams, with evaluations of their output quality and user guides.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Developing, testing and implementing AI solutions, automations, prompts and workflows, and evaluating AI outputs"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'early-career technology position, ideal for a recent graduate'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
   {
    "company": "Eight Sleep",
    "what_they_do": "Maker of the Pod, a smart mattress cover that tracks sleep and controls bed temperature",
