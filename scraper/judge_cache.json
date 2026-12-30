@@ -597,32 +597,6 @@
 "model": "claude",
 "v": "v2"
 },
-"c0bfc42b091c:v2": {
-"project": {
-"pass": true,
-"note": "You would analyse credit performance and produce loss forecasts with models, which is close to your forecasting capstone.",
-"quote": "leverage those insights along with forecasting models to generate a loss forecast to inform business strategy and financial reporting",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "The title is Senior and it requires at least 2 years of professional analysis experience.",
-"quote": "At least 2 years of professional experience performing analysis",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says Capital One will consider sponsoring work authorization for this role.",
-"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "96dfd1d51457:v2": {
 "project": {
 "pass": true,
@@ -842,32 +816,6 @@
 "pass": false,
 "note": "It requires 2+ years of related experience, so it is not an entry-level opening for you.",
 "quote": "2+ years of experience in consulting, strategy, operations, technology, investment banking, analytics or related experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visa sponsorship, and the job is in the US.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"5acf2ad3a426:v2": {
-"project": {
-"pass": false,
-"note": "The job is mainly writing and enforcing data governance and privacy policy, not the analysis or AI building you have done.",
-"quote": "Support the development and implementation of data governance strategies, policies, procedures, and standards.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for a degree plus 4 years in data governance, which you do not have.",
-"quote": "4 years’ experience in data governance, data management, or a related field",
 "quote_ok": true
 },
 "sponsor": {
@@ -1733,32 +1681,6 @@
 "note": "The posting says Capital One will consider sponsoring a work visa for this position.",
 "quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position",
 "quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"ee7a6c242a98:v2": {
-"project": {
-"pass": true,
-"note": "Financial reporting and forecasting is the same kind of work as your spend forecasting and financial ratio projects.",
-"quote": "Prepares, interprets and analyses financial data, business metrics, and ad-hoc reports for global management.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It is a Financial Analyst II role that requires 2 years of experience, so it is not entry level.",
-"quote": "2 years of financial relevant experience.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
 "no_sponsorship": false,
 "confirmed": true
 },
