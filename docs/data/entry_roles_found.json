@@ -1,6 +1,260 @@
 {
- "found": "2026-12-29",
+ "found": "2026-12-30",
  "jobs": [
+  {
+   "company": "DaVita Kidney Care",
+   "what_they_do": "Operator of kidney dialysis clinics across the US",
+   "title": "Financial Analyst",
+   "location": "Denver, CO",
+   "url": "https://www.linkedin.com/jobs/view/4500027725",
+   "posted": "2026-12-30",
+   "years": "0-2 (internships count)",
+   "pay": "$57,784-$85,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel and PowerPoint required; SQL, Tableau or Anaplan a plus",
+   "why_fit": "The posting calls this an entry level role, asks for 0-2 years with internships included and does not require a finance or accounting degree. The team does financial modeling, forecasting and budgeting for patient care costs, and you would manage executive reports and run ad hoc cost analyses. That is the same kind of work as your Qualcomm spend forecasting capstone, and SQL and Tableau are listed as pluses. DaVita has 19 H-1B approvals on record.",
+   "caution": "This is a corporate finance seat that lives in Excel and PowerPoint, with reports going to senior executives. It is a different DaVita job from the Hospital Services analyst role already on this list. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Executive financial reports, cost analyses and budget tools for the patient care cost team.",
+   "h1b_n": 19,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial modeling, forecasting and budget reporting, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'As an entry level role' and asks for '0-2 years of experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "DaVita has 19 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "NielsenIQ",
+   "what_they_do": "Market research company that measures what consumers buy in stores and online",
+   "title": "Insights Analyst",
+   "location": "Ohio",
+   "url": "https://www.linkedin.com/jobs/view/4506522945",
+   "posted": "2026-12-30",
+   "years": "0-2",
+   "pay": "$58,100-$65,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Excel, PowerPoint, Google Sheets; NielsenIQ's own tools",
+   "why_fit": "The posting asks for 0-2 years and a business, economics, mathematics or statistics degree. You would analyze retail sales measurement data to answer clients' business questions and turn the numbers into a clear story, which is the same kind of work as your Retail Sales Dashboard. NielsenIQ has 13 H-1B approvals on record.",
+   "caution": "The analysis is done in NielsenIQ's own tools and Excel, not SQL or Python, and the job is client-facing: you take briefs, present findings and are expected to spot sales leads. LinkedIn tags it Mid-Senior although the text asks for 0-2 years. The location is given only as Ohio. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Category performance analyses and client-ready insight presentations from retail sales data.",
+   "h1b_n": 13,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Analysis of retail sales data turned into client insights, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0-2 years of industry experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "NielsenIQ has 13 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Navy Federal Credit Union",
+   "what_they_do": "Largest US credit union, serving military members and their families",
+   "title": "Associate Business Intel Anlst",
+   "location": "Vienna, VA or Pensacola, FL",
+   "url": "https://www.linkedin.com/jobs/view/4507325960",
+   "posted": "2026-12-30",
+   "years": "0 (entry level; degree or 1-2 years)",
+   "pay": "",
+   "sponsorship": "says no sponsorship",
+   "coding": "Querying or programming for data analysis; BI and reporting tools",
+   "why_fit": "The posting describes an entry level professional and accepts a college degree in place of 1-2 years of experience. You would create and update reports and dashboards, spot trends and help with root cause analysis, which is the same kind of work as your Retail Sales Dashboard. It also wants someone interested in using AI and BI tools and checking their output.",
+   "caution": "The posting says Navy Federal does not provide sponsorship for this role, so you could work here on OPT but should not count on an H-1B later, even though it has 35 approvals on record. It stresses that this is not a heads-down numbers job and that much of the time is spent working with business partners. The posting names no specific tools, and no pay is quoted in the text.",
+   "verified": true,
+   "what_you_build": "Reports, dashboards and trend analyses that show key performance indicators for business leaders.",
+   "h1b_n": 35,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Building reports and dashboards and finding trends, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Entry level professional' and accepts a degree in place of 1-2 years"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'currently does not provide sponsorship for this role'"
+    }
+   }
+  },
+  {
+   "company": "Momentum (PMG)",
+   "what_they_do": "Group of digital marketing and commerce technology companies, including PMG and Koddi",
+   "title": "2027 Launch Graduate Program: Associate Enterprise Systems Analyst",
+   "location": "Dallas, TX (on site)",
+   "url": "https://job-boards.greenhouse.io/momentumcompany3/jobs/8606824002",
+   "posted": "2026-12-30",
+   "years": "0 (graduate program)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel; SQL, BigQuery, Tableau or Python a plus; AI tools",
+   "why_fit": "The role is in a graduate program for people finishing a bachelor's or master's degree in Winter 2026 or Spring 2027, and Business Analytics is a named degree. You would provide business intelligence insights for several departments and help set up and maintain company systems. SQL, Tableau and Python are listed as pluses and you have all three.",
+   "caution": "The job sits in the IT and Cybersecurity team and part of it is systems setup and administration, not analysis. The program starts in June 2027, about four months after your OPT begins, and it is fully on site in Dallas. No pay is listed. The posting does not mention sponsorship and only 5 H-1B approvals are on record for PMG, so ask early.",
+   "verified": true,
+   "what_you_build": "Business intelligence reports for internal teams, plus setup, maintenance and documentation of company systems and workflows.",
+   "h1b_n": 5,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Business intelligence reporting with SQL and Tableau, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'Designed for recent graduates' graduating Winter 2026 or Spring 2027"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and only 5 H-1B approvals on record for PMG. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Integrity",
+   "what_they_do": "Distributor of life, health and wealth insurance products through independent agents",
+   "title": "Financial Planning Analyst",
+   "location": "Dallas, TX",
+   "url": "https://www.linkedin.com/jobs/view/4499899570",
+   "posted": "2026-12-29",
+   "years": "0-2 (recent graduates)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel (SUMIFS, XLOOKUP, pivot tables); AI tools such as Claude and Copilot; OneStream taught",
+   "why_fit": "The posting says this early-career role is designed for a recent graduate or someone with up to two years of experience, and it values project experience. You would prepare budgets and forecasts, explain variances and build financial models and dashboards, which is the same kind of work as your Qualcomm spend forecasting capstone. It also asks for skill with AI tools such as Claude to automate reporting, which you have.",
+   "caution": "It asks for working knowledge of accounting fundamentals such as the general ledger and accruals, and the work includes reconciling expenses to the ledger each month. The tools are Excel and OneStream, not SQL or Python. No pay is listed. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Monthly expense reports, budgets and forecasts, variance explanations, financial models and dashboards for shared services departments.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Budgets, forecasts and variance analysis with models and dashboards, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'designed for a recent graduate' and asks for '0-2 years of experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Province",
+   "what_they_do": "Financial advisory firm that works on corporate restructurings and bankruptcies",
+   "title": "Data Analyst - Restructuring",
+   "location": "Los Angeles, CA (Encino office, 4 days a week)",
+   "url": "https://www.linkedin.com/jobs/view/4507324222",
+   "posted": "2026-12-30",
+   "years": "0-3 (recent graduates encouraged)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel; SQL, Python, Power BI or other analytics tools; AI tools",
+   "why_fit": "The posting asks for 0-3 years and says recent graduates are encouraged to apply, with data analytics and business degrees named. You would organize and analyze large financial and accounting datasets and review company financial statements, which is the same kind of work as your Bank Financial Ratio Analysis on SEC filings. It asks for hands-on SQL or Python, and it is in Los Angeles.",
+   "caution": "A real share of the job is reading and summarizing legal documents and bankruptcy court filings and writing reports, so strong writing matters as much as the data work. A foundation in finance and accounting is expected. No pay is quoted in the text. The posting does not mention sponsorship and no H-1B record was found, so ask early.",
+   "verified": true,
+   "what_you_build": "Analyses of financial and transaction data, summaries of court filings, and written reports and charts for restructuring cases.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Analysis of company financial and accounting data, like the Bank Financial Ratio Analysis"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0\u20133 years' and says 'Recent graduates are encouraged to apply'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Daikin Comfort",
+   "what_they_do": "Maker of heating and air conditioning systems, including the Goodman and Amana brands",
+   "title": "Analyst Data",
+   "location": "Waller, TX",
+   "url": "https://www.linkedin.com/jobs/view/4483661889",
+   "posted": "2026-12-30",
+   "years": "0-3",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel and Access; a BI tool such as Tableau; SQL preferred",
+   "why_fit": "The posting asks for 0-3 years in a marketing or BI analyst role and describes closely supervised work. You would track marketing program results, maintain a marketing SQL database, build dashboards and do customer segmentation and lifetime value analysis. That lines up with your Customer Segmentation project and your Retail Sales Dashboard, and Tableau is one of the named BI tools.",
+   "caution": "The data is marketing and customer experience data, including surveys, and Qualtrics experience is asked for, which you do not have. Waller is a small town northwest of Houston and no pay is listed. The posting does not mention sponsorship; Daikin Comfort has 9 H-1B approvals on record, one short of the 10 needed to count as confirmed, so ask early.",
+   "verified": true,
+   "what_you_build": "Marketing performance metrics and KPIs, customer segmentation and lifetime value analyses, and customer experience dashboards.",
+   "h1b_n": 9,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Customer segmentation, lifetime value and dashboards from a SQL database, like the Customer Segmentation project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0-3 years of work experience in a Marketing / BI Analyst role'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say; 9 H-1B approvals on record, under the 10 needed. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Benecard Services",
+   "what_they_do": "Pharmacy benefit company that manages prescription drug plans for employers",
+   "title": "Business Informatics Analyst (Benecard PBF)",
+   "location": "Nashville, TN (also Pennsylvania, Florida or Clifton, NJ)",
+   "url": "https://www.linkedin.com/jobs/view/4506239439",
+   "posted": "2026-12-29",
+   "years": "0-2 (recent graduates encouraged)",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "SQL, Excel, Tableau or Power BI",
+   "why_fit": "The posting calls this an entry-level position, asks for 0-2 years, names Business Analytics as a degree and says recent graduates are encouraged to apply. You would use SQL to pull and analyze data, build recurring reports and maintain dashboards in Tableau or Power BI. That is the same kind of work as your Retail Sales Dashboard, and academic projects are listed as acceptable experience.",
+   "caution": "The dashboards may be in Power BI, which you do not know; the posting accepts Tableau or a similar tool. It is pharmacy benefit data, which you have not worked with. No pay is quoted in the text. The posting does not mention sponsorship and only 1 H-1B approval is on record, so ask early.",
+   "verified": true,
+   "what_you_build": "Recurring operational and management reports, SQL data pulls and dashboards for sales and other departments.",
+   "h1b_n": 1,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL reporting and dashboards in Tableau or similar, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'This entry-level position' and asks for '0\u20132 years of experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and only 1 H-1B approval on record. Ask early"
+    }
+   }
+  },
   {
    "company": "Intermountain Health",
    "what_they_do": "Nonprofit hospital and clinic system based in Utah",
