@@ -2000,5 +2000,31 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"ffb6027c7c59:v2": {
+"project": {
+"pass": true,
+"note": "Building data quality and reporting tools in SQL and Python is the same kind of work as your dashboard and pipeline projects.",
+"quote": "Build and execute tools to monitor and report on data quality",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "The title is Senior Data Analyst and it asks for at least 1 year of hands-on data experience, although a master's degree replaces the 2 years of analytics experience.",
+"quote": "At least 1 year of experience querying, analyzing and working with data languages and platforms",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says Capital One will consider sponsoring a work visa for this position.",
+"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
