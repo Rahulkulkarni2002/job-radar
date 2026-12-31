@@ -1,6 +1,37 @@
 {
- "found": "2026-12-30",
+ "found": "2026-12-31",
  "jobs": [
+  {
+   "company": "Copia Power",
+   "what_they_do": "Developer and operator of large solar, battery storage and data center power projects across the US",
+   "title": "Analyst, AI & Systems",
+   "location": "Salt Lake City, UT (also posted for Phoenix, AZ and Lake Oswego, OR; 3 days a week in office)",
+   "url": "https://www.linkedin.com/jobs/view/4507525861",
+   "posted": "2026-12-30",
+   "years": "0-2 (internships included)",
+   "pay": "",
+   "sponsorship": "says no sponsorship",
+   "coding": "Hands-on generative AI tools; Python, SQL or Power Automate a plus; Excel and PowerPoint",
+   "why_fit": "This is a cohort of early-career analysts, with 0 to 2 years of experience asked for and internships counted. You would be embedded in a business team and design, build and deploy lightweight AI tools, workflows and automations for it, with 30% to 40% of your time protected for that work. That is the same kind of building you did on Omni, and Python and SQL are listed as pluses. Coursework-level exposure to data and systems is stated as sufficient.",
+   "caution": "The posting says applicants must be authorized to work in the United States without employer sponsorship, so you could work here on OPT but should not count on an H-1B later; no H-1B record was found for Copia. The other 60% to 70% of the job is your team's ordinary analytical work, and renewable energy experience is preferred. A bachelor's degree is only listed as preferred. No pay is given, LinkedIn tags it Mid-Senior although the text says early-career, and there is required in-person training in Lake Oswego, Oregon with up to 15% travel.",
+   "verified": true,
+   "what_you_build": "Lightweight AI tools, workflows and automations for one business team, plus cleaner data, simple reports and dashboards, and training for teammates.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Design, build and deploy AI-enabled tools, workflows and automations; 30-40% of time protected for it"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting says 'cohort of early-career analysts' and '0 to 2 years professional experience (internships included)'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'authorized to work in the United States without employer sponsorship'"
+    }
+   }
+  },
   {
    "company": "Bealls",
    "what_they_do": "Family-owned off-price clothing and home goods retailer with more than 650 stores in 23 states",
