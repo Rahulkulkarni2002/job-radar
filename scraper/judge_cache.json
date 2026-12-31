@@ -857,32 +857,6 @@
 "model": "claude",
 "v": "v2"
 },
-"aed0a36f580d:v2": {
-"project": {
-"pass": true,
-"note": "You would analyse insurance data with SQL and dashboards and chase down data-quality issues, much like your pipeline quality checks and dashboard work.",
-"quote": "Use SQL, dashboards, and analytical tools to investigate data and support recurring carrier reviews.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for no years of experience, and internship or academic experience is only a preferred extra, so it reads as a junior role.",
-"quote": "Internship, academic, or professional experience involving data analytics or data quality.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can work it on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "2aceb2c3ccf4:v2": {
 "project": {
 "pass": true,
@@ -1345,32 +1319,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"15f3f6a81586:v2": {
-"project": {
-"pass": true,
-"note": "Building dashboards, metrics and data quality tools in SQL and Python is the same kind of work as your dashboard and pipeline projects.",
-"quote": "design and develop tools, techniques, metrics, and dashboards for insights and data visualization",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "The title is Sr. Data Analyst and it asks for at least 1 year of hands-on data experience, although a master's degree replaces the 2 years of analytics experience.",
-"quote": "At least 1 year of experience querying, analyzing and working with data languages and platforms",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says Capital One will consider sponsoring a work visa for this position.",
-"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
 },
 "all_pass": false,
 "needs_review": [],
@@ -1867,58 +1815,6 @@
 "confirmed": true
 },
 "all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"4ecbf87f29aa:v2": {
-"project": {
-"pass": true,
-"note": "Building and maintaining dashboards for reporting matches your Tableau sales dashboard project.",
-"quote": "Assist in building, maintaining, and updating dashboards to support business and campaign reporting",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The posting calls it a junior role, so it is open to someone starting out.",
-"quote": "The Digital Analytics Associate is a junior role ideal for someone passionate about data",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"b9a9e094935f:v2": {
-"project": {
-"pass": true,
-"note": "Building dashboards and reporting on large data matches your SQL and Tableau projects.",
-"quote": "build dashboards and reporting as needed",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It accepts internship or academic experience, so it is open to new graduates.",
-"quote": "Internship and/or academic experience involving analysis of large volumes of data, with hands-on experience using analytical tools.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting only asks for US work authorization, which OPT gives you.",
-"quote": "This role requires U.S. work authorization.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
