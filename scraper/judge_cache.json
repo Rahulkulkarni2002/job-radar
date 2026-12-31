@@ -1714,5 +1714,239 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"a076a8a4ac44:v2": {
+"project": {
+"pass": true,
+"note": "Analyzing customer usage data and modeling prices in Python or SQL is the same kind of work as your segmentation and forecasting projects.",
+"quote": "Perform analysis of customer behavior, usage trends, and bill impacts",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It gives no years but is filled at Level 3 through 6 and asks for experience managing projects, so it does not clearly read as entry level.",
+"quote": "The role will be filled at Level 3 through 6 depending on the selected candidate's experience.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"135b16f936b2:v2": {
+"project": {
+"pass": true,
+"note": "Building reports, dashboards and KPI tracking is the same kind of work as your dashboard project, though the tools listed include Power BI.",
+"quote": "Develop routine reports, dashboards, and visualizations that support the department",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It asks for entry-level experience and says internships and academic projects are desirable, so it is open to new graduates.",
+"quote": "Entry-level experience in data analytics, business intelligence, engineering, finance, strategic planning, or a related field",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"22f9b7c99fc8:v2": {
+"project": {
+"pass": true,
+"note": "Reconciling revenue data and financial reporting is close to your financial analysis project and your invoicing work.",
+"quote": "You will be responsible for reconciling revenue and sales statements, managing royalty reporting, and supporting monthly financial close activities",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 2-4 years of experience, so it is not entry level.",
+"quote": "2–4 years of experience in business operations, financial analysis, accounting, or a related field",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"82cf73ac2750:v2": {
+"project": {
+"pass": true,
+"note": "Valuing securities from large volumes of market data in Python is financial data analysis, the same kind of work as your financial ratio project.",
+"quote": "Perform in-depth analyses of individual securities or cohorts and clearly explain nuanced findings to colleagues and clients.",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "A master's degree is accepted in place of the one year of experience, though your degree field is not on its list and it wants significant Python.",
+"quote": "or a master’s degree or higher in Finance, Mathematics, Statistics, Engineering, or Economics",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"6e28f2b4494c:v2": {
+"project": {
+"pass": false,
+"note": "The work is mainly scheduling call center staff and approving time off, which is not the kind of analysis your projects show.",
+"quote": "Adjusts weekly schedules based on forecasted contact volume and handle times.",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 1-3 years of contact center experience, so it is not open to someone with none.",
+"quote": "1–3 years of contact center experience, including at least 1 year in a customer service-focused role",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"1a9e1ea81599:v2": {
+"project": {
+"pass": true,
+"note": "Researching defect trends and producing reports in Excel and Access is basic data analysis and reporting, like your reporting projects.",
+"quote": "Present analysis in easily digestible standard reports",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It only asks for a high school education and is a warehouse shift job with heavy lifting, so no degree is required, which the rules treat as a fail.",
+"quote": "High school or equivalent",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"4ecbf87f29aa:v2": {
+"project": {
+"pass": true,
+"note": "Building and maintaining dashboards for reporting matches your Tableau sales dashboard project.",
+"quote": "Assist in building, maintaining, and updating dashboards to support business and campaign reporting",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The posting calls it a junior role, so it is open to someone starting out.",
+"quote": "The Digital Analytics Associate is a junior role ideal for someone passionate about data",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"b9a9e094935f:v2": {
+"project": {
+"pass": true,
+"note": "Building dashboards and reporting on large data matches your SQL and Tableau projects.",
+"quote": "build dashboards and reporting as needed",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It accepts internship or academic experience, so it is open to new graduates.",
+"quote": "Internship and/or academic experience involving analysis of large volumes of data, with hands-on experience using analytical tools.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting only asks for US work authorization, which OPT gives you.",
+"quote": "This role requires U.S. work authorization.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"c020d2efa1e4:v2": {
+"project": {
+"pass": true,
+"note": "SQL analysis with Tableau dashboards and reporting is the same kind of work as your Retail Sales Dashboard and SQL projects.",
+"quote": "uses SQL, dashboards, and custom reporting to help Oscar understand performance, competitive dynamics, and affordability opportunities",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It asks for 2+ years, although it says internships, research or substantial analytical projects can count instead, so it may still be worth a try.",
+"quote": "2+ years of experience in data analysis, business intelligence, or reporting",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
