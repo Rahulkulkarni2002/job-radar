@@ -1,6 +1,100 @@
 {
- "found": "2026-12-30",
+ "found": "2026-12-31",
  "jobs": [
+  {
+   "company": "Motion (Genuine Parts Company)",
+   "what_they_do": "Distributor of industrial parts such as bearings and automation components; part of Genuine Parts Company",
+   "title": "Analyst, Financial Planning & Analysis",
+   "location": "Birmingham, AL",
+   "url": "https://www.linkedin.com/jobs/view/4484720599",
+   "posted": "2026-12-31",
+   "years": "0-2",
+   "pay": "",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "Advanced Excel (VBA, pivot tables) and PowerPoint; data modeling and BI tools",
+   "why_fit": "The posting asks for zero to two years of experience. You would build financial models and KPI reports, explain variances in profit and loss, run customer and product profitability analysis and create dashboards and automated reporting tools. That is the same kind of work as your Qualcomm spend forecasting capstone and Retail Sales Dashboard. The parent company, Genuine Parts, has 26 H-1B approvals on record.",
+   "caution": "The degree it names is finance, accounting or economics, so check that business analytics is accepted. It expects advanced Excel including VBA, and the work is finance reporting for executives. No pay is listed. The H-1B record is for the parent company, not Motion itself, and the posting does not mention sponsorship, so ask early.",
+   "verified": true,
+   "what_you_build": "Financial models, KPI reports, variance explanations, profitability analyses and automated reporting dashboards.",
+   "h1b_n": 26,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Financial models, KPI reports and dashboards with variance analysis, like the Qualcomm spend forecasting capstone"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for 'zero (0) to two (2) years of related experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "Parent company Genuine Parts has 26 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "Koch Engineered Solutions",
+   "what_they_do": "Koch Industries business that makes industrial equipment and process technology",
+   "title": "Business Data Analyst",
+   "location": "Wichita, KS or Tulsa, OK",
+   "url": "https://www.linkedin.com/jobs/view/4497487996",
+   "posted": "2026-12-30",
+   "years": "0 (educational experience accepted)",
+   "pay": "",
+   "sponsorship": "says no sponsorship",
+   "coding": "Excel required; SQL, Python, Tableau or Power BI a plus",
+   "why_fit": "The basic qualifications accept professional or educational experience with data, and experience shown through coursework, internships or projects. You would turn business data into insights, dashboards and reporting for the equipment and services business. That is the same kind of work as your Retail Sales Dashboard, and SQL, Python, Tableau and using GenAI for efficiency are all listed as things that put you ahead.",
+   "caution": "The posting says visa sponsorship is not available, so you could work here on OPT but should not count on an H-1B later. It never uses the words entry level; I passed it because it accepts educational experience and asks for no years. The role sits in IT and includes requirements, testing and rollout work alongside the analysis. No pay is listed.",
+   "verified": true,
+   "what_you_build": "Dashboards, reports and data solutions for business teams, and support for testing and rolling them out.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Turning business data into dashboards and reporting, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting accepts 'Professional or educational experience working with data' and names no years"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'Visa sponsorship is not available'"
+    }
+   }
+  },
+  {
+   "company": "Lansing Board of Water & Light",
+   "what_they_do": "City-owned electric and water utility in Lansing, Michigan",
+   "title": "Data Analyst 1 - Strategic Planning",
+   "location": "Lansing, MI",
+   "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591",
+   "posted": "2026-12-30",
+   "years": "0 (entry-level; academic projects count)",
+   "pay": "$63,300-$74,700",
+   "sponsorship": "unknown",
+   "coding": "Excel required; one or more of basic SQL, Power BI, Power Query, GIS",
+   "why_fit": "The posting asks for entry-level experience and lists internships and academic projects as desirable. You would collect, clean and analyze data from the utility's systems and build routine reports, dashboards and KPI tracking under senior analysts. That is the same kind of work as your Retail Sales Dashboard, and basic SQL is one of the listed tools.",
+   "caution": "The dashboards here are likely built in Power BI, which you do not know; the posting asks for one or more tools from a list that also includes Excel and basic SQL. A city-owned utility is unlikely to sponsor an H-1B and no record was found, so treat this as an OPT-only job unless they tell you otherwise. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Routine reports, dashboards and KPI tracking, plus data cleaning and quality checks for the strategic planning team.",
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Reports, dashboards and KPI tracking from cleaned data, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for 'Entry-level experience' and counts internships and academic projects"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and no H-1B record found. Ask early"
+    }
+   }
+  },
   {
    "company": "DaVita Kidney Care",
    "what_they_do": "Operator of kidney dialysis clinics across the US",
