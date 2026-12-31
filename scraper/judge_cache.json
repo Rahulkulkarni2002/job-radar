@@ -363,110 +363,6 @@
 "model": "claude",
 "v": "v2"
 },
-"e1eab4726521:v2": {
-"project": {
-"pass": false,
-"note": "The job is mainly approving and structuring sales deals, quotes and pricing, not data analysis or AI tool building.",
-"quote": "Manage day-to-day Deal Desk operations: quoting, pricing, deal structuring and commercial approvals.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for 3 or more years of deal desk or revenue operations experience.",
-"quote": "Have 3+ years of experience in Deal Desk, Revenue Operations, Sales Operations, or a related function.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"883881ce3638:v2": {
-"project": {
-"pass": true,
-"note": "You would build financial reports, models and forecasts from large datasets, which is close to your reporting and forecasting work.",
-"quote": "Build and maintain financial and operational reports that inform business decision-making",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires at least 1 year of finance experience, though your invoicing and receivables work might count if you want to try.",
-"quote": "1+ years of finance experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "Being a US citizen or green card holder is listed only as a preferred extra, not a requirement, so it does not block you but may count against you.",
-"quote": "Can meet export control requirements by being a U.S. citizen or national, U.S. permanent resident",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"587fcd562c46:v2": {
-"project": {
-"pass": true,
-"note": "You would analyse AI model outputs and help plan AI safety testing and monitoring, which relates to your AI evaluation work.",
-"quote": "Analyze model and safety filter outputs to identify user safety trends, recommend risk mitigations, and handle leadership escalations.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 4 years of project management experience and 2 years of data analysis experience.",
-"quote": "4 years of experience in program or project management",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"5a9d79eda6bc:v2": {
-"project": {
-"pass": true,
-"note": "You would analyse datasets to find trends and insights for the finance team, which is the same kind of analysis work you have done.",
-"quote": "Perform analysis of datasets to extract relevant information, identify trends, and generate actionable insights for the business.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires 4 years of financial planning or consulting experience.",
-"quote": "4 years of experience in financial planning and analysis (FP&A), consulting, or a related function.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "23285d9bfa4d:v2": {
 "project": {
 "pass": true,
@@ -556,32 +452,6 @@
 "pass": true,
 "note": "It is aimed at new graduates, with a degree conferred by January 2027 and a 6-month training program, and asks for no years of experience.",
 "quote": "Bachelor’s Degree Conferred by January of 2027",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so OPT works.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"96dfd1d51457:v2": {
-"project": {
-"pass": true,
-"note": "You would forecast workload, write SQL and build staffing models and dashboards, which matches your forecasting and analytics projects.",
-"quote": "You'll write SQL, build staffing models and dashboards, and explain what the numbers mean for the operation.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires a minimum of 1 year in a data-focused role, which you do not have full time.",
-"quote": "Minimum of 1 year of technical experience in a data-focused role, such as business analytics and intelligence or data science and engineering.",
 "quote_ok": true
 },
 "sponsor": {
@@ -723,32 +593,6 @@
 "confirmed": true
 },
 "all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"ba93d912255a:v2": {
-"project": {
-"pass": true,
-"note": "The work is metrics reporting, forecasting models and automated reports in SQL, which matches your forecasting and pipeline projects.",
-"quote": "managing metrics reporting and performing mathematical and statistical modeling to produce business forecasts",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "This is a level II role that requires a year in the same job or as a data engineer, which you do not have.",
-"quote": "one year of experience in the job offered, or as a Data Engineer, Data Miner, or a related occupation",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
