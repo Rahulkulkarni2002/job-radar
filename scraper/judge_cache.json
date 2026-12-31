@@ -1844,5 +1844,31 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"9fe84d733a07:v2": {
+"project": {
+"pass": true,
+"note": "Building reports and dashboards and reconciling payroll data is the same kind of work as your dashboard project and your invoicing experience.",
+"quote": "Develops and maintains reports, dashboards, and data visualizations to communicate key metrics",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires 2-4 years of experience, so it is not entry level.",
+"quote": "2-4 years of experience in operations analytics, data analytics, reporting, payroll, data governance, or related functions required",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
