@@ -363,110 +363,6 @@
 "model": "claude",
 "v": "v2"
 },
-"23285d9bfa4d:v2": {
-"project": {
-"pass": true,
-"note": "You would build and check credit loss forecasts, which is close to your forecasting capstone.",
-"quote": "produces a quarterly forecast for expected lifetime credit losses",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It is a senior role that requires at least 2 years of professional analysis experience.",
-"quote": "At least 2 years of professional experience performing analysis",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says the company will consider sponsoring a work visa for this job.",
-"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"d360f5e51f44:v2": {
-"project": {
-"pass": true,
-"note": "You would build dashboards, metrics and data quality tools, which matches your analytics and pipeline projects.",
-"quote": "design and develop tools, techniques, metrics, and dashboards for insights and data visualization",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "The title is Senior and it lists at least a year each of scripting, BI tool and data platform experience as basic qualifications, so it is not entry level.",
-"quote": "At least 1 year of experience utilizing business intelligence visualization tool",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says Capital One will consider sponsoring work authorization for this role.",
-"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"fcf8f9dbad90:v2": {
-"project": {
-"pass": true,
-"note": "You would build dashboards, metrics and data quality tools, which matches your analytics and pipeline projects.",
-"quote": "design and develop tools, techniques, metrics, and dashboards for insights and data visualization",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "The title is Senior and it lists at least a year each of scripting, BI tool and data platform experience as basic qualifications, so it is not entry level.",
-"quote": "At least 1 year of experience utilizing business intelligence visualization tool",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says Capital One will consider sponsoring work authorization for this role.",
-"quote": "Capital One will consider sponsoring a new qualified applicant for employment authorization for this position.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"142463062ce9:v2": {
-"project": {
-"pass": false,
-"note": "This is a client-facing relationship and training role, not hands-on analysis or AI tool building.",
-"quote": "Plan and lead product trainings, feedback sessions, and business reviews.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is aimed at new graduates, with a degree conferred by January 2027 and a 6-month training program, and asks for no years of experience.",
-"quote": "Bachelor’s Degree Conferred by January of 2027",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas, and the job is in the US, so OPT works.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "df4ec29bc635:v2": {
 "project": {
 "pass": true,
@@ -567,32 +463,6 @@
 "confirmed": true
 },
 "all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"acf614de3ee2:v2": {
-"project": {
-"pass": true,
-"note": "The work is predictive modelling and statistical analysis of user data, which matches your forecasting and churn modelling projects.",
-"quote": "Develop and deploy predictive models and machine learning algorithms",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It asks for zero to two years of experience, so you can apply as a new graduate.",
-"quote": "0-2 years of related experience in a professional role or equivalent experience",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas or citizenship, so you can work there on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
@@ -1655,32 +1525,6 @@
 "note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
 "quote": "",
 "quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"2e4f41193989:v2": {
-"project": {
-"pass": true,
-"note": "Analysing project data and building reports and dashboards is the same kind of work as your dashboard and SQL projects.",
-"quote": "Collect, organize, and analyse project data to provide actionable insights for cost management.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The title is a graduate role, so it is open to new graduates.",
-"quote": "Graduate - Data Scientist",
-"quote_ok": true
-},
-"sponsor": {
-"pass": false,
-"note": "The job is in Dubai and is open only to UAE nationals, so OPT does not cover it.",
-"quote": "Dubai, UAE, UAE",
-"quote_ok": true,
 "no_sponsorship": false,
 "confirmed": false
 },
