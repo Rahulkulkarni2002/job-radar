@@ -1532,5 +1532,109 @@
 "needs_review": [],
 "model": "claude",
 "v": "v2"
+},
+"a42a15d415b3:v2": {
+"project": {
+"pass": true,
+"note": "Variance analysis, budgeting and forecasting are the same kind of work as your spend forecasting project.",
+"quote": "Experience in month-end reporting, variance analysis, budgeting and forecasting, with strong Excel and financial modelling skills",
+"quote_ok": true
+},
+"entry": {
+"pass": false,
+"note": "It requires previous finance experience in a manufacturing or engineering setting, so it is not open to someone with none.",
+"quote": "Previous finance experience within a manufacturing, engineering or operational environment",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"4ecbf87f29aa:v2": {
+"project": {
+"pass": true,
+"note": "Building and maintaining dashboards for reporting matches your Tableau sales dashboard project.",
+"quote": "Assist in building, maintaining, and updating dashboards to support business and campaign reporting",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "The posting calls it a junior role, so it is open to someone starting out.",
+"quote": "The Digital Analytics Associate is a junior role ideal for someone passionate about data",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"e05f52de713e:v2": {
+"project": {
+"pass": true,
+"note": "The work is data analysis, which is the same kind of work as your SQL projects.",
+"quote": "",
+"quote_ok": null
+},
+"entry": {
+"pass": false,
+"note": "It requires 4+ years of experience, so it is not entry level.",
+"quote": "+4 years of experience as a data analyst, data engineer, or similar role.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
+"quote": "",
+"quote_ok": null,
+"no_sponsorship": false,
+"confirmed": false
+},
+"all_pass": false,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
+},
+"b9a9e094935f:v2": {
+"project": {
+"pass": true,
+"note": "Building dashboards and reporting on large data matches your SQL and Tableau projects.",
+"quote": "build dashboards and reporting as needed",
+"quote_ok": true
+},
+"entry": {
+"pass": true,
+"note": "It accepts internship or academic experience, so it is open to new graduates.",
+"quote": "Internship and/or academic experience involving analysis of large volumes of data, with hands-on experience using analytical tools.",
+"quote_ok": true
+},
+"sponsor": {
+"pass": true,
+"note": "The posting only asks for US work authorization, which OPT gives you.",
+"quote": "This role requires U.S. work authorization.",
+"quote_ok": true,
+"no_sponsorship": false,
+"confirmed": true
+},
+"all_pass": true,
+"needs_review": [],
+"model": "claude",
+"v": "v2"
 }
 }
