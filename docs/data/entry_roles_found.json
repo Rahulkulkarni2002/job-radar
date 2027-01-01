@@ -1,6 +1,102 @@
 {
- "found": "2026-12-31",
+ "found": "2027-01-01",
  "jobs": [
+  {
+   "company": "CarGurus",
+   "what_they_do": "Online marketplace for buying and selling new and used cars",
+   "title": "Associate Marketing Data Analyst",
+   "location": "Boston, MA",
+   "url": "https://www.linkedin.com/jobs/view/4490857577",
+   "posted": "2026-12-31",
+   "years": "0-2",
+   "pay": "$61,000-$77,000",
+   "sponsorship": "has filed H-1Bs",
+   "coding": "SQL required; Python a plus; dbt, Looker or Omni learned on the job",
+   "why_fit": "The posting asks for 0-2 years and names Business Analytics as an accepted degree. You would write SQL queries and support the data models behind marketing dashboards, build standardized reporting and help set up automated data monitoring. That is the same kind of work as your Retail Sales Dashboard and your Snowflake to Databricks pipeline, and Python is a listed plus. CarGurus has 13 H-1B approvals on record.",
+   "caution": "The data is marketing and advertising performance data, and coursework or experience in marketing is a plus you do not have. Part of the job is tracking data incidents and keeping stakeholders informed, not only analysis. It is in Boston. The posting does not mention sponsorship.",
+   "verified": true,
+   "what_you_build": "Marketing reports and dashboards, the SQL and dbt models behind them, and automated data monitoring.",
+   "h1b_n": 13,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL queries and data models behind dashboards, like the Retail Sales Dashboard and the pipeline project"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0\u20132 years of professional experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": true,
+     "note": "CarGurus has 13 H-1B approvals on record; posting does not mention sponsorship"
+    }
+   }
+  },
+  {
+   "company": "DriveTime",
+   "what_they_do": "Used car retailer with its own auto loan financing and servicing arm, Bridgecrest",
+   "title": "Analyst, Performance Reporting",
+   "location": "Tempe, AZ (hybrid, 3 days on site)",
+   "url": "https://www.linkedin.com/jobs/view/4481624499",
+   "posted": "2026-12-31",
+   "years": "0-1",
+   "pay": "",
+   "sponsorship": "unknown",
+   "coding": "Excel; SQL, Python or R; Tableau or Power BI",
+   "why_fit": "The posting asks for 0-1 year of experience and names a bachelor's or master's in Business Data Analytics, with an advanced degree as a nice to have. You would analyze large datasets with SQL and Python, build reporting and tools to track key performance metrics and present findings in Tableau. That is the same kind of work as your Retail Sales Dashboard and your SQL analysis projects.",
+   "caution": "The posting says this is not a hand-holding role and expects you to work autonomously and present to senior executives. It asks for extensive Excel analysis experience. No pay is listed. The posting does not mention sponsorship and only 2 H-1B approvals are on record for DriveTime, so ask early.",
+   "verified": true,
+   "what_you_build": "Performance reports and analytical tools for business teams, and quantitative analyses with recommendations for senior management.",
+   "h1b_n": 2,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "SQL and Python analysis of large datasets with Tableau reporting, like the Retail Sales Dashboard"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0-1 year of relevant experience'"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Posting does not say and only 2 H-1B approvals on record. Ask early"
+    }
+   }
+  },
+  {
+   "company": "Stout",
+   "what_they_do": "Advisory firm that values businesses and financial assets for tax, deals and disputes",
+   "title": "Analyst, Business Valuation - Valuation Advisory",
+   "location": "Irvine, CA",
+   "url": "https://www.linkedin.com/jobs/view/4479639614",
+   "posted": "2026-12-31",
+   "years": "0-3",
+   "pay": "$60,000-$130,000",
+   "sponsorship": "says no sponsorship",
+   "coding": "Advanced Excel, Word and PowerPoint; AI tools",
+   "why_fit": "The posting asks for 0-3 years and requires the degree to be finished by December 2026, which matches your graduation. You would review company financial statements and forecasts, do company and industry research and build financial models and valuation exhibits. That is the same kind of work as your Bank Financial Ratio Analysis on SEC filings, and it is in Southern California.",
+   "caution": "The posting says you must be authorized to work in the United States without current or future employer sponsorship, so you could work here on OPT but should not count on an H-1B later. This is valuation work in Excel, not SQL or Python, and it expects an understanding of valuation methods such as discounted cash flow, which you have not done. The degree it names is finance, accounting, economics or business, and progress toward a CFA or similar is preferred.",
+   "verified": true,
+   "what_you_build": "Valuation models, financial analyses, research summaries and report exhibits for client engagements.",
+   "h1b_n": 2,
+   "tests": {
+    "project": {
+     "pass": true,
+     "note": "Analysis of company financial statements and forecasts, like the Bank Financial Ratio Analysis"
+    },
+    "entry": {
+     "pass": true,
+     "note": "Posting asks for '0\u20133 years of experience' and a degree completed by December 2026"
+    },
+    "sponsor": {
+     "pass": true,
+     "confirmed": false,
+     "note": "Says no sponsorship: 'without current or future employer sponsorship'"
+    }
+   }
+  },
   {
    "company": "Motion (Genuine Parts Company)",
    "what_they_do": "Distributor of industrial parts such as bearings and automation components; part of Genuine Parts Company",
