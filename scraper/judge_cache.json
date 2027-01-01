@@ -1221,32 +1221,6 @@
 "model": "claude",
 "v": "v2"
 },
-"a42a15d415b3:v2": {
-"project": {
-"pass": true,
-"note": "Variance analysis, budgeting and forecasting are the same kind of work as your spend forecasting project.",
-"quote": "Experience in month-end reporting, variance analysis, budgeting and forecasting, with strong Excel and financial modelling skills",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires previous finance experience in a manufacturing or engineering setting, so it is not open to someone with none.",
-"quote": "Previous finance experience within a manufacturing, engineering or operational environment",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "047ee91618c3:v2": {
 "project": {
 "pass": true,
@@ -1371,32 +1345,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"e05f52de713e:v2": {
-"project": {
-"pass": true,
-"note": "The work is data analysis, which is the same kind of work as your SQL projects.",
-"quote": "",
-"quote_ok": null
-},
-"entry": {
-"pass": false,
-"note": "It requires 4+ years of experience, so it is not entry level.",
-"quote": "+4 years of experience as a data analyst, data engineer, or similar role.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
 },
 "all_pass": false,
 "needs_review": [],
@@ -1579,32 +1527,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"c020d2efa1e4:v2": {
-"project": {
-"pass": true,
-"note": "SQL analysis with Tableau dashboards and reporting is the same kind of work as your Retail Sales Dashboard and SQL projects.",
-"quote": "uses SQL, dashboards, and custom reporting to help Oscar understand performance, competitive dynamics, and affordability opportunities",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for 2+ years, although it says internships, research or substantial analytical projects can count instead, so it may still be worth a try.",
-"quote": "2+ years of experience in data analysis, business intelligence, or reporting",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
 },
 "all_pass": false,
 "needs_review": [],
