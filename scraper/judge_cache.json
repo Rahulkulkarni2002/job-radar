@@ -1,30 +1,4 @@
 {
-"54f1adee51d3:v2": {
-"project": {
-"pass": false,
-"note": "This is mainly a software engineering job building and releasing APIs and cloud code, with AI tool testing only as a side part.",
-"quote": "Build and maintain Python REST APIs and serverless functions using AWS Lambda and API Gateway.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is aimed at early-career people and accepts coursework or personal projects as experience.",
-"quote": "Hands-on Python software development through work, internships, coursework, or personal projects.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "933aefe5cc3f:v2": {
 "project": {
 "pass": true,
