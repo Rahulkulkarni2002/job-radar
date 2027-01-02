@@ -1,108 +1,4 @@
 {
-"933aefe5cc3f:v2": {
-"project": {
-"pass": true,
-"note": "You would build SQL data models, pipelines and recurring reports, much like your Snowflake to Databricks pipeline project.",
-"quote": "Develop and maintain SQL and dbt models and Airflow workflows that support tax calculations, reporting, and reconciliation.",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It is a level I role that asks for no set number of years and says you would work with support from the team, though the pay range suggests they may expect some prior work.",
-"quote": "As an Analytics Engineer I, you will own tax analytics workflows with support from the FinTech and Finance teams.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"f72cb63d6a5d:v2": {
-"project": {
-"pass": true,
-"note": "You would check data quality and produce daily and weekly reports, which is the same kind of work as your reporting and data quality projects.",
-"quote": "Perform recurring data quality reviews and reconciliation of case, travel, and stipend records against source data.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires a minimum of 2 years of data analysis or reporting experience.",
-"quote": "Minimum of 2 years of experience in data analysis, data quality, or operational reporting.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "It asks for a federal background check, which is not the same as a security clearance or citizenship rule, but ask the recruiter whether non-citizens can pass it.",
-"quote": "Ability to obtain and maintain a federal background investigation.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"9be54922de28:v2": {
-"project": {
-"pass": true,
-"note": "You would build reports and dashboards with SQL and Databricks, though it also expects Power BI, which you have not used.",
-"quote": "Develops, validates, and maintains recurring and ad hoc reports using Structured Query Language (SQL & DataBricks), Excel, Business Intelligence (BI) tools, and other analytics platforms.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires at least 2 years of data analysis or reporting experience.",
-"quote": "At least 2 years of experience in data analysis, reporting, or healthcare analytics",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"445752603342:v2": {
-"project": {
-"pass": true,
-"note": "About half the job is handling supplier claim tickets, but the rest is dashboards, scorecards and cost forecasting like your projects.",
-"quote": "develop mechanisms for proactive visualization of claim trends and supporting existing BI reporting dashboards",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It asks for 1 to 3 years of experience working in data analysis, which you do not have as a full-time job.",
-"quote": "1- 3 years of experience working in data analysis",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "9bd0a5aa02d5:v2": {
 "project": {
 "pass": true,
@@ -275,84 +171,6 @@
 "sponsor": {
 "pass": true,
 "note": "The posting says nothing about citizenship, clearance or visa sponsorship, and the job is in the US.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"9becde8cdffc:v2": {
-"project": {
-"pass": true,
-"note": "You would build dashboards and AI workflows and automations, which is the kind of work in your projects.",
-"quote": "Lead the design, build, testing, and ongoing maintenance of AI-powered automations using approved tools.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "This is a level II role that leads initiatives and mentors other analysts, so it is not entry level.",
-"quote": "The role works with a high degree of independence, mentors other analysts, and sets standards",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visa sponsorship, and the job is in the US.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"d8b438b63491:v2": {
-"project": {
-"pass": true,
-"note": "You would write advanced SQL, build dashboards and run operational deep dives, which matches your analytics projects.",
-"quote": "This role combines advanced SQL analysis, dashboard and data-product development, recurring reporting, data quality leadership, and operational deep dives.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It is a level II role requiring 2 to 4 years of full-time analytics experience.",
-"quote": "2 to 4 years of relevant full-time experience in business intelligence, data analytics, operations analytics, or a related role",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can apply on OPT.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"0a41c5d1d9dc:v2": {
-"project": {
-"pass": true,
-"note": "You would build SQL data marts and pipelines and prototype LLM tools over that data, which is close to your pipeline and RAG projects.",
-"quote": "Build and maintain scalable data marts, transformation pipelines, and reusable data models that support operational analysis, reporting, and self-service access.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It is a level II role requiring three or more years of BI or analytics engineering experience.",
-"quote": "3+ years of experience in business intelligence, analytics engineering, or a related role building and maintaining data marts, pipelines, and analytical datasets.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about citizenship, clearance or visas and the job is in the US, so you can apply on OPT.",
 "quote": "",
 "quote_ok": null,
 "no_sponsorship": false,
@@ -617,32 +435,6 @@
 "quote_ok": null,
 "no_sponsorship": false,
 "confirmed": false
-},
-"all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"9d779dc2f04c:v2": {
-"project": {
-"pass": true,
-"note": "You would build sales reporting and AI-enabled tools for the sales team, which combines your dashboard and AI agent work.",
-"quote": "Build and maintain real-time reporting on pipeline, bookings, coverage and quota attainment by rep, by product and by source.",
-"quote_ok": true
-},
-"entry": {
-"pass": false,
-"note": "It requires a minimum of 2 years in sales operations or sales analytics.",
-"quote": "Minimum 2 years in sales operations, revenue operations, GTM operations or sales analytics.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": true
 },
 "all_pass": false,
 "needs_review": [],
@@ -1533,32 +1325,6 @@
 "model": "claude",
 "v": "v2"
 },
-"4ecbf87f29aa:v2": {
-"project": {
-"pass": true,
-"note": "Building and maintaining dashboards for reporting matches your Tableau sales dashboard project.",
-"quote": "Assist in building, maintaining, and updating dashboards to support business and campaign reporting",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "The posting calls it a junior role, so it is open to someone starting out.",
-"quote": "The Digital Analytics Associate is a junior role ideal for someone passionate about data",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting says nothing about visas, citizenship or clearance, and the job is in the US, so nothing here blocks you.",
-"quote": "",
-"quote_ok": null,
-"no_sponsorship": false,
-"confirmed": false
-},
-"all_pass": true,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
 "e05f52de713e:v2": {
 "project": {
 "pass": true,
@@ -1581,32 +1347,6 @@
 "confirmed": false
 },
 "all_pass": false,
-"needs_review": [],
-"model": "claude",
-"v": "v2"
-},
-"b9a9e094935f:v2": {
-"project": {
-"pass": true,
-"note": "Building dashboards and reporting on large data matches your SQL and Tableau projects.",
-"quote": "build dashboards and reporting as needed",
-"quote_ok": true
-},
-"entry": {
-"pass": true,
-"note": "It accepts internship or academic experience, so it is open to new graduates.",
-"quote": "Internship and/or academic experience involving analysis of large volumes of data, with hands-on experience using analytical tools.",
-"quote_ok": true
-},
-"sponsor": {
-"pass": true,
-"note": "The posting only asks for US work authorization, which OPT gives you.",
-"quote": "This role requires U.S. work authorization.",
-"quote_ok": true,
-"no_sponsorship": false,
-"confirmed": true
-},
-"all_pass": true,
 "needs_review": [],
 "model": "claude",
 "v": "v2"
